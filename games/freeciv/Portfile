@@ -74,7 +74,7 @@ if {${name} eq ${subport}} {
 
     revision                0
     platforms               macosx
-    conflicts               freeciv-x11
+    conflicts               freeciv-gui
 
     depends_lib-append      port:freetype
 
@@ -110,7 +110,7 @@ if {${name} eq ${subport}} {
     app.icon                data/icons/128x128/freeciv-client.png
 }
 
-subport freeciv-x11 {
+subport freeciv-gui {
     revision                0
     conflicts               freeciv
 
@@ -122,6 +122,17 @@ subport freeciv-x11 {
                             --enable-fcmp=gtk4
 
     livecheck.type          none
+}
+
+subport freeciv-x11 {
+    PortGroup               obsolete 1.0
+    PortGroup               stub 1.0
+
+    version                 3.2.7
+    revision                1
+
+    # Delete after 2028-01-01
+    replaced_by             freeciv-gui
 }
 
 github.livecheck.regex      {([0-9_]+)}
