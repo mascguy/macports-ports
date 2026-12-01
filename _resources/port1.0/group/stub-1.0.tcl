@@ -62,10 +62,37 @@ proc stub::setup_stub {} {
         license         Permissive
     }
 
+    conflicts
+    universal_variant   no
+    supported_archs     noarch
+    installs_libs       no
+    license_noconflict
+
     fetch.type          standard
-    distfiles
     patchfiles
+    distfiles
+
+    use_automake        no
     use_configure       no
+    use_autoconf        no
+    use_autoreconf      no
+    configure.args
+    build.type
+    macosx_deployment_target
+
+    depends_fetch
+    depends_extract
+    depends_build
+    depends_lib
+    depends_run
+    depends_test
+
+    startupitem.create  no
+    startupitems
+
+    default_variants
+    livecheck.type      none
+
     build {}
     destroot {}
 
