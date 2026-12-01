@@ -121,6 +121,20 @@ subport freeciv-gui {
                             --enable-client=gtk4 \
                             --enable-fcmp=gtk4
 
+    # Dummy variants, to ensure user's choice cascades to dependencies
+    variant quartz conflicts x11 {}
+    variant x11 conflicts quartz {}
+
+    if {![variant_isset quartz]} {
+        default_variants +x11
+    }
+    if {![variant_isset x11]} {
+        default_variants +quartz
+    }
+    if {![variant_isset quartz] && ![variant_isset x11]} {
+        error "Either +x11 or +quartz is required"
+    }
+
     livecheck.type          none
 }
 
