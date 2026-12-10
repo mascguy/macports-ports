@@ -9,14 +9,14 @@ PortGroup           legacysupport 1.1
 # Used to provide wrappers, see below.
 legacysupport.newest_darwin_requires_legacy 0
 
-github.setup        Beep6581 RawTherapee 5.10
+github.setup        Beep6581 RawTherapee 5.13
 github.tarball_from releases
 name                rawtherapee
-revision            2
+revision            0
 
 categories          graphics
 license             GPL-3
-maintainers         @jasonliu-- openmaintainer
+maintainers         @jasonliu-- {mascguy @mascguy} openmaintainer
 
 homepage            https://www.${name}.com
 description         raw photo processing program
@@ -28,9 +28,9 @@ long_description    ${github.project} is a powerful, cross-platform \
 
 use_xz              yes
 distname            ${name}-${github.version}
-checksums           rmd160  2147b3eab4f114d95fc7fb5dbe8d1abcb12f98cd \
-                    sha256  a799b53cd54dba4a211479e342ffc9c5db1c44d3d6c3a27d5cc13adf0debd2da \
-                    size    16943724
+checksums           rmd160  62eea71fd9a7bc922b7aa505ef9560eee2f0122c \
+                    sha256  23bdff4b1817e1274c11a94b11d21cac59e9c1b1d209795d3194710ee73e77bf \
+                    size    19063124
 
 compiler.cxx_standard   2011
 compiler.openmp_version 3.1
@@ -52,19 +52,16 @@ depends_lib-append      port:adwaita-icon-theme \
                         port:lensfun \
                         port:libiptcdata \
                         path:include/turbojpeg.h:libjpeg-turbo \
+                        port:libjxl \
                         port:libpng \
+                        port:libraw \
                         path:lib/pkgconfig/librsvg-2.0.pc:librsvg \
                         port:libsigcxx2 \
                         port:tiff \
                         port:zlib
 
-patchfiles-append       no-modified-project_source_dir.diff
+#patchfiles-append       no-modified-project_source_dir.diff
 patchfiles-append       patch-config_h_in.diff
-
-# https://github.com/Beep6581/RawTherapee/commit/6b9f45c69c1ddfc3607d3d9c1206dcf1def30295
-# https://trac.macports.org/ticket/69982
-patchfiles-append       0001-Fix-linking-with-jpeg-turbo.patch
-patchfiles-append       0002-removes-redundant-jpeg-error-message.patch
 
 pre-configure {
     if {![variant_isset quartz] && ![variant_isset x11]} {
@@ -77,7 +74,8 @@ set rt_app_res   ${app_contents}/Resources
 set rt_app_fw    ${app_contents}/Frameworks
 
 configure.args-append   -DBUILD_SHARED=ON \
-                        -DOPTION_OMP=OFF
+                        -DOPTION_OMP=OFF \
+                        -DWITH_SYSTEM_LIBRAW=ON
 
 if {${configure.build_arch} eq "x86_64"} {
     configure.args-append   -DPROC_TARGET_NUMBER=1 \
