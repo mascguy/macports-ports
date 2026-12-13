@@ -14,7 +14,7 @@ homepage            https://eksctl.io
 description         Simple CLI tool for creating clusterrs on AWS EKS
 
 long_description    \
-    eksctl is a simple CLI tool for creating clusters on EKS - Amazon’s new \
+    eksctl is a simple CLI tool for creating clusters on EKS - Amazon's new \
     managed Kubernetes service for EC2. It is written in Go, uses \
     CloudFormation, was created by Weaveworks.
 

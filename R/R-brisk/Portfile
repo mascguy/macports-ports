@@ -8,8 +8,8 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             MIT
-description         Bayesian benefit–risk analysis
-long_description    Quantitative methods for benefit–risk analysis help to condense complex decisions \
+description         Bayesian benefit-risk analysis
+long_description    Quantitative methods for benefit-risk analysis help to condense complex decisions \
                     into a univariate metric describing the overall benefit relative to risk.
 homepage            https://rich-payne.github.io/brisk
 checksums           rmd160  21bb433fa052e82766e356ba28658206691e4ef1 \

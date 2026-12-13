@@ -9,7 +9,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL
-description         Warnes and Raftery’s MCGibbsit MCMC run length and convergence diagnostic
+description         Warnes and Raftery's MCGibbsit MCMC run length and convergence diagnostic
 long_description    {*}${description}
 checksums           rmd160  1e7b4234ffb46cf3fce71fe332b9cb974bd2351a \
                     sha256  bc6ad411ffcda7838f8f5a8dd054a5a173c3a669fee9e3d2175cf57fca136ffa \

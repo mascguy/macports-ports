@@ -11,7 +11,7 @@ categories          textproc
 license             Permissive
 maintainers         nomaintainer
 description         Lexical database for the English language
-long_description    WordNet® is a large lexical database of English, developed \
+long_description    WordNet(R) is a large lexical database of English, developed \
                     under the direction of George A. Miller. Nouns, verbs, \
                     adjectives and adverbs are grouped into sets of cognitive \
                     synonyms (synsets), each expressing a distinct concept. \

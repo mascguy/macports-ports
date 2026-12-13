@@ -10,7 +10,7 @@ supported_archs     noarch
 license             MIT
 maintainers         nomaintainer
 
-description         Python Data Validation for Humans™
+description         Python Data Validation for HumansTM
 long_description    {*}${description}
 
 homepage            https://github.com/kvesteri/validators

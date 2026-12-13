@@ -12,7 +12,7 @@ homepage            https://fnox.jdx.dev/
 description         encrypted\/remote secret manager
 
 long_description    \
-    Manage secrets with encryption or cloud providers—or both\! fnox gives \
+    Manage secrets with encryption or cloud providers-or both\! fnox gives \
     you a unified interface to work with secrets across development, CI, and \
     production.
 

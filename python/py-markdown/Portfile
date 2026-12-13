@@ -17,7 +17,7 @@ maintainers         {stromnov @stromnov} openmaintainer
 
 description         Python implementation of Markdown
 
-long_description    This is a Python implementation of John Gruber’s \
+long_description    This is a Python implementation of John Gruber's \
                     Markdown. It is almost completely compliant with \
                     the reference implementation, though there are a \
                     few very minor differences.

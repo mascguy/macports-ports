@@ -320,7 +320,7 @@ build.pre_args-append \
 
 variant ui description {Enable the Web UI} {
     # Requires Node.js to build the Vue frontend.
-    # Mailpit uses unconditional //go:embed — no -tags ui needed.
+    # Mailpit uses unconditional //go:embed - no -tags ui needed.
     depends_build-append \
                     path:bin/npm:npm
 

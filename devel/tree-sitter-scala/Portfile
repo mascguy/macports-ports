@@ -22,5 +22,5 @@ checksums           rmd160  68e1674cc1f66631d6e57d21a16b76838052603f \
 
 worksrcdir          ${worksrcdir}/src
 
-# stack.h: error: ‘for’ loop initial declaration used outside C99 mode
+# stack.h: error: 'for' loop initial declaration used outside C99 mode
 configure.cflags-append -std=c99

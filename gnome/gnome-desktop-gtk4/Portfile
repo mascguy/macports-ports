@@ -62,7 +62,7 @@ if {${os.platform} eq "darwin" && ${os.major} <= 12} {
                     -D_MACPORTS_LEGACY_COMPATIBLE_SCANDIR=1
 }
 
-# error: redefinition of typedef ‘GnomeRRScreen’
+# error: redefinition of typedef 'GnomeRRScreen'
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2
 

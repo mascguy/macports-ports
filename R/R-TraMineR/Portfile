@@ -8,7 +8,7 @@ revision            0
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2+
-description         Trajectory miner – a toolbox for exploring and rendering sequences
+description         Trajectory miner - a toolbox for exploring and rendering sequences
 long_description    {*}${description}
 homepage            http://traminer.unige.ch
 checksums           rmd160  572ca2901e10b4a0fbc8380fd08e5cfbf4f7810a \

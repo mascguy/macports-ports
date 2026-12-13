@@ -64,16 +64,16 @@ destroot {
 
 test.run    yes
 test {
-    # 1. Smoke test — vg2svg --help should exit cleanly
+    # 1. Smoke test - vg2svg --help should exit cleanly
     system "${destroot}${prefix}/bin/vg2svg --help"
 
-    # 2. Version check — the installed version must match the port
+    # 2. Version check - the installed version must match the port
     set vg2svg_out [exec ${destroot}${prefix}/bin/vg2svg --version]
     if {![string match "*${version}*" $vg2svg_out]} {
         return -code error "version mismatch: expected ${version}, got ${vg2svg_out}"
     }
 
-    # 3. Functional test — render a minimal Vega spec to SVG
+    # 3. Functional test - render a minimal Vega spec to SVG
     set spec_file [file join ${workpath} test-spec.vg.json]
     set svg_file  [file join ${workpath} test-output.svg]
     set fd [open ${spec_file} w]

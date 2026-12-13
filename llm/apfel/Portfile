@@ -12,7 +12,7 @@ description         The free AI already on your Mac
 
 long_description    {*}{
     The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive
-    chat — all on-device via Apple Intelligence. No API keys, no cloud, no downloads.
+    chat - all on-device via Apple Intelligence. No API keys, no cloud, no downloads.
 
     Depends on Apple FoundationModels available in macOS 26 or later.
 }

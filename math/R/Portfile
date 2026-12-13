@@ -355,7 +355,7 @@ post-destroot {
         }
 
         if {${configure.cxx_stdlib} ne "libc++"} {
-            # We can’t do it in a sane way, since R build system in its wisdom assumes
+            # We can't do it in a sane way, since R build system in its wisdom assumes
             # that R and R-orig are archs, and then package installation gets broken.
             set rexec_orig ${resources}/bin/exec_orig/R
 

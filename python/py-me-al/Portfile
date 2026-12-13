@@ -19,10 +19,10 @@ python.versions     310
 
 maintainers         nomaintainer
 
-description         Meẗal - The Decorator
+description         Metal - The Decorator
 
 long_description    {*}${description}. You, my friend, need \
-                    to apply Meẗal--as in Heavy Metal.
+                    to apply Metal--as in Heavy Metal.
 
 checksums           rmd160  5c9b09ce1384078816699fba0fc6d772e1a9cf49 \
                     sha256  46f4f26bf117df0cdcbff8328b6f257c128121e9b1f74ef80eda1c938b30bee4 \

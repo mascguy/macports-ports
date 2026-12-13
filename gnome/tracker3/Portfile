@@ -73,7 +73,7 @@ license_noconflict  vala
 require_active_variants path:lib/pkgconfig/glib-2.0.pc:glib2 x11
 
 # It does not build with C99 compiler.
-# tracker-sparql-grammar.h:496: error: redefinition of typedef ‘TrackerGrammarRule’
+# tracker-sparql-grammar.h:496: error: redefinition of typedef 'TrackerGrammarRule'
 compiler.c_standard 2011
 
 configure.args-append \

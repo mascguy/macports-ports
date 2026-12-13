@@ -81,7 +81,7 @@ if {${configure.build_arch} ni [list i386 x86_64]} {
 
 configure.python        ${prefix}/bin/python3.7
 
-# AppleSMC.h: error: expected ‘=’, ‘,’, ‘;’, ‘asm’ or ‘__attribute__’ before ‘flag’
+# AppleSMC.h: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'flag'
 compiler.blacklist-append \
                         *gcc-4.0 *gcc-4.2
 

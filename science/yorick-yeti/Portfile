@@ -15,7 +15,7 @@ long_description    Yeti is an extension of Yorick which implements:\n\
                       * hash table objects\n\
                       * regular expressions\n\
                       * complex, real-complex and complex-real FFT by FFTW2\n\
-                      * wavelet filtering ("à trou" method)\n\
+                      * wavelet filtering ("`a trou" method)\n\
                       * fast convolution along a chosen dimension\n\
                       * more string functions\n\
                       * memory hacking routines\n\

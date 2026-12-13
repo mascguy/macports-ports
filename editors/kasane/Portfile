@@ -11,10 +11,10 @@ revision            0
 description         Drop-in Kakoune frontend with an extensible UI foundation
 
 long_description    \
-    Kakoune handles editing. Kasane rebuilds the rendering pipeline — \
-    terminal or GPU — and opens the full UI to extension\: splits, image \
+    Kakoune handles editing. Kasane rebuilds the rendering pipeline - \
+    terminal or GPU - and opens the full UI to extension\: splits, image \
     display, workspace persistence, and beyond. Extend it yourself with \
-    sandboxed WASM plugins — a complete one fits in 15 lines of Rust. Your \
+    sandboxed WASM plugins - a complete one fits in 15 lines of Rust. Your \
     kakrc works unchanged.
 
 categories          editors

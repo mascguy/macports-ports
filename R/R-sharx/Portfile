@@ -8,7 +8,7 @@ revision            0
 platforms           {darwin any}
 maintainers         nomaintainer
 license             GPL-2
-description         Models and data sets for the study of species–area relationships
+description         Models and data sets for the study of species-area relationships
 long_description    {*}${description}
 homepage            https://github.com/psolymos/sharx
 checksums           rmd160  2254508744fc7f09b2fd0eb3ac745c58e1914f43 \

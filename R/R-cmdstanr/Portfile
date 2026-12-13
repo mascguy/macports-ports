@@ -29,7 +29,7 @@ depends_lib-append  port:R-checkmate \
 # TODO: implement building CmdStan inside MacPorts.
 notes "
 CmdStanR requires a working installation of CmdStan, the shell interface to Stan.\
-If you don’t have CmdStan installed then CmdStanR can install it for you via install_cmdstan() command.
+If you don't have CmdStan installed then CmdStanR can install it for you via install_cmdstan() command.
 Please refer to: https://mc-stan.org/cmdstanr/articles/cmdstanr.html
 "
 

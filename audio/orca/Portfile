@@ -14,7 +14,7 @@ categories              audio lang
 license                 MIT
 maintainers             nomaintainer
 
-description             C implementation of the ORCΛ language \
+description             C implementation of the ORCA language \
                         and terminal livecoding environment.
 long_description        Orca is a two-dimensional esoteric programming \
                         language in which every letter of the alphabet \

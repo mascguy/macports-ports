@@ -97,5 +97,5 @@ livecheck.regex {>v([0-9.]+)<}
 
 notes "
 A sample config file have been placed in:
-  » ${prefix}/etc/cgitrc.sample
+  >> ${prefix}/etc/cgitrc.sample
 "

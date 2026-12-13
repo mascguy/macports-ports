@@ -8,7 +8,7 @@ R.setup             cran cszang treeclim 2.0.6.0
 revision            1
 maintainers         nomaintainer
 license             GPL-2
-description         Numerical calibration of proxy–climate relationships
+description         Numerical calibration of proxy-climate relationships
 long_description    {*}${description}
 checksums           rmd160  9b592f07c57c89c5f214d11641a8fe8894d316c1 \
                     sha256  62016efb4d7cfa7fa11b8a7a181bc4f304a4e181f670e9a58eccbfbe8d39b67d \

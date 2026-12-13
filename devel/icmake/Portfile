@@ -60,7 +60,7 @@ compiler.c_standard 1999
 
 configure.cmd       ./icm_prepare
 configure.pre_args  ${prefix}
-# contains.c: error: ‘for’ loop initial declaration used outside C99 mode
+# contains.c: error: 'for' loop initial declaration used outside C99 mode
 configure.cflags-append \
                     -std=gnu99
 

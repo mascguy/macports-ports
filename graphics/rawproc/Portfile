@@ -16,7 +16,7 @@ categories          graphics
 license             GPL-3
 maintainers         nomaintainer
 description         Select RAW processing routines
-long_description    This is a project that aims to make some of RawTherapeeʼs \
+long_description    This is a project that aims to make some of RawTherapee's \
                     highly optimized raw processing routines readily available \
                     for other FOSS photo editing software.
 distname            ${name}-${version}.0

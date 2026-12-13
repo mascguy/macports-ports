@@ -11,7 +11,7 @@ categories          math
 license             BSD
 maintainers         nomaintainer
 description         Pretty Fast FFT (PFFFT) library
-long_description    A fork of Julien Pommier’s Pretty Fast FFT (PFFFT) library \
+long_description    A fork of Julien Pommier's Pretty Fast FFT (PFFFT) library \
                     with several additions.
 checksums           rmd160  82f856bb55ca91a46045a93a37a7a5fcbec00ea9 \
                     sha256  055058d886e72b45e797179681b0d8b658688a37c1dc6fdbff2094074d9515ac \

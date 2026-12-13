@@ -9,7 +9,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2+
-description         Interface for the Levenberg–Marquardt optimization algorithm provided by the levmar Library
+description         Interface for the Levenberg-Marquardt optimization algorithm provided by the levmar Library
 long_description    {*}${description}
 checksums           rmd160  b927022998bab5bca238188da8f4fe262ce01706 \
                     sha256  f14e0bb900595b20de3122b080003cc850f2ec9826661b8184b6ee6ec225cd71 \

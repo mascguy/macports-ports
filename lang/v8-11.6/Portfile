@@ -19,7 +19,7 @@ categories              lang devel
 license                 BSD
 maintainers             nomaintainer
 
-description             Google’s open-source JavaScript engine
+description             Google's open-source JavaScript engine
 long_description        {*}${description}. CMake build system.
 homepage                https://v8.dev
 

@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3
-description         Chernoff’s Distribution
+description         Chernoff's Distribution
 long_description    {*}${description}
 checksums           rmd160  1b5fd5301870eb231a93334249a59fa900a7e3c5 \
                     sha256  8eca7d532eaa5b35ceda3c78163fcee0c4dd34ba8b8d4bdbfbf9639e0405d14b \

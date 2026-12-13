@@ -15,7 +15,7 @@ python.versions     310 311 312 313 314 315
 
 maintainers         {stromnov @stromnov} openmaintainer
 
-description         Workarounds and fixes for DoS and other vulnerabilities in Python’s XML libraries.
+description         Workarounds and fixes for DoS and other vulnerabilities in Python's XML libraries.
 long_description    {*}${description}
 
 homepage            https://github.com/tiran/defusedxml

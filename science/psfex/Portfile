@@ -16,7 +16,7 @@ license             GPL-3+
 description         tool to extract the point spread function from \
                     astronomical images
 
-long_description    PSFEx (“PSF Extractor”) extracts models of the Point \
+long_description    PSFEx ("PSF Extractor") extracts models of the Point \
                     Spread Function (PSF) from FITS images processed with \
                     SExtractor, and measures the quality of images. The \
                     generated PSF models can be used for model-fitting \

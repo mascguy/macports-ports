@@ -11,7 +11,7 @@ license             MIT
 description         Empirical Transition Matrix
 long_description    The package permits to estimate the matrix of transition probabilities \
                     for any time-inhomogeneous multi-state model with finite state space \
-                    using the Aalen–Johansen estimator.
+                    using the Aalen-Johansen estimator.
 checksums           rmd160  74df7a73b259f52f1e07fd0f502b2f0b9769e81d \
                     sha256  fe75df23b986b885d8b4a11190b715f2e7b5e4063c0f63a29457cadb2abd79c3 \
                     size    242251

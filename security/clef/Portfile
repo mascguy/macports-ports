@@ -12,7 +12,7 @@ description         CLI secret management
 
 long_description    \
     clef is a simple and secure command-line tool for managing secrets. \
-    It was created to help keep sensitive data—like API keys and tokens—out \
+    It was created to help keep sensitive data-like API keys and tokens-out \
     of shell configuration files. Instead of hardcoding values in .bashrc, \
     .zshrc, or similar, you can store and retrieve them safely using clef.
 

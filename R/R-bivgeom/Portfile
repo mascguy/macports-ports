@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL
-description         Roy’s Bivariate Geometric distribution
+description         Roy's Bivariate Geometric distribution
 long_description    {*}${description}
 checksums           rmd160  db8446e92761cf81a30249299ebb4d30cf30e7e3 \
                     sha256  bed3376cd12644338d9f42dbf4493004fc99752be8c57f1cc9908700f099c8b2 \

@@ -27,7 +27,7 @@ checksums           rmd160  8d3f9737f1b05cea59d24eb172ba19c3822a7338 \
 patchfiles-append   patch-MSG_NOSIGNAL.diff \
                     patch-STDC_FORMAT_MACROS.diff
 
-# ecc-ssh.c: error: unknown field ‘ecdh_vt’ specified in initializer
+# ecc-ssh.c: error: unknown field 'ecdh_vt' specified in initializer
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2
 

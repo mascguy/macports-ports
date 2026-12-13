@@ -9,7 +9,7 @@ categories-append   gnome devel
 license             MIT
 maintainers         nomaintainer
 platforms           any
-description         ${name} library extends the Gtk/Gdk part of ruby-gtk – \
+description         ${name} library extends the Gtk/Gdk part of ruby-gtk - \
                     in particular for ruby-gtk3
 long_description    {*}${description}
 homepage            https://rubygems.org/gems/gtk_paradise

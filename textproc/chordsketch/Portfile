@@ -2,7 +2,7 @@
 
 # Per-release maintenance: bump `github.setup` to the new tag, refresh
 # the source-tarball `checksums` block below, and regenerate
-# `cargo.crates` from the **tagged** `Cargo.lock` — never HEAD's.
+# `cargo.crates` from the **tagged** `Cargo.lock` - never HEAD's.
 # Every crate checksum listed here must match what the `Cargo.lock`
 # shipped inside the source tarball demands, or the cargo portgroup
 # rejects the build with "checksum mismatch on <crate>". The upstream
@@ -20,7 +20,7 @@ github.setup        koedame chordsketch 0.9.0 v
 # `chordsketch-${version}.tar.gz`. This project's releases carry
 # per-target binaries (`chordsketch-v0.5.0-<triple>.tar.gz`) and no
 # such source asset, so the default 404s. Fetch the tag archive
-# instead — that is also what the `checksums` below are computed
+# instead - that is also what the `checksums` below are computed
 # against, per the maintenance note at the top of this file.
 github.tarball_from archive
 revision            0
@@ -47,7 +47,7 @@ checksums           ${distname}${extract.suffix} \
                     size    21529868
 
 # Cargo crate manifest auto-generated from the tagged `Cargo.lock`.
-# Do not edit by hand — regenerate with the script linked at the top.
+# Do not edit by hand - regenerate with the script linked at the top.
 cargo.crates \
     adler2 2.0.1 320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa \
     adobe-cmap-parser 0.4.1 ae8abfa9a4688de8fc9f42b3f013b6fffec18ed8a554f5f113577e0b9b3212a3 \

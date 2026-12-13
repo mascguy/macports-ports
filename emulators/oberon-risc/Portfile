@@ -12,7 +12,7 @@ version             20200818
 categories          emulators
 license             BSD
 description         Project Oberon RISC system emulator
-long_description    Project Oberon 2013 by Niklaus Wirth and Jürg Gutknecht \
+long_description    Project Oberon 2013 by Niklaus Wirth and J"urg Gutknecht \
     is a lean and easily understandable desktop computer. This emulation \
     by Peter De Wachter includes a disk image of the latest full system \
     (note: make a scratch, writable copy)

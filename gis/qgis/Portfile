@@ -361,7 +361,7 @@ pre-configure {
 variant server description "Builds with the server (FCGI) option" {
     depends_lib-append      port:fcgi
     pre-configure {
-        return -code error "The +server option is currently broken (doesn’t link properly)"
+        return -code error "The +server option is currently broken (doesn't link properly)"
     }
     configure.args-replace  -DWITH_SERVER=OFF -DWITH_SERVER=ON
 }

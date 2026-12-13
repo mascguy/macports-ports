@@ -12,7 +12,7 @@ checksums           rmd160  d776fd49a629248783b0d45b05ef8ad2804cca3b \
 categories          devel
 maintainers         {ryandesign @ryandesign} openmaintainer
 
-description         Crazy Eddie’s GUI System
+description         Crazy Eddie's GUI System
 
 long_description    {*}${description} is a free library for game developers \
                     that provides windowing and widgets for graphics APIs \

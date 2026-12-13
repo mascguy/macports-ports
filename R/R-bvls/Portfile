@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2+
-description         Stark–Parker algorithm for bounded-variable least squares
+description         Stark-Parker algorithm for bounded-variable least squares
 long_description    {*}${description}
 checksums           rmd160  6ce52217cc5ddb6d35e4fb5259a81f68259ba9a0 \
                     sha256  a22e1951d280c7d281ffb6d4440938dad83b59a810739e8a1a7ad632e7714aa1 \

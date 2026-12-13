@@ -13,7 +13,7 @@ maintainers         {ionic @Ionic} openmaintainer
 
 installs_libs       no
 
-description         Intel AMT® Serial-over-LAN client and tools
+description         Intel AMT(R) Serial-over-LAN client and tools
 long_description    AMT (included in Intel vPro and Centrino Pro) provides \
                     out-of-band (OOB) management for Desktops and Laptops, \
                     using an agent integrated in the network adapter and \

@@ -46,7 +46,7 @@ configure.args          -DCMAKE_INSTALL_SYSCONFDIR=${prefix}/etc \
                         -DMDVIEW=off \
                         -DMOVIES=off
 
-# soup-message.h:18: error: redefinition of typedef ‘SoupMessage’
+# soup-message.h:18: error: redefinition of typedef 'SoupMessage'
 compiler.c_standard     2011
 
 pre-configure {

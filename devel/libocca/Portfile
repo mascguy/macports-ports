@@ -18,7 +18,7 @@ maintainers         nomaintainer
 description         Portable and vendor-neutral framework for parallel programming on heterogeneous platforms
 long_description    OCCA is an open source, portable and vendor-neutral framework for parallel programming \
                     on heterogeneous platforms. The OCCA API provides unified models for heterogeneous programming \
-                    concepts — such as a device, memory or kernel — while the OCCA Kernel Language (OKL) \
+                    concepts - such as a device, memory or kernel - while the OCCA Kernel Language (OKL) \
                     enables the creation of portable device kernels using a directive-based extension to the C language.
 homepage            htpps://libocca.org
 checksums           rmd160  5ef013688aed5e47fec8217d73d07a51472412c3 \

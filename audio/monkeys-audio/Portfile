@@ -11,7 +11,7 @@ maintainers             nomaintainer
 license                 Restrictive NoMirror
 # Re license see: https://lists.debian.org/debian-legal/2007/09/msg00079.html
 description             Lossless audio compressor
-long_description        Monkeyʼs Audio Codec is a lossless compressor for audio files. \
+long_description        Monkey's Audio Codec is a lossless compressor for audio files. \
                         Files in this format can typically be recognized by the .ape extension.
 
 checksums               rmd160  f4bcebe08ade43065f783c880a82e1a9f42e2980 \

@@ -4,7 +4,7 @@
 # Ports can set any desired app portgroup options.
 PortGroup app 1.1
 
-# The branch of LÖVE to use: 0.7, 0.8, 0.9, 0.10, 11, etc.
+# The branch of L"OVE to use: 0.7, 0.8, 0.9, 0.10, 11, etc.
 # Ports must set this.
 options love.branch
 default love.branch {}
@@ -57,15 +57,15 @@ default app.executable {${workpath}/launcher}
 # Ports should not need to override this.
 default app.retina {yes}
 
-# LÖVE apps are zipped archives of lua code, not compiled code.
+# L"OVE apps are zipped archives of lua code, not compiled code.
 # Ports should not need to override this.
 default supported_archs {noarch}
 
-# LÖVE apps don't vary by OS version but are packaged as an .app on macOS.
+# L"OVE apps don't vary by OS version but are packaged as an .app on macOS.
 # Ports should not need to override this.
 default platforms {{darwin any}}
 
-# LÖVE apps don't need to be configured or built, just zipped.
+# L"OVE apps don't need to be configured or built, just zipped.
 # Ports can override this if needed but ports that need to configure or build
 # can also add code in post-configure and post-build blocks.
 default use_configure {no}

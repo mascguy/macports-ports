@@ -18,7 +18,7 @@ platforms           {darwin any}
 
 description         Colored terminal output for Python's logging module
 long_description    The coloredlogs package enables colored terminal \
-                    output for Python’s logging module.
+                    output for Python's logging module.
 homepage            https://coloredlogs.readthedocs.io/
 
 python.versions     310 311 312 313 314

@@ -10,7 +10,7 @@ maintainers                     {ryandesign @ryandesign} {gmail.com:aggraef @agr
 license                         LGPL-3+
 
 description                     an interface to liblo, which implements \
-                                Berkeley’s Open Sound Control (OSC) protocol
+                                Berkeley's Open Sound Control (OSC) protocol
 
 long_description                ${name} provides ${description}. OSC is used \
                                 to exchange data between multimedia devices \

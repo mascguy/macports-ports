@@ -8,7 +8,7 @@ github.setup        ilai-deutel kibi 0.3.3 v
 github.tarball_from archive
 revision            0
 
-description         Text editor in ≤1024 lines of code, written in Rust
+description         Text editor in <=1024 lines of code, written in Rust
 
 long_description    A configurable text editor with UTF-8 support, \
                     incremental search, syntax highlighting, line numbers and more, \

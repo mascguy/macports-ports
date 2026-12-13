@@ -10,7 +10,7 @@ revision            2
 categories          ocaml devel
 maintainers         nomaintainer
 license             MIT
-description         Jane Street Capitalʼs logging library built on top of Async_unix
+description         Jane Street Capital's logging library built on top of Async_unix
 long_description    ${description}
 
 checksums           rmd160  c8cc7ea29f3d8c077b6a5b6b2e4887eed787048c \

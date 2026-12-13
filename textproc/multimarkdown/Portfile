@@ -27,7 +27,7 @@ long_description    MultiMarkdown, or MMD, is a tool to help turn \
                     It adds multiple syntax features (tables, footnotes, \
                     and citations, to name a few), in addition to the \
                     various output formats listed above (Markdown only \
-                    creates HTML). Additionally, it builds in “smart” \
+                    creates HTML). Additionally, it builds in "smart" \
                     typography for various languages (proper left- and \
                     right-sided quotes, for example).
 

@@ -38,7 +38,7 @@ worksrcdir          ${name}-srcdist-${version}
 depends_lib         port:readline
 
 # cc1: warnings being treated as errors
-# mercury_memory_zones.c: warning: format ‘%d’ expects type ‘int’, but argument 4 has type ‘long unsigned int’
+# mercury_memory_zones.c: warning: format '%d' expects type 'int', but argument 4 has type 'long unsigned int'
 patchfiles-append   patch-no-werror.diff
 
 # To build in parallel, pass:

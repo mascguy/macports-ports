@@ -64,7 +64,7 @@ notes "
 phpMyAdmin must be configured before it can be used.\
 Consult the documentation at file://${docroot}/doc/html/config.html
 
-A sample configuration file is installed at ${configsample}, but you mustn’t edit this file.\
+A sample configuration file is installed at ${configsample}, but you mustn't edit this file.\
 The file to edit is the real configuration file at ${configfile}.
 "
 

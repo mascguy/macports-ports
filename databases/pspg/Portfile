@@ -24,6 +24,6 @@ depends_lib         port:ncurses \
 configure.args      PANEL_LIBS=-lpanel \
                     --with-postgresql=no
 
-# args.c:305: error: ‘__SIZEOF_WCHAR_T__’ undeclared (first use in this function)
+# args.c:305: error: '__SIZEOF_WCHAR_T__' undeclared (first use in this function)
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2

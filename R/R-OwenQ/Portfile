@@ -11,7 +11,7 @@ maintainers         nomaintainer
 license             BSD
 description         Owen Q-function
 long_description    Evaluates the Owen Q-function for an integer value \
-                    of the degrees of freedom, by applying Owen’s algorithm.
+                    of the degrees of freedom, by applying Owen's algorithm.
 checksums           rmd160  caa5635adc54e15806fe2888f311166fc1249bc3 \
                     sha256  3e7cf54918b463352d2c38ef4914783d61e37eda891411f848cad9bc8d36e32b \
                     size    370778

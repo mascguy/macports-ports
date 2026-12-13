@@ -15,7 +15,7 @@ description         Fast implementation of the edit distance (Levenshtein distan
 long_description    {*}${description} This library simply implements \
                     Levenshtein distance with C++ and Cython. The \
                     algorithm used in this library is proposed by \
-                    Heikki Hyyrö, \"Explaining and extending the \
+                    Heikki Hyyr"o, \"Explaining and extending the \
                     bit-parallel approximate string matching algorithm \
                     of Myers\", (2001).
 

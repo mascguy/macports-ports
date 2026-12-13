@@ -32,7 +32,7 @@ depends_build       port:uthash
 configure.args-append       -Dtests=false
 configure.cppflags-append   -I${prefix}/include/uthash
 
-# dicom.h: error: wrong number of arguments specified for ‘deprecated’ attribute
+# dicom.h: error: wrong number of arguments specified for 'deprecated' attribute
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2
 

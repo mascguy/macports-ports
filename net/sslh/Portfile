@@ -41,7 +41,7 @@ depends_lib         port:libconfig-hr \
 depends_build-append \
                     port:conf2struct
 
-# gap.h:18: error: redefinition of typedef ‘gap_array’
+# gap.h:18: error: redefinition of typedef 'gap_array'
 compiler.blacklist-append \
                     {*gcc-[34].*}
 

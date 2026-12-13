@@ -9,7 +9,7 @@ revision            0
 platforms           {darwin any}
 maintainers         nomaintainer
 license             MIT
-description         Download data from Brazilʼs Population Census
+description         Download data from Brazil's Population Census
 long_description    {*}${description}
 homepage            https://ipeagit.github.io/censobr
 checksums           rmd160  095edef60519987d3014cb2bd00411e0d5fd02c1 \

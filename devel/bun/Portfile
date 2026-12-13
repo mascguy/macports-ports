@@ -10,13 +10,13 @@ PortGroup           github 1.0
 # and JS builtins). That cycle is broken the same way Homebrew-core does:
 # a checksummed previous-release zip is the bootstrap compiler.
 # JavaScriptCore is the checksummed prebuilt from oven-sh/WebKit (building
-# JSC from source is the build:release:local path and a 7–18 GB clone).
+# JSC from source is the build:release:local path and a 7-18 GB clone).
 #
 # Pins below match bun-v${version}:
-#   bootstrap bun  — pins.bun.version in scripts/build/ci-images/spec.ts
-#   WebKit         — WEBKIT_VERSION in scripts/build/deps/webkit.ts
-#   LLVM           — LLVM_VERSION_RANGE in scripts/build/tools.ts
-#   GIT_SHA        — tag revision (archive tarball has no .git)
+#   bootstrap bun  - pins.bun.version in scripts/build/ci-images/spec.ts
+#   WebKit         - WEBKIT_VERSION in scripts/build/deps/webkit.ts
+#   LLVM           - LLVM_VERSION_RANGE in scripts/build/tools.ts
+#   GIT_SHA        - tag revision (archive tarball has no .git)
 
 github.setup        oven-sh bun 1.4.5 bun-v
 github.tarball_from archive
@@ -147,7 +147,7 @@ platform darwin 22 {
     patchfiles-append patch-ventura-no-ld-new.diff
 }
 
-# Vendor C libraries (boringssl, zstd, …), cargo crates and node_modules
+# Vendor C libraries (boringssl, zstd, ...), cargo crates and node_modules
 # (esbuild) are still fetched during the bun install / ninja / cargo steps.
 # The top-level tarballs above are the ones MacPorts checksums.
 #

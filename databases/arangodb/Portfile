@@ -16,7 +16,7 @@ supported_archs     x86_64
 
 description         Multi-model database for documents, graphs, and key-values
 
-long_description    🥑 ArangoDB is a native multi-model database with \
+long_description    ArangoDB is a native multi-model database with \
                     flexible data models for documents, graphs, and \
                     key-values. Build high performance applications \
                     using a convenient SQL-like query language or \

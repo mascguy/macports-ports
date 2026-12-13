@@ -19,7 +19,7 @@ license             GPL-2+
 
 description         Translate PostScript and PDF to other vector formats
 
-long_description    pstoedit converts PostScript™ and PDF files to other \
+long_description    pstoedit converts PostScriptTM and PDF files to other \
                     vector graphic formats so that they can be edited \
                     graphically.
 

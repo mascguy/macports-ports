@@ -18,7 +18,7 @@ categories-append   devel
 maintainers         nomaintainer
 license             BSD
 
-description         General-purpose keymap management à-la Emacs.
+description         General-purpose keymap management `a-la Emacs.
 
 long_description    {*}${description}
 

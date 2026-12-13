@@ -3,22 +3,22 @@
 ### Notes
 # .NET File Hierarchy -- based on .NET 6.0
 # ${prefx}/share/dotnet
-# ├── LICENSE.txt                                   # provided by `dotnet-cli`
-# ├── ThirdPartyNotices.txt                         # provided by `dotnet-cli`
-# ├── dotnet                                        # main executable, provided by `dotnet-cli`
-# ├── host
-# │   └── fxr                                       # Host FX Resolver, provided by `dotnet-runtime-{version}`
-# ├── packs
-# │   ├── Microsoft.AspNetCore.App.Ref              # ASP.NET Core Targeting Pack, provided by `dotnet-sdk-{version}`
-# │   ├── Microsoft.NETCore.App.Host.{dotnet-rid}   # .NET AppHost Pack, provided by `dotnet-sdk-{version}`
-# │   ├── Microsoft.NETCore.App.Ref                 # .NET Targeting Pack, provided by `dotnet-sdk-{version}`
-# │   └── NETStandard.Library.Ref                   # .NET Standard Targeting Pack, not provided, see https://devblogs.microsoft.com/dotnet/the-future-of-net-standard/
-# ├── sdk                                           # provided by `dotnet-sdk-{version}`
-# ├── sdk-manifests                                 # provided by `dotnet-sdk-{version}`
-# ├── shared
-# │   ├── Microsoft.AspNetCore.App                  # provided by `aspnetcore-runtime-{version}`
-# │   └── Microsoft.NETCore.App                     # provided by `dotnet-runtime-{version}`
-# └── templates                                     # provided by `dotnet-sdk-{version}`
+# +-- LICENSE.txt                                   # provided by `dotnet-cli`
+# +-- ThirdPartyNotices.txt                         # provided by `dotnet-cli`
+# +-- dotnet                                        # main executable, provided by `dotnet-cli`
+# +-- host
+# |   +-- fxr                                       # Host FX Resolver, provided by `dotnet-runtime-{version}`
+# +-- packs
+# |   +-- Microsoft.AspNetCore.App.Ref              # ASP.NET Core Targeting Pack, provided by `dotnet-sdk-{version}`
+# |   +-- Microsoft.NETCore.App.Host.{dotnet-rid}   # .NET AppHost Pack, provided by `dotnet-sdk-{version}`
+# |   +-- Microsoft.NETCore.App.Ref                 # .NET Targeting Pack, provided by `dotnet-sdk-{version}`
+# |   +-- NETStandard.Library.Ref                   # .NET Standard Targeting Pack, not provided, see https://devblogs.microsoft.com/dotnet/the-future-of-net-standard/
+# +-- sdk                                           # provided by `dotnet-sdk-{version}`
+# +-- sdk-manifests                                 # provided by `dotnet-sdk-{version}`
+# +-- shared
+# |   +-- Microsoft.AspNetCore.App                  # provided by `aspnetcore-runtime-{version}`
+# |   +-- Microsoft.NETCore.App                     # provided by `dotnet-runtime-{version}`
+# +-- templates                                     # provided by `dotnet-sdk-{version}`
 ###
 
 PortSystem          1.0

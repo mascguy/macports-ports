@@ -20,7 +20,7 @@ description         Reimplementation of the Python stdlib smtpd.py based on asyn
 long_description    An asyncio based implementation of a server for \
                     RFC 5321 - Simple Mail Transfer Protocol (SMTP) \
                     and RFC 2033 - Local Mail Transfer Protocol \
-                    (LMTP). It is derived from Python 3’s smtpd.py \
+                    (LMTP). It is derived from Python 3's smtpd.py \
                     standard library module, and provides both a \
                     command line interface and an API for use in \
                     testing applications that send email.

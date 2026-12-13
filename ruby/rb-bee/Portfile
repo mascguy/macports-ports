@@ -14,7 +14,7 @@ supported_archs     noarch
 maintainers         nomaintainer
 description         Bee is a build tool running YAML files
 long_description    {*}${description} \
-                    These build files have a clean syntax à la Ant \
+                    These build files have a clean syntax `a la Ant \
                     and run as fast as make. They are made of shell \
                     commands, Ruby code or Bee tasks for platform \
                     independent builds.

@@ -19,7 +19,7 @@ license                 {GPL-2 OpenSSLException}
 long_description        Clam AntiVirus is a GPL anti-virus toolkit for UNIX. \
                         The main purpose of this software is the integration \
                         with mail servers (attachment scanning). This port supports \
-                        old Macs with Mac OS X 10.4–10.6 (Tiger, Leopard, Snow Leopard).
+                        old Macs with Mac OS X 10.4-10.6 (Tiger, Leopard, Snow Leopard).
 
 homepage                https://www.clamav.net
 master_sites            https://www.clamav.net/downloads/production

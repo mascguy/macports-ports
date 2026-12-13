@@ -37,5 +37,5 @@ depends_test-append port:R-caret \
                     port:R-rmarkdown \
                     port:R-tidymodels
 
-# Tests won’t run properly without R-mlr3verse being available.
+# Tests won't run properly without R-mlr3verse being available.
 test.run            no

@@ -22,7 +22,7 @@ long_description \
     other programming languages extended with XML processing capabilities, \
     browsers, database servers, XML message dispatchers, or smartphones. Its \
     architecture employes a modular design, which allows customizing the Zorba \
-    query processor to the environment’s needs. In particular the architecture \
+    query processor to the environment's needs. In particular the architecture \
     of the query processor allows a pluggable XML store (e.g. main memory, DOM \
     stores, persistent disk-based large stores, S3 stores).
 

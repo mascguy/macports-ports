@@ -32,7 +32,7 @@ name                gh
 
 homepage            https://cli.github.com
 
-description         GitHub’s official command line tool
+description         GitHub's official command line tool
 
 long_description    ${name} is GitHub on the command line. It brings pull \
                     requests, issues, and other GitHub concepts to the \

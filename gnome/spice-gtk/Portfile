@@ -84,7 +84,7 @@ configure.args      -Dgtk_doc=disabled \
                     -Dusbredir=enabled \
                     -Dwebdav=disabled
 
-# enums.h:380: error: expected ‘,’ or ‘}’ before ‘__attribute__’
+# enums.h:380: error: expected ',' or '}' before '__attribute__'
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2
 

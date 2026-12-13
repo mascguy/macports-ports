@@ -14,7 +14,7 @@ license                 BSD
 maintainers             nomaintainer
 
 description             classic solitaire game
-long_description        The imaginatively-titled “Freecell” is a Mac OS X \
+long_description        The imaginatively-titled "Freecell" is a Mac OS X \
                         version of the classic solitaire game.
 
 checksums               sha1 f1218b7c1251fab5991201cd3fe2b48cb5e07673 \

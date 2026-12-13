@@ -12,7 +12,7 @@ license                 BSD
 description             High-performance typed Python compiler
 long_description        LPython aggressively optimizes type-annotated \
                         Python code. It has several backends, including LLVM, \
-                        C, C++ and WASM. LPython’s primary tenet is speed.
+                        C, C++ and WASM. LPython's primary tenet is speed.
 homepage                https://lpython.org
 
 checksums               rmd160  01cdab5767af01d017339f79355c34e9ab2ec8d7 \

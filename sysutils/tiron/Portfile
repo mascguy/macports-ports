@@ -14,7 +14,7 @@ description         Reasonable Automation Engine
 
 long_description    \
     Tiron is an automation tool that's easy to use and aims to be as fast as \
-    possible. It’s agentless by using SSH and has a TUI for the outputs of \
+    possible. It's agentless by using SSH and has a TUI for the outputs of \
     the tasks.
 
 categories          sysutils

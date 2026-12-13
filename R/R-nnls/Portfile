@@ -8,7 +8,7 @@ revision            0
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2+
-description         The Lawson–Hanson algorithm for non-negative least squares
+description         The Lawson-Hanson algorithm for non-negative least squares
 long_description    {*}${description}
 checksums           rmd160  8cb814b18074af266bf4a52da16c67b99ec1de79 \
                     sha256  272f6174cfbab744486f7ec44a516cb5845663b28d38fe0b4d2a924673117fda \

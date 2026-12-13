@@ -53,8 +53,8 @@ platform darwin {
 makefile.override-delete \
                     INSTALL
 
-# dmtbdump2.c:1226: error: ‘for’ loop initial declaration used outside C99 mode
-# aeinstall.c:443: error: ‘ACPI_RESOURCE_EXTENDED_IRQ’ has no member named ‘Interrupts’
+# dmtbdump2.c:1226: error: 'for' loop initial declaration used outside C99 mode
+# aeinstall.c:443: error: 'ACPI_RESOURCE_EXTENDED_IRQ' has no member named 'Interrupts'
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2 {clang < 421}
 

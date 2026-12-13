@@ -12,7 +12,7 @@ license             MIT
 maintainers         {michaelld @michaelld} openmaintainer
 description         YAML 1.2 loader/dumper package for Python
 long_description    {*}${description}. \
-                    It is a derivative of Kirill Simonov’s PyYAML 3.11.
+                    It is a derivative of Kirill Simonov's PyYAML 3.11.
 homepage            https://yaml.readthedocs.io/
 
 platforms           {darwin any}

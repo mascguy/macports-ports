@@ -21,7 +21,7 @@ long_description        cddlib is a C implementation of the Double Description \
                         \n \
                         P = \{ x = (x_1, ..., x_d)^T : b - Ax >= 0 } \
                         \n \
-                        where A is a given m×d real matrix, b is a given \
+                        where A is a given mxd real matrix, b is a given \
                         m-vector, and 0 is the m-vector of all zeros.
 
 depends_lib-append      port:gmp

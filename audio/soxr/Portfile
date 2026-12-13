@@ -16,7 +16,7 @@ use_xz              yes
 maintainers         nomaintainer
 description         One-dimensional sample-rate conversion library
 long_description    The SoX Resampler library `libsoxr' performs \
-                    one-dimensional sample-rate conversion—it may be used, \
+                    one-dimensional sample-rate conversion-it may be used, \
                     for example, to resample PCM-encoded audio.\
                     \n\nIt aims to give fast and high quality results for any \
                     constant (rational or irrational) resampling ratio. \

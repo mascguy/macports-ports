@@ -17,7 +17,7 @@ description         Fortran library for MCMC calculations
 long_description    This Fortran 90 library can be used to do Markov chain Monte Carlo simulation \
                     from a posterior distribution of unknown model parameters defined \
                     by a likelihood function and prior. The likelihood is given \
-                    as “sum-of-squares” difference of observed values from modelled values.
+                    as "sum-of-squares" difference of observed values from modelled values.
 homepage            https://mjlaine.github.io/mcmcf90
 checksums           rmd160  2ef9feb1e1b30a07863c000cf8c2de11fe2e0bb8 \
                     sha256  112b9e1c07ca04e36adc4d0be01a8a919729edead1762218f0065cd206f9a3b2 \

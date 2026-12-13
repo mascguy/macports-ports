@@ -67,7 +67,7 @@ post-activate {
     file attributes ${prefix}/var/log/psync.log -permissions a+rw
 }
 
-# "PsyncX is officially unsupported" —http://psyncx.sourceforge.net/
+# "PsyncX is officially unsupported" -http://psyncx.sourceforge.net/
 livecheck.type      none
 
 notes "

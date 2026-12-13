@@ -9,7 +9,7 @@ revision            0
 platforms           {darwin any}
 maintainers         nomaintainer
 license             GPL-3
-description         Predictor identifier – nonparametric prediction
+description         Predictor identifier - nonparametric prediction
 long_description    {*}${description}
 homepage            https://github.com/zejiang-unsw/NPRED
 checksums           rmd160  19f63739425a27e2806742d56edfacda510689aa \

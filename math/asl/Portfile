@@ -46,7 +46,7 @@ variant threads description {builds multithreaded libraries, compiled using Open
 }
 
 # cc1: error: unrecognized command line option "-Wno-unused-result"
-# arith.h: error: expected ‘=’, ‘,’, ‘;’, ‘asm’ or ‘__attribute__’ before ‘byte’
+# arith.h: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'byte'
 compiler.blacklist-append       *gcc-4.0 *gcc-4.2
 
 # PowerPC support should be enabled manually

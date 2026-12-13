@@ -6,8 +6,8 @@ categories          textproc
 platforms           any
 supported_archs     noarch
 maintainers         nomaintainer
-description         XMLittré dictionary for stardict
-long_description    XMLittré dictionary for stardict.
+description         XMLittr'e dictionary for stardict
+long_description    XMLittr'e dictionary for stardict.
 homepage            http://francois.gannaz.free.fr/Littre/accueil.php
 master_sites        sourceforge:stardict
 checksums           md5 60252449ad6d9d3fee48ccba3412d127 \

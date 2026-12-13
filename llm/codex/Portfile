@@ -19,7 +19,7 @@ platforms           {darwin >= 19}
 supported_archs     arm64
 
 description         Codex CLI is a coding agent from OpenAI that runs locally on your computer.
-long_description    Codex CLI is OpenAI’s coding agent that you can run locally from your terminal. \
+long_description    Codex CLI is OpenAI's coding agent that you can run locally from your terminal. \
                     It can read, change, and run code on your machine in the selected directory.
 
 checksums           ${distname}${extract.suffix} \

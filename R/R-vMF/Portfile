@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3+
-description         Sampling from the von Mises–Fisher distribution
+description         Sampling from the von Mises-Fisher distribution
 long_description    {*}${description}
 checksums           rmd160  e5f6e465236423e88e073315496a257ceca79b2f \
                     sha256  8de4b13459d7ea291a95bd080678513cb829bee083760c95c2fd789ae94defef \

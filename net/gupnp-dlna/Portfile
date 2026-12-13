@@ -31,7 +31,7 @@ depends_lib-append  port:gstreamer1-gst-plugins-base \
                     port:gupnp \
                     port:libxml2
 
-# gupnp-dlna-profile-loader.c: error: redefinition of typedef ‘GUPnPDLNAProfileLoaderPrivate’
+# gupnp-dlna-profile-loader.c: error: redefinition of typedef 'GUPnPDLNAProfileLoaderPrivate'
 compiler.blacklist  *gcc-3.* *gcc-4.* {clang < 300}
 
 configure.args-append \

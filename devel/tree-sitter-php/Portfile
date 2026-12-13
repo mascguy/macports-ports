@@ -22,5 +22,5 @@ checksums           rmd160  4593e6fece3b4234c414137cc546c2ab7fcebb2b \
 
 worksrcdir          ${worksrcdir}/php/src
 
-# scanner.h: error: ‘for’ loop initial declaration used outside C99 mode
+# scanner.h: error: 'for' loop initial declaration used outside C99 mode
 configure.cflags-append -std=c99

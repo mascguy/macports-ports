@@ -96,7 +96,7 @@ gobject_introspection   yes
 
 # fatal error: 'stdatomic.h' file not found
 compiler.blacklist-append {clang < 700}
-# requires support for C11 (redefinition of typedef ‘GstTestHTTPSrc’ at elements/test_http_src.c:101)
+# requires support for C11 (redefinition of typedef 'GstTestHTTPSrc' at elements/test_http_src.c:101)
 compiler.c_standard         2011
 # OpenExr requires C++11
 compiler.cxx_standard       2011

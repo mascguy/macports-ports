@@ -127,7 +127,7 @@ platform darwin {
     }
 }
 
-# FFmpeg variant selection — declared in common scope so Python subports inherit them
+# FFmpeg variant selection - declared in common scope so Python subports inherit them
 variant ffmpeg6 conflicts ffmpeg7 ffmpeg8 description {Link against ffmpeg 6} {
     ffmpeg.version 6
 }

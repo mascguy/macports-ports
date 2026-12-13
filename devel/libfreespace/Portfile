@@ -10,7 +10,7 @@ categories          devel
 description         library for developing applications using Hillcrest Labs Freespace Devices
 long_description \
     The libfreespace library enables rapid development of applications for \
-    Hillcrest Labs Freespace® devices. libfreespace provides access to extended \
+    Hillcrest Labs Freespace(R) devices. libfreespace provides access to extended \
     information beyond mouse, keyboard and consumer page functionality through \
     calibrated acceleration, rotational velocity measurements and \
     calibrated sensor orientation.

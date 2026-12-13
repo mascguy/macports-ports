@@ -48,7 +48,7 @@ if {${os.platform} eq "darwin" && ${os.major} > 15} {
 
 description             The Rust package manager
 
-long_description        Cargo downloads your Rust project’s dependencies and \
+long_description        Cargo downloads your Rust project's dependencies and \
                         compiles your project.
 
 homepage                https://crates.io

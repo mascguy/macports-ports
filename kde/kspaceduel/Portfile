@@ -12,7 +12,7 @@ maintainers         nomaintainer
 description         In KSpaceduel each of two possible players controls a \
                     satellite spaceship orbiting the sun. 
 long_description    ${description} As the game progresses players have to \
-                    eliminate opponent’s spacecraft.
+                    eliminate opponent's spacecraft.
 platforms           darwin
 homepage            http://games.kde.org/game.php?game=kspaceduel
 master_sites        kde:stable/${version}/src

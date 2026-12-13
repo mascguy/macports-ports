@@ -7,7 +7,7 @@ R.setup             cran cran alpha.correction.bh 0.0.1
 revision            1
 maintainers         nomaintainer
 license             MIT
-description         Benjamini–Hochberg Alpha correction
+description         Benjamini-Hochberg Alpha correction
 long_description    {*}${description}
 checksums           rmd160  b58e85b8c33eb4d24c7823c48ce2d1c20534790e \
                     sha256  1a3f8cfcebaa30d7f79408ccb762ad3ddf7af4081b2496f4f0aac54521489fe7 \

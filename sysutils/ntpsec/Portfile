@@ -21,7 +21,7 @@ maintainers         {fwright.net:fw @fhgwright} openmaintainer
 description         A secure, hardened, and improved implementation of NTP
 license             Permissive
 long_description    A secure, hardened, and improved implementation of Network \
-                    Time Protocol derived from NTP Classic, Dave Mills’s original.
+                    Time Protocol derived from NTP Classic, Dave Mills's original.
 homepage            https://www.ntpsec.org/
 
 conflicts           ntp openntpd

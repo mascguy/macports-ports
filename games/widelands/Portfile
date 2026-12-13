@@ -47,7 +47,7 @@ if {${subport} eq ${name}} {
     conflicts           ${name}-devel
 
     long_description {*}${description}: \
-        Widelands is a real-time strategy game with singleplayer campaigns and a multiplayer mode. The game was inspired by Settlers II™ (© Bluebyte) but has significantly more variety and depth to it.
+        Widelands is a real-time strategy game with singleplayer campaigns and a multiplayer mode. The game was inspired by Settlers IITM ((c) Bluebyte) but has significantly more variety and depth to it.
 } else {
 
     # devel

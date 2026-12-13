@@ -13,7 +13,7 @@ categories              devel aqua
 license                 MIT
 maintainers             {i0ntempest @i0ntempest} openmaintainer
 description             Generate pair records for iOS and save them
-long_description        A tiny cross-platform GUI (egui/eframe) for working with iOS pairing files and developer settings—built\
+long_description        A tiny cross-platform GUI (egui/eframe) for working with iOS pairing files and developer settings-built\
                         on top of the idevice Rust crate.
 
 checksums               ${distname}${extract.suffix} \

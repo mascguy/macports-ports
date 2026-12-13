@@ -11,7 +11,7 @@ categories          graphics
 license             GPL-3
 maintainers         nomaintainer
 description         Select raw processing routines
-long_description    This is a project that aims to make some of RawTherapeeʼs highly optimized raw processing routines readily available for other FOSS photo editing software.
+long_description    This is a project that aims to make some of RawTherapee's highly optimized raw processing routines readily available for other FOSS photo editing software.
 checksums           rmd160  27814295ac9029a8d1c91a8b08774414751f7b6d \
                     sha256  a85bac0d67fc08ceaf61a7deeedff5ffaf8edabcebeb9a59924df378efc800f6 \
                     size    159040

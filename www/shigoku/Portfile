@@ -16,7 +16,7 @@ maintainers         {@barracuda156 macos-powerpc.org:barracuda} openmaintainer
 description         TUI anime browser/player with added support for manga
 long_description    ${name} is a portable terminal UI for browsing anime \
                     via AniList/MAL, resolving streams through pluggable providers \
-                    and playing them in mpv/mplayer — with Kitty-/sixel-graphics cover \
+                    and playing them in mpv/mplayer - with Kitty-/sixel-graphics cover \
                     art, SQLite-backed resume/watch history and truecolor rendering. \
                     ${name}-manga is a TUI manga browser with SDL-based reader.
 

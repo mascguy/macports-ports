@@ -27,7 +27,7 @@ depends_lib-append  port:R-broom \
                     port:R-rlang \
                     port:R-tibble
 
-# Packages unavailable to check Rd xrefs: ‘effects’, ‘rockchalk’, ‘pequod’
+# Packages unavailable to check Rd xrefs: 'effects', 'rockchalk', 'pequod'
 # These are not strictly required (as well as brms and rstanarm),
 # but adding those which are available in MacPorts already.
 depends_test-append port:R-brms \

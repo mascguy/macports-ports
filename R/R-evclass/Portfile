@@ -9,7 +9,7 @@ categories-append   math
 maintainers         nomaintainer
 license             GPL-3
 description         Evidential distance-based classification
-long_description    Different evidential classifiers, which provide outputs in the form of Dempster–Shafer mass functions. \
+long_description    Different evidential classifiers, which provide outputs in the form of Dempster-Shafer mass functions. \
                     The methods are: the evidential K-nearest neighbor rule, the evidential neural network, \
                     radial basis function neural networks, logistic regression, feed-forward neural networks.
 checksums           rmd160  80ece1e1f221c09f94fc60af733b2354d6bccaf4 \

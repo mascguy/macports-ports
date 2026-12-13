@@ -61,7 +61,7 @@ post-patch {
 }
 
 post-build {
-    # -9° slant matches application icons introduced in OS X Yosemite.
+    # -9^0 slant matches application icons introduced in OS X Yosemite.
     system -W ${workpath} \
         "${prefix}/lib/ImageMagick7/bin/magick [shellescape ${love.dir}/graphics/pieces/4.png] -filter box -resize 894x894 -background none -rotate -9 icon.png"
 }

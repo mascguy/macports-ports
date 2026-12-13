@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2+
-description         Locally Gaussian distributions – estimation and methods
+description         Locally Gaussian distributions - estimation and methods
 long_description    {*}${description}
 checksums           rmd160  47d58d799d2b0737bd5a9413fdf35c404b6e4a60 \
                     sha256  6077884b3bd917b28384908822e6e7231a8324d75fad4547f3644d68309d34eb \

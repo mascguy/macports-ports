@@ -8,12 +8,12 @@ github.setup        peters horizon 0.2.7 v
 revision            0
 
 description         \
-    GPU-accelerated spatial terminal observatory — manage terminals, \
+    GPU-accelerated spatial terminal observatory - manage terminals, \
     AI agents, and dev tools on an infinite canvas
 
 long_description    \
     Tabbed terminals hide your work. Tiled terminals box you in. Horizon \
-    gives you a canvas — an infinite 2D surface where every terminal lives as \
+    gives you a canvas - an infinite 2D surface where every terminal lives as \
     a panel you can place, resize, and group however you want. \
     Think of it as a whiteboard for your terminal sessions with a structured \
     workflow on top. Start with color-coded workspaces, launch preset panels, \

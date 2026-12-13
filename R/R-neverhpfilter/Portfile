@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3
-description         Alternative to the Hodrick–Prescott filter
+description         Alternative to the Hodrick-Prescott filter
 long_description    {*}${description}
 homepage            https://justinmshea.github.io/neverhpfilter
 checksums           rmd160  9e1b1899ea19a218e314c4a0fd124834fefd555c \

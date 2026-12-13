@@ -26,7 +26,7 @@ depends_build   path:bin/pkg-config:pkgconfig
 depends_lib     port:gtkmm \
                 port:libgnomecanvas
 
-# error: expected nested-name-specifier before ‘GTypeIsAPointerFunc’
+# error: expected nested-name-specifier before 'GTypeIsAPointerFunc'
 # Undefined symbols: "__Z8get_defsB5cxx11mPFbmE"
 compiler.cxx_standard \
                 2011

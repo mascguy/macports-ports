@@ -8,9 +8,9 @@ revision            0
 categories-append   math
 license             BSD
 maintainers         nomaintainer
-description         Modern Fortran implementation of the DDEABM Adams–Bashforth algorithm
+description         Modern Fortran implementation of the DDEABM Adams-Bashforth algorithm
 long_description    This is a modern object-oriented Fortran implementation \
-                    of the DDEABM Adams–Bashforth–Moulton ODE solver. \
+                    of the DDEABM Adams-Bashforth-Moulton ODE solver. \
                     The original Fortran 77 code was obtained from the SLATEC library. \
                     It has been extensively refactored.
 checksums           rmd160  3757c02a4704c78874bc1d1cda75ecee18200d9b \

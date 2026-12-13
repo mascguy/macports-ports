@@ -22,5 +22,5 @@ checksums           rmd160  4b2fae7de68d17a4f04d41ec3b3bbf0d69127572 \
 
 worksrcdir          ${worksrcdir}/src
 
-# scanner.h: error: ‘for’ loop initial declaration used outside C99 mode
+# scanner.h: error: 'for' loop initial declaration used outside C99 mode
 configure.cflags-append -std=c99

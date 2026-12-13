@@ -41,7 +41,7 @@ post-extract {
 }
 
 # One header is missed:
-# error: field ‘ifru_addr’ has incomplete type
+# error: field 'ifru_addr' has incomplete type
 patchfiles-append   patch-fix-includes.diff
 
 # -isystem has the added benefit of moving the include

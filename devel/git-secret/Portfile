@@ -21,7 +21,7 @@ checksums               rmd160  0857b9ddc544bf797628fcc15f1d9f01411fb4ff \
 
 description             Bash tool to store private data inside a git repo.
 long_description        A bash tool to store your private data inside a git \
-                        repo. How’s that? Basically, it just encrypts, using \
+                        repo. How's that? Basically, it just encrypts, using \
                         gpg, the tracked files with the public keys of all \
                         the users that you trust. So everyone of them can \
                         decrypt these files using only their personal secret \
@@ -29,7 +29,7 @@ long_description        A bash tool to store your private data inside a git \
                         stuff?  Well, to make it easier for everyone to \
                         manage access rights.  There are no passwords that \
                         change. When someone is out - just delete their \
-                        public key, reencrypt the files, and they won’t be \
+                        public key, reencrypt the files, and they won't be \
                         able to decrypt secrets anymore.
 
 depends_run             bin:bash:bash \

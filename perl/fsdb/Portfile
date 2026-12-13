@@ -30,7 +30,7 @@ long_description    Fsdb, the flatfile streaming database, is a \
                     package of commands for manipulating flat-ASCII \
                     databases from shell scripts. Fsdb is useful to \
                     process medium amounts of data (with very little \
-                    data you’d do it by hand, with megabytes you \
+                    data you'd do it by hand, with megabytes you \
                     might want a real database).
 
 depends_lib-append  port:gzip \

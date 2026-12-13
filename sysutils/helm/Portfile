@@ -542,7 +542,7 @@ if {${subport} == ${name}} {
     github.tarball_from tarball
 
     description         Kubernetes package manager
-    long_description    Helps you manage Kubernetes applications — Helm Charts \
+    long_description    Helps you manage Kubernetes applications - Helm Charts \
                         help you define, install, and upgrade even the most \
                         complex Kubernetes application.
 

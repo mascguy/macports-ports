@@ -178,7 +178,7 @@ build {
 
             # libociei is special: it's not linked to; it's dynamically loaded at
             # runtime by libclntsh. Oracle says you have to set DYLD_LIBRARY_PATH
-            # to include ${lib_dir}, but adding an rpath works too—but rpath only
+            # to include ${lib_dir}, but adding an rpath works too-but rpath only
             # exists on Leopard and newer.
             if {${os.major} > 8 && [string match "*/libclntsh.dylib*" ${lib}]} {
                 system "install_name_tool -add_rpath ${lib_dir} ${lib}"

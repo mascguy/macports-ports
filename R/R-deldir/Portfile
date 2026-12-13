@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2+
-description         Delaunay triangulation and Dirichlet (Voronoï) tessellation
+description         Delaunay triangulation and Dirichlet (Vorono"i) tessellation
 long_description    {*}${description}
 checksums           rmd160  f2951d046eada921229dbedd4056e9428d8a9412 \
                     sha256  d418acb28ec3707b6d64c7466d0cefbb49b098537f37558d8f7a5befd34a4653 \

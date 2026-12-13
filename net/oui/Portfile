@@ -16,7 +16,7 @@ categories          net
 description         MAC Address CLI Toolkit
 
 long_description    Look up MAC Address vendors and convert MAC Addresses \
-                    to other formats — offline and at the console.
+                    to other formats - offline and at the console.
 
 maintainers         {stunninglyclear.com:matt @thatmattlove} openmaintainer
 

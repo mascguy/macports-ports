@@ -13,7 +13,7 @@ maintainers         {aronnax @lpsinger} openmaintainer
 
 description         Speedy Cosmic Ray Annihilation Package in Python
 long_description    Astro-SCRAPPY is designed to detect cosmic rays in images \
-                    (numpy arrays), originally based on Pieter van Dokkum’s L.A.Cosmic algorithm.
+                    (numpy arrays), originally based on Pieter van Dokkum's L.A.Cosmic algorithm.
 
 homepage            https://github.com/astropy/astroscrappy
 

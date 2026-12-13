@@ -16,7 +16,7 @@ maintainers         nomaintainer
 
 description         The fastest pure-Python PEG parser I can muster
 long_description    Parsimonious aims to be the fastest arbitrary-lookahead \
-                    parser written in pure Python—and the most usable. It's \
+                    parser written in pure Python-and the most usable. It's \
                     based on parsing expression grammars (PEGs), which means \
                     you feed it a simplified sort of EBNF notation.
 

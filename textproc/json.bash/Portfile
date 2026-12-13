@@ -21,7 +21,7 @@ long_description    \
     arguments, environment variables, shell pipelines and shell scripts. It \
     glues together data from these sources, giving it enough structure to \
     make the data easy to consume reliably in downstream programs. It\'s \
-    something like a reverse tee — it pulls together data sources, using JSON \
+    something like a reverse tee - it pulls together data sources, using JSON \
     to represent the aggregation. It\'s not an alternative to to \
     data-processing tools like jq, rather it helps assemble JSON to send into \
     JSON-consuming tools like jq.

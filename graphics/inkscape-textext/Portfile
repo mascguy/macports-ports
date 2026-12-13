@@ -19,7 +19,7 @@ use_configure           no
 
 description             LaTeX typesetting in Inkscape
 
-long_description        Textext provides re-editable LaTeX objects to Inkscape’s \
+long_description        Textext provides re-editable LaTeX objects to Inkscape's \
                         repertoire.
 
 checksums               sha256  afc3b5a4423b299e4a60f7e0403c5fe3ded54ce47cb999defb66273c2cc8663e \

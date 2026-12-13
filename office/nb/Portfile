@@ -10,7 +10,7 @@ revision            0
 homepage            https://xwmx.github.io/nb/
 
 description         \
-    ${name} is a command line and local web note‑taking, bookmarking, \
+    ${name} is a command line and local web note-taking, bookmarking, \
     archiving, and knowledge base application.
 
 long_description    \

@@ -10,7 +10,7 @@ revision            0
 
 license             BSD
 maintainers         {mps @Schamschula} openmaintainer
-description         Panel Material UI – a library that brings the sleek design and \
+description         Panel Material UI - a library that brings the sleek design and \
                     comprehensive component set of Material UI into the world of Panel.
 long_description    {*}${description}
 homepage            https://github.com/panel-extensions/panel-material-ui

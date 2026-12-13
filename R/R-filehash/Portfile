@@ -9,7 +9,7 @@ revision            0
 categories-append   devel
 maintainers         nomaintainer
 license             GPL-2+
-description         Simple key–value database
+description         Simple key-value database
 long_description    {*}${description}
 homepage            https://github.com/rdpeng/filehash
 checksums           rmd160  ceaaa796a3336e7e76d6c8ba0ce0dd05a69a99bc \

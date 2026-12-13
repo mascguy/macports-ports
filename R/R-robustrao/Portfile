@@ -9,7 +9,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3
-description         Extended Rao–Stirling diversity index to handle missing data
+description         Extended Rao-Stirling diversity index to handle missing data
 long_description    {*}${description}
 homepage            https://gitlab.com/mc.calatrava.moreno/robustrao
 checksums           rmd160  f781f6e5c57568cc66a68087c9d551ce4d174684 \

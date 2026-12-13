@@ -49,7 +49,7 @@ configure.args-append   --with-pidfile=${prefix}/var/run/${name}/${name}.pid \
                         --enable-dnscrypt \
                         --disable-dsa
 
-# util/net_help.c: error: ‘for’ loop initial declaration used outside C99 mode
+# util/net_help.c: error: 'for' loop initial declaration used outside C99 mode
 configure.cflags-append -std=c99
 
 if {${os.platform} eq "darwin" && ${os.major} == 10} {

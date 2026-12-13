@@ -16,7 +16,7 @@ long_description    a suite of programs for integrated autonomic \
                     computers. Cfengine 3 is a significant rewrite \
                     of underlying cfengine technology which \
                     preserves the core principles and methodology \
-                    of cfengine2’s approach.
+                    of cfengine2's approach.
 
 homepage            https://cfengine.com
 master_sites        https://cfengine-package-repos.s3.amazonaws.com/tarballs/

@@ -50,7 +50,7 @@ if {${os.platform} eq "darwin" && ${os.major} < 13} {
                     -DCMAKE_RANLIB=${prefix}/bin/ranlib
 }
 
-# platform_builtin_keys.c: error: ‘for’ loop initial declaration used outside C99 mode
+# platform_builtin_keys.c: error: 'for' loop initial declaration used outside C99 mode
 configure.cflags-append \
                     -std=c99
 

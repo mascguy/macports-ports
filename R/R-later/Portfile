@@ -14,7 +14,7 @@ license             MIT
 description         The fastest delimited reader for R
 long_description    Schedule an R function or formula to run \
                     after a specified period of time. \
-                    Similar to JavaScript’s setTimeout function.
+                    Similar to JavaScript's setTimeout function.
 homepage            https://r-lib.github.io/later
 checksums           rmd160  c3aadf5c331f340de8922648a774e238b66b17e7 \
                     sha256  058f0055b06d98bf1a95b1b485322c416437fed1790b8ad1373c6d29c9ec42b1 \

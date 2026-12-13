@@ -15,7 +15,7 @@ description                     sparse dynamic arrays
 long_description \
     PHP Judy implements sparse dynamic arrays (a.k.a Judy arrays). A Judy array \
     consumes memory only when it is populated, yet can grow to take advantage of \
-    all available memory if desired. Judy’s key benefits are scalability, high \
+    all available memory if desired. Judy's key benefits are scalability, high \
     performance, and memory efficiency.
 
 github.tarball_from             archive

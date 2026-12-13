@@ -29,7 +29,7 @@ patchfiles              patch-configure.diff
 
 platform darwin 10 powerpc {
     # Otherwise Rosetta build fails:
-    # test_perf.c: error: unknown register name ‘edx’ in ‘asm’
+    # test_perf.c: error: unknown register name 'edx' in 'asm'
     configure.args-append \
                         powerpc-apple-darwin${os.major}
 }

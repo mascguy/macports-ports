@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             {GPL-2 GPL-3}
-description         Siena – Simulation Investigation for Empirical Network Analysis
+description         Siena - Simulation Investigation for Empirical Network Analysis
 long_description    {*}${description}
 homepage            https://github.com/stocnet/rsiena
 checksums           rmd160  dce5d3d95188d1ad67e5d99894f0570038169755 \

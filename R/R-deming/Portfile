@@ -9,7 +9,7 @@ categories-append   math
 platforms           {darwin any}
 maintainers         nomaintainer
 license             LGPL-2+
-description         Generalized Deming regression, Theil–Sen regression \
+description         Generalized Deming regression, Theil-Sen regression \
                     and passing-bablock regression functions
 long_description    {*}${description}
 checksums           rmd160  6fcaf654c8779836f2f0fbdf2d8d2cdee2a4b847 \

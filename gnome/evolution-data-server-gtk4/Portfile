@@ -7,7 +7,7 @@ PortGroup           active_variants 1.1
 set real_name       evolution-data-server
 name                ${real_name}-gtk4
 conflicts           ${real_name}
-# We do not need the latest version, and it won’t build
+# We do not need the latest version, and it won't build
 # anyway due to required dependencies.
 version             3.52.4
 revision            3

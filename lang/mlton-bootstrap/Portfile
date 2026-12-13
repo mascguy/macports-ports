@@ -43,7 +43,7 @@ if {${configure.build_arch} eq "ppc"} {
     if {${os.major} > 18} {
         version     20210117
         revision    0
-        # What can we do…
+        # What can we do...
         distfiles   mlton-${version}-1.amd64-darwin-19.6.gmp-homebrew.tgz
         checksums   rmd160  fbceabd8dac11cff7f839f953391596a3f6222ed \
                     sha256  4f50973e9ec47ffb3e7ce5ecd14996e3894779eec788ce464e6c9a903719cf28 \
@@ -69,7 +69,7 @@ if {${configure.build_arch} eq "ppc"} {
         patchfiles-append \
                     patch-${version}.diff
     } else {
-        # 20180207 is too new for 10.6–10.7: https://github.com/MLton/mlton/issues/502
+        # 20180207 is too new for 10.6-10.7: https://github.com/MLton/mlton/issues/502
         version     20130715
         revision    0
         distfiles   mlton-${version}-1.amd64-darwin.gmp-macports.tgz

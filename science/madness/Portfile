@@ -53,7 +53,7 @@ patchfiles          0001-CMakeLists-support-ppc.patch \
                     0002-Do-not-build-chem-it-is-broken.patch \
                     0003-Do-not-build-apps-they-depend-on-chem.patch
 
-# We do not use these at the moment, but let’s fix them anyway:
+# We do not use these at the moment, but let's fix them anyway:
 post-patch {
     reinplace "s,/usr/bin/env python3,${configure.python}," \
                     {*}[glob ${worksrcpath}/src/apps/cc2/*.py] \
@@ -132,7 +132,7 @@ variant gperftools description "Build with gperftools support" {
 }
 
 variant tests description "Build and run tests" {
-    # Tests 54–65 are expected to fail presently, since they depend on libMADchem, which we disable; see above.
+    # Tests 54-65 are expected to fail presently, since they depend on libMADchem, which we disable; see above.
     configure.pre_args-replace \
                     -DCMAKE_BUILD_WITH_INSTALL_RPATH:BOOL=ON \
                     -DCMAKE_BUILD_WITH_INSTALL_RPATH:BOOL=OFF

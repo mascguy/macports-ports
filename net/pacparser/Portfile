@@ -30,7 +30,7 @@ build.args-append   -C ${worksrcpath}/src
 legacysupport.newest_darwin_requires_legacy 15
 
 # Pre-700 system Clang lacks <stdatomic.h>
-# quickjs.c:71269: error: ‘__ATOMIC_SEQ_CST’ undeclared
+# quickjs.c:71269: error: '__ATOMIC_SEQ_CST' undeclared
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2 {clang < 700}
 

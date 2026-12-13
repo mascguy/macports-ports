@@ -12,7 +12,7 @@ revision            6
 
 categories          science
 maintainers         {thibaut @paumard} openmaintainer
-description         Langage Objet pour la RElativité NumériquE
+description         Langage Objet pour la RElativit'e Num'eriquE
 long_description    LORENE is a set of C++ classes to solve various problems \
                     arising in numerical relativity, and more generally in \
                     computational astrophysics. It provides tools to solve \

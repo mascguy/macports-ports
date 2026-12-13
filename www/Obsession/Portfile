@@ -44,7 +44,7 @@ long_description    The Obsession Hotline client aims to be a modern alternative
                     It supports Shift-JIS encoding for Japanese users or for browsing Japanese servers. \
                     It is written using Qt and should compile and work out of the box on macOS, Linux and Windows.
 
-# error: ISO C++ forbids initialization of member ‘encryption’
+# error: ISO C++ forbids initialization of member 'encryption'
 # https://github.com/tjohnman/Obsession/issues/41
 compiler.cxx_standard 2011
 

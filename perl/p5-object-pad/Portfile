@@ -26,8 +26,8 @@ if {${perl5.major} != ""} {
 
     # uses C99-style struct assignments
     compiler.c_standard 1999
-    # class.c:291: error: ‘ClassMeta’ has no member named ‘cls’
-    # class.c:988: error: ‘ParamMeta’ has no member named ‘adjust’
+    # class.c:291: error: 'ClassMeta' has no member named 'cls'
+    # class.c:988: error: 'ParamMeta' has no member named 'adjust'
     compiler.blacklist-append \
                         *gcc-4.0 *gcc-4.2
 

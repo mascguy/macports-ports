@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3
-description         Independence testing via Hilbert–Schmidt independence criterion
+description         Independence testing via Hilbert-Schmidt independence criterion
 long_description    {*}${description}
 checksums           rmd160  82274886800225447bf20aaf96e9a23e335b7916 \
                     sha256  94c86473790cf69f11c68ed8ba9d6ae98218c7c69b7a9a093f235d175cf83db0 \

@@ -12,7 +12,7 @@ categories-append   math
 license             BSD
 maintainers         nomaintainer
 description         Multidimensional B-Spline interpolation of data on a regular grid
-long_description    The library provides subroutines for 1D–6D interpolation \
+long_description    The library provides subroutines for 1D-6D interpolation \
                     and extrapolation using B-splines. The code is written in modern Fortran \
                     (i.e., Fortran 2003+). There are two ways to use the module, \
                     via a basic subroutine interface and an object-oriented interface. \

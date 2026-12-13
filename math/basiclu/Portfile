@@ -30,7 +30,7 @@ post-patch {
 
 compiler.c_standard     1999
 
-# error: ‘for’ loop initial declaration used outside C99 mode
+# error: 'for' loop initial declaration used outside C99 mode
 configure.cflags-append -std=c99
 
 # CLOCK_MONOTONIC_RAW

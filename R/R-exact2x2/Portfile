@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3
-description         Exact tests and confidence intervals for 2×2 tables
+description         Exact tests and confidence intervals for 2x2 tables
 long_description    {*}${description}
 checksums           rmd160  41d88a810a64ded7494132644b55961248d32b41 \
                     sha256  82ceea6725bea556c455056a4f287b6675318fd62a466b962689719a25b51d53 \

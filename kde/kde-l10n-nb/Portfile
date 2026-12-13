@@ -8,7 +8,7 @@ version         4.14.3
 categories      kde kde4
 maintainers     nomaintainer
 license         {LGPL-2.1 LGPL-3+ GPL-2+ MIT BSD}
-description     KDE Norwegian Bokmål language files.
+description     KDE Norwegian Bokmal language files.
 long_description \
                 {*}${description}
 platforms       any
@@ -29,7 +29,7 @@ if {![variant_isset docs]} {
 
 post-destroot {
     xinstall -d -m 755 ${destroot}${prefix}/share/doc/kde-installed-packages
-    system "touch ${destroot}${prefix}/share/doc/kde-installed-packages/kde-l10n-norwegian-bokmål"
+    system "touch ${destroot}${prefix}/share/doc/kde-installed-packages/kde-l10n-norwegian-bokmal"
 }
 
 livecheck.type  none

@@ -10,7 +10,7 @@ platforms           {darwin any}
 categories-append   math
 maintainers         nomaintainer
 license             {BSD GPL-2+}
-description         Padé approximant coefficients
+description         Pad'e approximant coefficients
 long_description    {*}${description}
 homepage            https://github.com/aadler/Pade
 checksums           rmd160  b4dac5645116c63e9b9be37f2a20889182567160 \

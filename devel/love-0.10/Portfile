@@ -18,7 +18,7 @@ license             zlib
 
 description         2D game development framework (${branch}.x branch)
 
-long_description    LÖVE is a 2D game development framework. This port tracks the \
+long_description    L"OVE is a 2D game development framework. This port tracks the \
                     ${branch}.x branch.
 
 homepage            https://love2d.org

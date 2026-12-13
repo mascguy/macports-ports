@@ -41,7 +41,7 @@ post-patch {
         ${worksrcpath}/CMakeLists.txt
 }
 
-# stubby-ui-helper.c: error: ‘for’ loop initial declaration used outside C99 mode
+# stubby-ui-helper.c: error: 'for' loop initial declaration used outside C99 mode
 configure.cflags-append -std=c99
 
 post-destroot {

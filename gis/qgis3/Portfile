@@ -115,7 +115,7 @@ post-patch {
     reinplace -E "s|@PREFIX@|${prefix}|g" \
         ${worksrcpath}/mac/app.info.plist.in
 
-    # Handle QGIS Fix #11399 which doesn’t seem to work anymore
+    # Handle QGIS Fix #11399 which doesn't seem to work anymore
     reinplace -E "s|#ifdef Q_OS_MAC$|#if 0|" \
         ${worksrcpath}/src/app/layout/qgslayoutdesignerdialog.cpp
 
@@ -368,7 +368,7 @@ pre-configure {
 variant server description "Builds with the server (FCGI) option" {
     depends_lib-append      port:fcgi
     pre-configure {
-        return -code error "The +server option is currently broken (doesn’t link properly)"
+        return -code error "The +server option is currently broken (doesn't link properly)"
     }
     configure.args-replace  -DWITH_SERVER=OFF -DWITH_SERVER=ON
 }
@@ -380,7 +380,7 @@ post-configure {
 }
 
 post-destroot {
-    # qgis_bench app doesn’t link properly. Who uses this anyway????
+    # qgis_bench app doesn't link properly. Who uses this anyway????
     delete ${destroot}${applications_dir}/${app_name}.app/Contents/MacOS/bin/qgis_bench.app
 }
 

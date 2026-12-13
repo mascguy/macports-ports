@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2
-description         High-performance implementation of the Naïve Bayes algorithm
+description         High-performance implementation of the Na"ive Bayes algorithm
 long_description    {*}${description}
 homepage            https://majkamichal.github.io/naivebayes
 checksums           rmd160  20b05dc3cee0501a86895e4fa748472e04d092d0 \

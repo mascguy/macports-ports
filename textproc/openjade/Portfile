@@ -9,7 +9,7 @@ revision        11
 categories      textproc
 license         MIT
 maintainers     {gmail.com:tlockhart1976 @lockhart} openmaintainer
-description     James Clark’s implementation of DSSSL
+description     James Clark's implementation of DSSSL
 long_description \
     OpenJade is an implementation of ISO/IEC 10179:1996 \
     standard DSSSL language.

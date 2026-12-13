@@ -7,7 +7,7 @@ R.setup             cran charlie.casper ldbounds 2.0.2
 revision            1
 maintainers         nomaintainer
 license             GPL-2+
-description         Lan–DeMets method for group sequential boundaries
+description         Lan-DeMets method for group sequential boundaries
 long_description    {*}${description}
 checksums           rmd160  8c2a7f00759c94e4c6f2fffc27f100e992093d62 \
                     sha256  a98d8498e46fd814957e7d47a6bf3d27649885ed840c0753469f268b8942bda7 \

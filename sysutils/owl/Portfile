@@ -37,7 +37,7 @@ configure.cmd       ${worksrcpath}/configure
 # Should not use CommandLineTools:
 use_xcode           yes
 
-# OwlKnownClientsManager.m: error: ‘for’ loop initial declaration used outside C99 mode
+# OwlKnownClientsManager.m: error: 'for' loop initial declaration used outside C99 mode
 # OwlKnownClientsManager.m: error: 'for' loop initial declarations are only allowed in C99 or C11
 # Keep general (non-powerpc, 10.7+) case above for simplicity.
 if {${os.major} >= 11} {

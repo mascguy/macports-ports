@@ -13,7 +13,7 @@ maintainers         {reneeotten @reneeotten} openmaintainer
 
 description         Static type checker for Python
 long_description    Pyright is a fast type checker meant for large Python \
-                    source bases. It can run in a “watch” mode and performs \
+                    source bases. It can run in a "watch" mode and performs \
                     fast incremental updates when files are modified.
 
 homepage            https://github.com/microsoft/pyright

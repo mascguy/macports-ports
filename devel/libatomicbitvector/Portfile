@@ -20,7 +20,7 @@ long_description    This header-only library encodes a bitvector class with size
                     Such a structure can help with coordinating parallel processing of a given \
                     fixed set of entities and has the advantage of only requiring O(1) bit per entry. \
                     The atomic_bv_t class is a straightforward extension of ConcurrentBitSet \
-                    from Facebook’s folly C++ library. It wraps the atomic type with a class \
+                    from Facebook's folly C++ library. It wraps the atomic type with a class \
                     that allows them to be copied, and these wrapped atomic types are then used \
                     to build a vector size of which is determined at runtime.
 checksums           rmd160  741c3e452145739850049ba9da100a0b6d32c460 \

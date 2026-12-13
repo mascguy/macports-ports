@@ -52,7 +52,7 @@ if {${name} ne ${subport}} {
         }
     }
 
-    # pycore_frame.h: error: ‘for’ loop initial declaration used outside C99 mode
+    # pycore_frame.h: error: 'for' loop initial declaration used outside C99 mode
     # cc1plus: error: unrecognized command line option "-std=c++11"
     compiler.c_standard     1999
     compiler.cxx_standard   2011

@@ -31,5 +31,5 @@ depends_test-append port:R-covr \
 
 test.run            yes
 # Tests pass, but examples and vignettes use a missing package:
-# Error: there is no package called ‘adehabitatLT’
+# Error: there is no package called 'adehabitatLT'
 test.args-append    --ignore-vignettes

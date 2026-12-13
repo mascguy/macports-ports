@@ -11,7 +11,7 @@ revision            0
 homepage            https://kind.sigs.k8s.io
 
 description         kind is a tool for running local Kubernetes clusters \
-                    using Docker container “nodes”.
+                    using Docker container "nodes".
 
 long_description    {*}${description} kind was primarily designed for testing \
                     Kubernetes itself, but may be used for local development \

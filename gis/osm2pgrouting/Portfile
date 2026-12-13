@@ -16,7 +16,7 @@ description         osm2pgrouting is an OSM data injector for PGrouting
 long_description    osm2pgrouting is a command line tool to import\
                     Open Street Map (a.k.a OSM) data\
                     into a PostGreSQL/PgRouting spatial database \
-                    in order to solve graph problems (shortest path, TSP…)
+                    in order to solve graph problems (shortest path, TSP...)
 
 license             GPL-2+
 

@@ -7,7 +7,7 @@ R.setup             cran alexis.dinno paran 1.5.3
 revision            1
 maintainers         nomaintainer
 license             GPL-2
-description         Horn’s test of principal components/factors
+description         Horn's test of principal components/factors
 long_description    {*}${description}
 checksums           rmd160  7a575c9791c5a2146348096515d6171bddcb431b \
                     sha256  17fbe5fbc22cef53c115dd94d95814a0e62342b5c18f6a19e7b4b61dfe8fd051 \

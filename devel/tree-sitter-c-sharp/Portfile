@@ -22,5 +22,5 @@ checksums           rmd160  bae8c8d55bf61135c4df90a60a172c67176fd98a \
 
 worksrcdir          ${worksrcdir}/src
 
-# error: ‘for’ loop initial declaration used outside C99 mode
+# error: 'for' loop initial declaration used outside C99 mode
 configure.cflags-append -std=c99

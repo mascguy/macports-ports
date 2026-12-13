@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3+
-description         MCMC simulation and convergence evaluation using entropy and Kullback–Leibler divergence estimation
+description         MCMC simulation and convergence evaluation using entropy and Kullback-Leibler divergence estimation
 long_description    {*}${description}
 checksums           rmd160  b324b143565712423efb40e6b203b56d90b69945 \
                     sha256  c5bc653c1f3d11620efccee0c87a308fc70f37d45652f51654c5d6966895ad18 \

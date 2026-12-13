@@ -8,7 +8,7 @@ revision            0
 categories-append   finance
 maintainers         nomaintainer
 license             GPL-2+
-description         Rmetrics – Markets and Basic Statistics
+description         Rmetrics - Markets and Basic Statistics
 long_description    Provides a collection of functions to explore and to investigate basic properties \
                     of financial returns and related quantities.
 homepage            https://r-forge.r-project.org/projects/rmetrics

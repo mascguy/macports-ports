@@ -4,13 +4,13 @@ PortSystem          1.0
 
 name                riscv64-unknown-linux-gnu-gcc
 
-# ── versions ──────────────────────────────────────────────────────────
+# -- versions ----------------------------------------------------------
 set gcc_version     16.1.0
 set musl_version    1.2.6
 set glibc_version   2.43
 set uclibc_version  1.0.58
 
-# ── subport declarations ──────────────────────────────────────────────
+# -- subport declarations ----------------------------------------------
 subport riscv64-linux-gcc-bootstrap {}
 subport riscv64-unknown-linux-gnu-libc {}
 subport riscv64-unknown-linux-musl-libc {}
@@ -18,7 +18,7 @@ subport riscv64-unknown-linux-uclibc-libc {}
 subport riscv64-unknown-linux-musl-gcc {}
 subport riscv64-unknown-linux-uclibc-gcc {}
 
-# ── classify subport ──────────────────────────────────────────────────
+# -- classify subport --------------------------------------------------
 set binutils_target riscv64-unknown-linux-gnu
 set bootstrap_prefix ${prefix}/libexec/riscv64-linux-gcc-bootstrap
 
@@ -54,7 +54,7 @@ if {${subport} eq "riscv64-linux-gcc-bootstrap"} {
     }
 }
 
-# ── common metadata ───────────────────────────────────────────────────
+# -- common metadata ---------------------------------------------------
 version             ${gcc_version}
 revision            0
 categories          cross devel
@@ -65,7 +65,7 @@ homepage            https://gcc.gnu.org/
 universal_variant   no
 destroot.violate_mtree yes
 
-# ── GCC source (shared by bootstrap and gcc subports) ─────────────────
+# -- GCC source (shared by bootstrap and gcc subports) -----------------
 set gcc_distfile    gcc-${gcc_version}.tar.xz
 set gcc_checksums   "rmd160  7ee813a1b836be79104104dec125ddd47e7dc819 \
                      sha256  50efb4d94c3397aff3b0d61a5abd748b4dd31d9d3f2ab7be05b171d36a510f79 \

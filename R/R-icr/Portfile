@@ -7,7 +7,7 @@ R.setup             github staudtlex icr 0.6.5
 revision            1
 maintainers         nomaintainer
 license             GPL-2+
-description         Compute Krippendorff’s α
+description         Compute Krippendorff's alpha
 long_description    {*}${description}
 checksums           rmd160  fe5ef55159dfb650485cfe9889363af6d912a549 \
                     sha256  957b47624f542d18d39ddd39e1ba1a3e8d11c3de60170b79c387a5d5535291ec \

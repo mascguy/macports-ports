@@ -13,7 +13,7 @@ revision                    1
 categories                  net p2p security
 license                     MIT
 maintainers                 nomaintainer
-description                 µTox the lightest and fluffiest Tox client
+description                 uTox the lightest and fluffiest Tox client
 long_description            {*}${description}
 distname                    ${name}-${version}-full
 checksums                   rmd160  4842d6ae85818c7df37a6f2c54b47a91b3a82e18 \

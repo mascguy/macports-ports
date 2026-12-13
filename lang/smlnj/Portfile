@@ -91,7 +91,7 @@ configure {
         ${worksrcpath}/config/targets
 }
 
-# error: expected ‘=’, ‘,’, ‘;’, ‘asm’ or ‘__attribute__’ before ‘ml_val_t’
+# error: expected '=', ',', ';', 'asm' or '__attribute__' before 'ml_val_t'
 configure.cflags-append -std=c99
 
 ### build ###

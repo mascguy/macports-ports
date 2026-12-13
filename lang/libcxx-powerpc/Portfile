@@ -261,8 +261,8 @@ post-destroot {
 }
 
 notes "
-The libraries have been installed into ${cmake.install_prefix}/lib. To use libc++ with Macports’s gcc compilers,\
-those have to be built with +stdlib_flag variant enabled and includes’ path set to ${cmake.install_prefix}/include/c++/v1.
+The libraries have been installed into ${cmake.install_prefix}/lib. To use libc++ with Macports's gcc compilers,\
+those have to be built with +stdlib_flag variant enabled and includes' path set to ${cmake.install_prefix}/include/c++/v1.
 Unless the libs are moved into ${prefix}/lib or /usr/lib, ldflags should be set accordingly.
 "
 

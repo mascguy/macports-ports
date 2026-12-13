@@ -10,7 +10,7 @@ categories-prepend  devel
 license             Apache-2
 maintainers         nomaintainer
 description         Your Gateway to Embedded Software Development Excellence
-long_description    {*}${description}. Unlock the true potential of embedded software development with PlatformIO’s collaborative ecosystem, embracing declarative principles, test-driven methodologies, and modern toolchains for unrivaled success.
+long_description    {*}${description}. Unlock the true potential of embedded software development with PlatformIO's collaborative ecosystem, embracing declarative principles, test-driven methodologies, and modern toolchains for unrivaled success.
 platforms           {darwin any}
 homepage            https://platformio.org/
 supported_archs     noarch

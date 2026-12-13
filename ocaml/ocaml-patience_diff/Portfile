@@ -11,7 +11,7 @@ categories          ocaml devel
 maintainers         nomaintainer
 license             MIT
 description         Tool and library implementing patience diff
-long_description    Diff library using Bram Cohenʼs patience diff algorithm.
+long_description    Diff library using Bram Cohen's patience diff algorithm.
 
 checksums           rmd160  ee3ae709f70fce7a8fe459e688ec3bb06916d693 \
                     sha256  c1f04f48a1d374053f9014407e1baf20dab17d8b1228ea0c3e4f9c6a29f03a4c \

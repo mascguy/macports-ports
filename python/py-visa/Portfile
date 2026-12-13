@@ -27,7 +27,7 @@ long_description    PyVISA allows dialog between a computer and\
                     \n\tinstall a 64-bit-compatible VISA version\
                     \nOR\
                     \n\tinstall a universal Python and execute python in\
-                    32-bit mode with ‘arch -i386’.
+                    32-bit mode with 'arch -i386'.
 
 checksums           rmd160  af26f703480d7b2f1ca6807cb93b8ba960f73775 \
                     sha256  fb4b601d49fce1a00926fcdde5548bd54f0511f549188a3e0c1e4628c3d86703 \

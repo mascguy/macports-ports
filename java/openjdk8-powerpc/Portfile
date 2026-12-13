@@ -72,7 +72,7 @@ platform powerpc {
 }
 
 # Active libnet breaks linking of libnio which should link
-# to JDK’s own internal libnet.
+# to JDK's own internal libnet.
 # libjpeg-turbo: https://trac.macports.org/ticket/67123
 conflicts_build     libjpeg-turbo libnet
 

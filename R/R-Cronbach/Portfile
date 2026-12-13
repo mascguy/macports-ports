@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2+
-description         Cronbach’s α and various formulas for confidence intervals
+description         Cronbach's alpha and various formulas for confidence intervals
 long_description    {*}${description}
 checksums           rmd160  3e3d4a8df4bf26435d822b2b901d5753229d8dd7 \
                     sha256  cee370b53a462960caa7aed5b3fe8be52f5259f1c3b5075be435b8774fbc6abe \

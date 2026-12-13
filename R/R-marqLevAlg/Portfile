@@ -8,7 +8,7 @@ revision            2
 categories-append   math
 maintainers         nomaintainer
 license             {GPL-2 GPL-3}
-description         Parallelized general-purpose optimization based on Marquardt–Levenberg algorithm
+description         Parallelized general-purpose optimization based on Marquardt-Levenberg algorithm
 long_description    {*}${description}
 checksums           rmd160  a5d38ef0b95fcfa0c69baa303ae352980991c5af \
                     sha256  d634b6d6b03e7fc4aab80bb61c211b955202da0e010543c3309923f2e4c85f9c \

@@ -33,5 +33,5 @@ patchfiles-append   patch_zend-smart-string.diff
 
 description         PHP API for minifying and uglifying JavaScript
 
-long_description    This extension provides a PHP API to Douglas Crockford’s \
+long_description    This extension provides a PHP API to Douglas Crockford's \
                     jsmin method for minifying and uglifying JavaScript.

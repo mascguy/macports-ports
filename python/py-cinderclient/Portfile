@@ -15,7 +15,7 @@ supported_archs     noarch
 platforms           {darwin any}
 
 description         Client for the OpenStack Volume API
-long_description    Client for the OpenStack Volume API. There’s a \
+long_description    Client for the OpenStack Volume API. There's a \
                     Python API (the cinderclient module), and a \
                     command-line script (cinder). Each implements 100% \
                     of the OpenStack Volume API.

@@ -13,7 +13,7 @@ php.branches                    5.3 5.4 5.5 5.6 7.0 7.1 7.2 7.3 7.4 8.0 8.1 8.2 
 
 description                     PHP rrdtool extension
 long_description \
-    ${name} is a procedural and simple object-oriented wrapper for PHP for using rrdtool—data \
+    ${name} is a procedural and simple object-oriented wrapper for PHP for using rrdtool-data \
     logging and graphing system for time series data.
 
 github.tarball_from             archive

@@ -9,7 +9,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             LGPL-3
-description         Baumgartner–Weiss–Schindler two-sample test of equal probability distributions
+description         Baumgartner-Weiss-Schindler two-sample test of equal probability distributions
 long_description    {*}${description}
 checksums           rmd160  e8af4394ae6c8d3f3a014d54c4e75c12aaaac849 \
                     sha256  4bc4cc27fcf0aa60c6497048b74528923aae852c98480900204835a8ebd714b2 \

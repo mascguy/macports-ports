@@ -43,7 +43,7 @@ build.env-append PKG_CONFIG_PATH=${prefix}/libexec/poppler-qt4-mac/lib/pkgconfig
 
 patchfiles-append   patch-CMakeLists-ksane.diff
 
-# poppler-annotation.h: error: expected ‘;’ before ‘override’
+# poppler-annotation.h: error: expected ';' before 'override'
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2
 

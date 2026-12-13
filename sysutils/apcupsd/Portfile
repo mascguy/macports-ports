@@ -9,7 +9,7 @@ categories                  sysutils
 license                     GPL-2
 maintainers                 {@stephenreay koalephant.com:stephen} openmaintainer
 description                 APC UPS Daemon
-long_description            Apcupsd can be used for power mangement and controlling most of APC’s UPS models on Unix and Windows machines.
+long_description            Apcupsd can be used for power mangement and controlling most of APC's UPS models on Unix and Windows machines.
 homepage                    http://www.apcupsd.org
 master_sites                https://jaist.dl.sourceforge.net/project/apcupsd/apcupsd%20-%20Stable/${version}/
 checksums                   rmd160  ecab483f1a38d1cfb75c6d439f89a611efcc45f2 \

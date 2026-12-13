@@ -15,8 +15,8 @@ maintainers         {danchr @danchr} openmaintainer
 description         Utility library for gitignore style pattern matching of file paths.
 long_description \
     pathspec is a utility library for pattern matching of file paths. \
-    So far this only includes Git’s wildmatch pattern matching which \
-    itself is derived from Rsync’s wildmatch. Git uses wildmatch for \
+    So far this only includes Git's wildmatch pattern matching which \
+    itself is derived from Rsync's wildmatch. Git uses wildmatch for \
     its gitignore files.
 
 homepage            https://github.com/cpburnz/python-pathspec

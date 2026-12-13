@@ -7,7 +7,7 @@ R.setup             cran vspinu timechange 0.3.0
 revision            1
 maintainers         nomaintainer
 license             GPL-3+
-description         Efficient Manipulation of Date–Times
+description         Efficient Manipulation of Date-Times
 long_description    {*}${description}
 homepage            https://github.com/vspinu/timechange
 checksums           rmd160  599f999c5f691c54922249737bf0157018d5e6a4 \

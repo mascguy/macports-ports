@@ -9,7 +9,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2+
-description         Pena–Yohai initial estimator for robust s-regression
+description         Pena-Yohai initial estimator for robust s-regression
 long_description    {*}${description}
 checksums           rmd160  f0f85ec4a7eb4494ebd513b44f1ec8d5f29eb290 \
                     sha256  d6e7826d62e8ed65b7afa56959a395d2ed2294b13b533297f627b444ca8d7c31 \

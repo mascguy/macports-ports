@@ -23,7 +23,7 @@ if {${perl5.major} != ""} {
     depends_lib-append \
                     port:p${perl5.major}-file-sharedir
 
-    # Sublike.xs: error: ‘struct Registration’ has no member named ‘hooks’
+    # Sublike.xs: error: 'struct Registration' has no member named 'hooks'
     compiler.blacklist-append \
                     *gcc-4.*
 

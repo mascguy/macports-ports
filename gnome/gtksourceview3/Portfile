@@ -46,7 +46,7 @@ license_noconflict  vala
 
 gobject_introspection yes
 
-# requires compiler that supports C11 (redefinition of typedef ‘GtkSourceTag’ at gtksourceview/gtksourcetag.h:35)
+# requires compiler that supports C11 (redefinition of typedef 'GtkSourceTag' at gtksourceview/gtksourcetag.h:35)
 compiler.c_standard 2011
 
 # use autoreconf to heal broken configure file

@@ -8,7 +8,7 @@ go.offline_build    no
 go.toolchain_min    1.26
 revision            0
 
-description         A git diff pager based on delta but with a file tree, à \
+description         A git diff pager based on delta but with a file tree, `a \
                     la GitHub.
 
 long_description    {*}${description}

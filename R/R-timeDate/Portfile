@@ -8,7 +8,7 @@ revision            0
 platforms           {darwin any}
 maintainers         nomaintainer
 license             GPL-2+
-description         Rmetrics – chronological and calendar objects
+description         Rmetrics - chronological and calendar objects
 long_description    {*}${description}
 homepage            https://geobosh.github.io/timeDateDoc
 checksums           rmd160  1efd46d6d9eeea403502deddaaf120b83299215e \

@@ -26,6 +26,6 @@ depends_test-append port:R-testthat
 # 1/1 mismatches
 # [1] NaN - 1 == NaN
 # Backtrace:
-# 1. └─lowpassFilter (local) testBessel(...) at test_lowpassFilter.R:211:3
-# 2.   └─testthat::expect_equal(test$acAntiderivative(Inf, 0), 1, tol = 1e-12) at test_lowpassFilter.R:81:3
+# 1. +-lowpassFilter (local) testBessel(...) at test_lowpassFilter.R:211:3
+# 2.   +-testthat::expect_equal(test$acAntiderivative(Inf, 0), 1, tol = 1e-12) at test_lowpassFilter.R:81:3
 test.run            yes

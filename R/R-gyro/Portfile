@@ -10,7 +10,7 @@ categories-append   math geometry
 maintainers         nomaintainer
 license             GPL-3
 description         Hyperbolic Geometry
-long_description    Hyperbolic geometry in the Minkowski model and the Poincaré model.
+long_description    Hyperbolic geometry in the Minkowski model and the Poincar'e model.
 homepage            https://github.com/stla/gyro
 checksums           rmd160  2ab45042e921fb1c3dd74d726029b2e38c5a707a \
                     sha256  22fd177a1e15a9e61164d69b0bf32fb491a9fc4a8cca9819597d9dd4dcc3ff7d \

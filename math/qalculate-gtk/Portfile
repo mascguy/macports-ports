@@ -33,8 +33,8 @@ use_autoreconf      yes
 autoreconf.args     -fvi
 
 # callbacks.cc: error: invalid suffix "b0001" on integer constant
-# /usr/include/c++/4.2.1/ext/hashtable.h: error: no match for call to ‘(const __gnu_cxx::hash<Unit*>) (Unit* const&)’
-# error: no match for call to ‘(const __gnu_cxx::hash<long long unsigned int>) (const long long unsigned int&)’
+# /usr/include/c++/4.2.1/ext/hashtable.h: error: no match for call to '(const __gnu_cxx::hash<Unit*>) (Unit* const&)'
+# error: no match for call to '(const __gnu_cxx::hash<long long unsigned int>) (const long long unsigned int&)'
 compiler.cxx_standard   2011
 
 # qalculate-gtk(58160,0x2180408) malloc: *** error for object 0x1e85700: Non-aligned pointer being freed (2)

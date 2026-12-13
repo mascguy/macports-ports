@@ -23,5 +23,5 @@ checksums           rmd160  56bf00816e2c7169e689cb3c3d24156737fc3885 \
 
 worksrcdir          ${worksrcdir}/src
 
-# parser.c: error: ‘for’ loop initial declaration used outside C99 mode
+# parser.c: error: 'for' loop initial declaration used outside C99 mode
 configure.cflags-append -std=c99

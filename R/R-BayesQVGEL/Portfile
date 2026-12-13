@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2
-description         Bayesian quantile variable selection for G–E in longitudinal studies
+description         Bayesian quantile variable selection for G-E in longitudinal studies
 long_description    {*}${description}
 checksums           rmd160  020b93389554e87c4313871ce9a8df3e228a611b \
                     sha256  abca861ef61bf43666a1c56c76426c3f1ac1c0ce568dc281a0d91307360d5096 \

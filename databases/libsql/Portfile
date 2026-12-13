@@ -45,7 +45,7 @@ depends_lib-append  port:libedit \
                     port:ncurses \
                     port:zlib
 
-# sqlite3.h:13483: error: redefinition of typedef ‘sqlite3_pcache_page’
+# sqlite3.h:13483: error: redefinition of typedef 'sqlite3_pcache_page'
 compiler.c_standard 2011
 
 test.run            yes

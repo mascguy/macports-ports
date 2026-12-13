@@ -7,7 +7,7 @@ revision            1
 maintainers         nomaintainer
 description         Haml and Sass: markup languages for HTML and CSS
 long_description    \
-    Haml is a markup language that’s used to cleanly and simply describe \
+    Haml is a markup language that's used to cleanly and simply describe \
     the HTML of any web document without the use of inline code. Haml \
     functions as a replacement for inline page templating systems such as \
     PHP, ASP, and ERB, the templating language used in most Ruby on Rails \

@@ -17,8 +17,8 @@ maintainers         {gmail.com:herby.gillot @herbygillot} \
 description         A semantic diff utility and library for tree-like files \
                     such as JSON, JSON5, XML, HTML, YAML, and CSV.
 
-long_description    {*}${description} Its name is a portmanteau of \“graph\” \
-                    and \“graftage\”—the latter being the horticultural \
+long_description    {*}${description} Its name is a portmanteau of \"graph\" \
+                    and \"graftage\"-the latter being the horticultural \
                     practice of joining two trees together such that they \
                     grow as one.
 

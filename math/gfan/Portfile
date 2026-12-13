@@ -13,7 +13,7 @@ license                 {GPL-2 GPL-3}
 maintainers             nomaintainer
 
 homepage                https://users-math.au.dk/jensen/software/gfan/gfan.html
-description             Gfan is a software package for computing Gröbner fans and tropical varieties.
+description             Gfan is a software package for computing Gr"obner fans and tropical varieties.
 long_description        {*}${description}
 
 master_sites            https://users-math.au.dk/jensen/software/gfan/

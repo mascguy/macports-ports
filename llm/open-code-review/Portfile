@@ -18,7 +18,7 @@ long_description    Open Code Review is an AI-powered code review CLI tool. \
                     It reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, \
                     and generates structured review comments with line-level precision. \
                     The agent can read full file contents, search the codebase, inspect other changed files for context, \
-                    and produce deep reviews — not just surface-level diff feedback.
+                    and produce deep reviews - not just surface-level diff feedback.
 
 checksums           rmd160  7180cccf9a562052a6f7222f6b42e8add223e88a \
                     sha256  ce12b3c8e40e4e16e8a14d2455a2a80e1086a7d857274ffd166a9f17549a5c02 \

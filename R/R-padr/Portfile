@@ -8,7 +8,7 @@ R.setup             cran EdwinTh padr 0.6.2
 revision            2
 maintainers         nomaintainer
 license             MIT
-description         Quickly get date–time data ready for analysis
+description         Quickly get date-time data ready for analysis
 long_description    {*}${description}
 homepage            https://edwinth.github.io/padr
 checksums           rmd160  3bcec2f25c384d9efc054c160ec2a803fa3da4e1 \

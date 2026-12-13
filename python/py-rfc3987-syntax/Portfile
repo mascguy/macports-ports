@@ -11,7 +11,7 @@ revision            0
 license             MIT
 maintainers         {mps @Schamschula} openmaintainer
 description         Helper functions to parse and validate the syntax of terms defined \
-                    in RFC 3987 — the IETF standard for Internationalized Resource \
+                    in RFC 3987 - the IETF standard for Internationalized Resource \
                     Identifiers (IRIs).
 long_description    {*}${description}
 homepage            https://github.com/willynilly/rfc3987-syntax

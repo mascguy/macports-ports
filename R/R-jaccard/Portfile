@@ -7,7 +7,7 @@ R.setup             cran cran jaccard 0.1.0
 revision            1
 maintainers         nomaintainer
 license             GPL-2
-description         Test similarity between binary data using Jaccard–Tanimoto coefficients
+description         Test similarity between binary data using Jaccard-Tanimoto coefficients
 long_description    {*}${description}
 checksums           rmd160  fb29de54acc6c07e7402073238ae49dfaf53b75b \
                     sha256  66a4a5ae232939490f813e0199f5a5a2e137828358ba7f9ae011cdc0b051b4b6 \

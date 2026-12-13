@@ -74,7 +74,7 @@ patchfiles-append   build-with-vala-0.50.patch
 
 gobject_introspection yes
 
-# blacklist compilers that do not support C11 (redefinition of typedef ‘GtkSourceTag’ at gtksourceview/gtksourcetag.h:35)
+# blacklist compilers that do not support C11 (redefinition of typedef 'GtkSourceTag' at gtksourceview/gtksourcetag.h:35)
 compiler.c_standard 2011
 
 # reconfigure using upstream autogen.sh for intltool 0.51 compatibility

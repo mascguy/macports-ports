@@ -18,9 +18,9 @@ checksums           rmd160  06b7ed560eab08eac5dc1d03869a465294cd21ac \
 if {${perl5.major} != ""} {
     perl5.use_module_build
 
-    # Dumper.xs: error: ‘for’ loop initial declaration used outside C99 mode
+    # Dumper.xs: error: 'for' loop initial declaration used outside C99 mode
     # However just passing -std=c99 is not enough, it still fails:
-    # Dumper.xs: error: ‘DMDNamedField’ has no member named ‘ptr’
+    # Dumper.xs: error: 'DMDNamedField' has no member named 'ptr'
     compiler.blacklist-append \
                     *gcc-4.*
 }

@@ -91,7 +91,7 @@ patchfiles-append   patch-focus-2.patch
 # gtk3 +quartz uses instancetype which is not available
 # before approximately Xcode 4.6 (#49391)
 # if building +x11 blacklist comilers that do not support C11
-# (redefinition of typedef ‘GdkX11Monitor’ at gdkscreen-x11.h:33)
+# (redefinition of typedef 'GdkX11Monitor' at gdkscreen-x11.h:33)
 
 if {[variant_isset quartz]} {
     compiler.blacklist  *gcc-3.* *gcc-4.* {clang < 425}

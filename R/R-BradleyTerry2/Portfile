@@ -9,7 +9,7 @@ revision            2
 categories-append   math
 maintainers         nomaintainer
 license             {GPL-2 GPL-3}
-description         Bradley–Terry models in R
+description         Bradley-Terry models in R
 long_description    {*}${description}
 checksums           rmd160  da28cc6d41b3af2b8d90af5923c8581b44c07e6b \
                     sha256  5128a262ac72e34ce6d63e74e295f849c2c715a53b57a782fde23372561c5a6f \

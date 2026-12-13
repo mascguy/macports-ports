@@ -29,7 +29,7 @@ platforms           darwin linux
 
 depends_lib-append  port:ncurses
 
-# vtparser.c:123: error: ‘for’ loop initial declaration used outside C99 mode
+# vtparser.c:123: error: 'for' loop initial declaration used outside C99 mode
 configure.cflags-append \
                     -std=c99
 

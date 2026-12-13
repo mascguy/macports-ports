@@ -12,8 +12,8 @@ description         Simple terminal image viewer written in Rust.
 long_description    \
     A small command-line application to view images from the terminal written \
     in Rust. It is basically the front-end of viuer. It uses either iTerm or \
-    Kitty graphics protocol, if supported. If not, lower half blocks (▄ or \
-    \\u2584) are displayed instead.
+    Kitty graphics protocol, if supported. If not, lower half blocks are \
+    displayed instead.
 
 categories          graphics
 license             MIT

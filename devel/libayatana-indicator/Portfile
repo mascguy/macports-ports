@@ -50,6 +50,6 @@ configure.args-append \
                     -DENABLE_WERROR=OFF \
                     -DFLAVOUR_GTK3=ON
 
-# ndicator-ng.c: error: ‘for’ loop initial declaration used outside C99 mode
+# ndicator-ng.c: error: 'for' loop initial declaration used outside C99 mode
 configure.cflags-append \
                     -std=c99

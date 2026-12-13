@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3
-description         Stable Gelman–Rubin diagnostic for Markov Chain Monte Carlo
+description         Stable Gelman-Rubin diagnostic for Markov Chain Monte Carlo
 long_description    {*}${description}
 checksums           rmd160  3a1dc23458eb624ab763e8a114657736bcf06473 \
                     sha256  d65603e6a3269d4f47f0267b4e9693d96530d381c05fc385ac5068892cdc472a \

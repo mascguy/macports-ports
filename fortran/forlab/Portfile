@@ -11,7 +11,7 @@ license             MIT
 maintainers         nomaintainer
 description         ${name} provides a lot of functions for scientific computing
 long_description    {*}${description} mostly inspired by Matlab \
-                    and Python’s NumPy.
+                    and Python's NumPy.
 checksums           rmd160  b41be1ce342c718a1220bc557eac637550ed1b48 \
                     sha256  784431a7c880c6a6dcfdd7687e3b0f2f8340dc13bd187a3546acd09d883628f3 \
                     size    54785

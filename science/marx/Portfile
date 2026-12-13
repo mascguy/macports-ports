@@ -15,7 +15,7 @@ long_description    marx is a suite of programs created and maintained by the \
                     simulation of how Chandra responds to a variety of \
                     astrophysical sources and can generate standard FITS \
                     event files and images as output. It contains detailed \
-                    models for Chandra’s High Resolution Mirror Assembly \
+                    models for Chandra's High Resolution Mirror Assembly \
                     (HRMA), the HETG and LETG gratings, and all the focal \
                     plane detectors.
 license             GPL-2

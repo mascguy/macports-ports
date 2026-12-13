@@ -11,10 +11,10 @@ license                         BSD
 
 description                     an SQLite interface for the Pure programming language
 
-long_description                ${name} is a wrapper around SQLite’s C interface \
+long_description                ${name} is a wrapper around SQLite's C interface \
                                 that provides Pure programers access to almost \
-                                all of SQLite’s features, including many that are \
-                                not available through Pure’s generic ODBC interface.
+                                all of SQLite's features, including many that are \
+                                not available through Pure's generic ODBC interface.
 
 checksums                       rmd160  44d77f63a2876dd7633965be54e5cfc0ce198c98 \
                                 sha256  b9f79dd443c8ffc5cede51e2af617f24726f5c0409aab4948c9847e6adb53c37

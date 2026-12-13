@@ -5,9 +5,9 @@ PortGroup           ruby 1.0
 
 ruby.setup          {google ruby-google} 0.6.0 install.rb {README examples}
 maintainers         nomaintainer
-description         Ruby interface to Googleʼs SOAP-driven Web API
+description         Ruby interface to Google's SOAP-driven Web API
 long_description    Ruby/Google offers a higher-level abstraction of \
-                    Googleʼs SOAP-driven Web API. It allows the user \
+                    Google's SOAP-driven Web API. It allows the user \
                     to programmatically query the Google serach-engine \
                     from the convert of his or her favorite programming \
                     language.

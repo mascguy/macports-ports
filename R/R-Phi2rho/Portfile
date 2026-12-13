@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             {GPL-2 GPL-3}
-description         Owenʼs T function and bivariate normal integral
+description         Owen's T function and bivariate normal integral
 long_description    {*}${description}
 checksums           rmd160  d8aa711844b5bd845f90f0dcf70c08d0b9585ac2 \
                     sha256  a04a6aaab19c70b1588c8afbdac75d75643cad40073d484292755d49f2b56b91 \

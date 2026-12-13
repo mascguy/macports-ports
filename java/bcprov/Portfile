@@ -7,7 +7,7 @@ name                bcprov
 # See https://trac.macports.org/ticket/68455
 # This port is currently only needed by pdftk-java.
 # Please wait until https://gitlab.com/pdftk-java/pdftk/-/issues/155
-# is resolved before updating to bcprov ≥ 1.75.
+# is resolved before updating to bcprov >= 1.75.
 version             1.74
 epoch               1
 revision            0

@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             {GPL-2 GPL-3}
-description         Birnbaum–Saunders goodness-of-fit test
+description         Birnbaum-Saunders goodness-of-fit test
 long_description    {*}${description}
 homepage            https://AppliedStat.GitHub.io/R
 checksums           rmd160  3744630d5fd75106f34507c645fca0655e91d40a \

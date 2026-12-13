@@ -24,7 +24,7 @@ checksums           rmd160  95e5f16ca2822734f154d02e1cd17d0a5911f12b \
 
 patchfiles          patch-Makefile.diff
 
-# /opt/local/include/zip.h: error: wrong number of arguments specified for ‘deprecated’ attribute
+# /opt/local/include/zip.h: error: wrong number of arguments specified for 'deprecated' attribute
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2
 

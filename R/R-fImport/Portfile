@@ -9,7 +9,7 @@ categories-append   economics finance
 platforms           {darwin any}
 maintainers         nomaintainer
 license             GPL-2+
-description         Rmetrics – import economic and financial data
+description         Rmetrics - import economic and financial data
 long_description    {*}${description}
 checksums           rmd160  6625aed5e1d7c6005bba7ed97002d35c47e28e85 \
                     sha256  b05d03cb60cb09bd0cd2b8731eaa0fbb59e620d9f303f21748f5d13a349af62d \

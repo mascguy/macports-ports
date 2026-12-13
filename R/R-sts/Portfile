@@ -8,7 +8,7 @@ revision            0
 categories-append   textproc
 maintainers         nomaintainer
 license             MIT
-description         Estimation of the structural topic and sentiment–discourse model
+description         Estimation of the structural topic and sentiment-discourse model
 long_description    {*}${description} for text analysis.
 checksums           rmd160  0083e19db40262cc97492be48a11345a1a966e12 \
                     sha256  5c01659f45f4dbfb0627c5ec14f2b4b55f835dbc6537ff93d0067bca3e79e2eb \

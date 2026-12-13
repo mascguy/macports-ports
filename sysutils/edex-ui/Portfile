@@ -16,7 +16,7 @@ long_description    \
     monitor that looks and feels like a sci-fi computer interface.  Heavily \
     inspired from the TRON Legacy movie effects (especially the Board Room \
     sequence), the eDEX-UI project was originally meant to be a \"DEX-UI with \
-    less « art » and more « distributable software »\". While keeping a \
+    less << art >> and more << distributable software >>\". While keeping a \
     futuristic look and feel, it strives to maintain a certain level of \
     functionality and to be usable in real-life scenarios, with the larger \
     goal of bringing science-fiction UXs to the mainstream.

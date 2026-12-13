@@ -20,7 +20,7 @@ long_description        xine is a free multimedia player. It plays \
                         from local disk drives, and displays multimedia \
                         streamed over the Internet. It interprets many \
                         of the most common multimedia formats available \
-                        – and some of the most uncommon formats, too.
+                        - and some of the most uncommon formats, too.
 
 homepage                https://sourceforge.net/projects/xine/
 master_sites            sourceforge:project/xine/xine-ui/${version}

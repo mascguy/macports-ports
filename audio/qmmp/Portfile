@@ -39,9 +39,9 @@ if {${os.platform} eq "darwin" && ${os.major} < 11} {
     # Temporarily disabling these, since they fail to build.
     # Undefined symbols: "QX11Info::display()", referenced from:
     # Notifier::hasFullscreenWindow() const in notifier.cpp.o
-    # moc_statusiconpopupwidget.cpp: error: ‘StatusIconPopupWidget’ has not been declared
-    # qobject.h: error: ‘QScopedPointer<QObjectData, QScopedPointerDeleter<QObjectData> > QObject::d_ptr’ is protected
-    # moc_statusiconpopupwidget.cpp: error: ‘QProgressBar’ has not been declared
+    # moc_statusiconpopupwidget.cpp: error: 'StatusIconPopupWidget' has not been declared
+    # qobject.h: error: 'QScopedPointer<QObjectData, QScopedPointerDeleter<QObjectData> > QObject::d_ptr' is protected
+    # moc_statusiconpopupwidget.cpp: error: 'QProgressBar' has not been declared
     configure.args-append \
                     -DUSE_NOTIFIER=OFF \
                     -DUSE_STATICON=OFF

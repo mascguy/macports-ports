@@ -9,7 +9,7 @@ categories-append   math
 platforms           {darwin any}
 maintainers         nomaintainer
 license             GPL-3+
-description         Multivariate Cauchy Distribution, Kullback–Leibler divergence
+description         Multivariate Cauchy Distribution, Kullback-Leibler divergence
 long_description    {*}${description}
 homepage            https://forgemia.inra.fr/imhorphen/mcauchyd
 checksums           rmd160  2f77e525db06ba5dd2b8df64608264dda13b1321 \

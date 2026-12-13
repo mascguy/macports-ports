@@ -7,7 +7,7 @@ R.setup             cran cran fossil 0.4.0
 revision            1
 maintainers         nomaintainer
 license             {GPL-2 GPL-3}
-description         Palæoecological and palæogeographical analysis tools
+description         Palaeoecological and palaeogeographical analysis tools
 long_description    A set of analytical tools useful in analysing ecological and geographical data sets, \
                     both ancient and modern.
 checksums           rmd160  cf0e7c40228afcadb17825b6220f335bb65db22d \

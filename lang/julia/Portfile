@@ -133,7 +133,7 @@ variant app \
     description {Install macOS app.} {
         post-build {
             # create the app by hand following ${worksrcpath}/contrib/mac/app/Makefile
-            set app_copyright "© [exec date +%Y] The Julia Project"
+            set app_copyright "(c) [exec date +%Y] The Julia Project"
             system -W ${worksrcpath}/contrib/mac/app \
                 "/bin/sh -c \"
                     osacompile -o ${app_name} startup.applescript

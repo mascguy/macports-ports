@@ -36,6 +36,6 @@ if {${name} ne ${subport}} {
     notes-append    "To use line_profiler within a Jupyter notebook:
 \t%load_ext line_profiler
 \tdef prof_function():
-\t    …
+\t    ...
 \t%lprun -f prof_function prof_function()"
 }

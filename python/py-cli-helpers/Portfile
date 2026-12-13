@@ -15,7 +15,7 @@ maintainers         nomaintainer
 description         Helpers for building command-line apps
 long_description    CLI Helpers is a Python package that makes it easy \
                     to perform common tasks when building command-line apps. \
-                    It’s a helper library for command-line interfaces.
+                    It's a helper library for command-line interfaces.
 
 python.versions     311 312 313 314 315
 

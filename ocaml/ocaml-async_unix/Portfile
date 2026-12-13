@@ -10,7 +10,7 @@ revision            2
 categories          ocaml devel
 maintainers         nomaintainer
 license             MIT
-description         Jane Street Capitalʼs asynchronous execution library (unix)
+description         Jane Street Capital's asynchronous execution library (unix)
 long_description    ${description}
 
 checksums           rmd160  4756e01760509352978613dc690594b04674063a \

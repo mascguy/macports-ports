@@ -54,7 +54,7 @@ configure.args-append \
                     -DBUILD_TESTS=OFF
 
 if {[string match *clang* ${configure.compiler}]} {
-    # Don’t use libcxx with gcc.
+    # Don't use libcxx with gcc.
     legacysupport.use_mp_libcxx yes
 }
 

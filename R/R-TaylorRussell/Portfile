@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2+
-description         Taylor–Russell function for multiple predictors
+description         Taylor-Russell function for multiple predictors
 long_description    {*}${description}
 checksums           rmd160  49c9b735679a6b0f21a00f84c1ac102c1b23116e \
                     sha256  90a6e8ad6251dae6617686607b980fa71ad9621c28c70f945214dc6fa9ad0cea \

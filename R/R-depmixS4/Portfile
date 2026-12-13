@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2+
-description         Dependent mixture models – hidden Markov models of GLMs and other distributions in S4
+description         Dependent mixture models - hidden Markov models of GLMs and other distributions in S4
 long_description    {*}${description}
 homepage            https://depmix.github.io
 checksums           rmd160  2cb2eb70d903b7d6ed6bdae3f4a0377f7eb1a496 \

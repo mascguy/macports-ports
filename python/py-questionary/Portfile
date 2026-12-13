@@ -15,7 +15,7 @@ description         Questionary is a Python library for effortlessly building \
                     pretty command line interfaces
 long_description    {*}${description}. It makes it very easy to query your user for input. \
                     You need your user to confirm a destructive action or enter a file path? \
-                    We’ve got you covered
+                    We've got you covered
 
 homepage            https://github.com/tmbo/questionary
 

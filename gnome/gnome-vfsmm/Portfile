@@ -27,7 +27,7 @@ depends_build   path:bin/doxygen:doxygen \
 depends_lib     path:lib/pkgconfig/glibmm-2.68.pc:glibmm \
                 port:gnome-vfs
 
-# generate_extra_defs.h: error: expected nested-name-specifier before ‘GTypeIsAPointerFunc’
+# generate_extra_defs.h: error: expected nested-name-specifier before 'GTypeIsAPointerFunc'
 # Undefined symbols: "__Z8get_defsB5cxx11mPFbmE"
 compiler.cxx_standard \
                 2011

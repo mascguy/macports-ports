@@ -31,7 +31,7 @@ patchfiles-append   patch-EAI_OVERFLOW.diff
 # https://github.com/rofl0r/proxychains-ng/issues/578
 patchfiles-append   patch-fix-memcpy.diff
 
-# error: ‘struct <anonymous>’ has no member named ‘in_addr’
+# error: 'struct <anonymous>' has no member named 'in_addr'
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2
 

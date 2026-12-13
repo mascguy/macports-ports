@@ -44,7 +44,7 @@ depends_lib-append  port:desktop-file-utils \
 
 license_noconflict  vala
 
-# gck-private.h: error: redefinition of typedef ‘GckCall’
+# gck-private.h: error: redefinition of typedef 'GckCall'
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2
 

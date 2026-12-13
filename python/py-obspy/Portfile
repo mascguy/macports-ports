@@ -28,7 +28,7 @@ checksums           rmd160  0ff1f18c2322f33feef72033e9373ed43fcf2bf1 \
 
 python.versions     310 311 312 313 314
 
-# aic_simple.c: error: redefinition of ‘i’
+# aic_simple.c: error: redefinition of 'i'
 compiler.c_standard 2011
 
 if {${name} ne ${subport}} {

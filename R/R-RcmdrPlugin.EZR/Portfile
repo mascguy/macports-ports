@@ -19,7 +19,7 @@ depends_lib-append  port:R-Rcmdr \
                     port:R-readstata13
 
 # Warning in library(package, lib.loc = lib.loc, character.only = TRUE, logical.return = TRUE, :
-# there is no package called ‘rgl’
+# there is no package called 'rgl'
 depends_run-append  port:R-rgl
 
 depends_test-append port:R-abind \

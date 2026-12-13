@@ -8,9 +8,9 @@ revision            0
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3+
-description         Hierarchical Bayesian Aldrich–McKelvey scaling via Stan
-long_description    Perform hierarchical Bayesian Aldrich–McKelvey scaling using Hamiltonian Monte Carlo via Stan. \
-                    Aldrich–McKelvey (AM) scaling is a method for estimating the ideological positions \
+description         Hierarchical Bayesian Aldrich-McKelvey scaling via Stan
+long_description    Perform hierarchical Bayesian Aldrich-McKelvey scaling using Hamiltonian Monte Carlo via Stan. \
+                    Aldrich-McKelvey (AM) scaling is a method for estimating the ideological positions \
                     of survey respondents and political actors on a common scale using positional survey data.
 homepage            https://jbolstad.github.io/hbamr
 checksums           rmd160  9233d3ea040e86d52dbeef3d091b61b3896d60b4 \

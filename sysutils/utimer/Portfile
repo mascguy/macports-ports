@@ -12,7 +12,7 @@ maintainers                 {ryandesign @ryandesign} openmaintainer
 
 description                 multifunction command-line timer
 
-long_description            µTimer (\"utimer\", pronounced \"micro-timer\") \
+long_description            uTimer (\"utimer\", pronounced \"micro-timer\") \
                             is a multifunction timer (command-line only). \
                             It provides a timer (e.g. count from 0 to 4 \
                             minutes), a countdown (e.g. count from 10 minutes \

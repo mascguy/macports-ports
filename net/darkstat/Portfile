@@ -30,7 +30,7 @@ depends_lib-append  port:libpcap \
 # 10.12 has clock_gettime with clockid_t as an enum
 # error: typedef redefinition with different types ('int' vs 'enum clockid_ t')
 # Since legacysupport is used, this patch needs to be applied for all macOS.
-# Otherwise build fails: error: conflicting types for ‘clockid_t’
+# Otherwise build fails: error: conflicting types for 'clockid_t'
 patchfiles          patch-now.c.diff
 
 configure.cflags-append -include stdint.h

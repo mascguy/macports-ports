@@ -98,7 +98,7 @@ proc python_set_versions {option action args} {
             subport py${v}[string trimleft $name py] {}
         }
         if {$subport eq $name || $subport eq ""} {
-            # Ensure the stub port does not do anything with distfiles—not
+            # Ensure the stub port does not do anything with distfiles-not
             # if the port overrides distfiles, not if there's a post-extract
             # block (e.g. the github portgroup).
             distfiles
@@ -184,7 +184,7 @@ proc python_set_versions {option action args} {
             # Only needed for Python 3.12, since later require C11.
             if {${python.version} == 312} {
                 # python3.12/internal/pycore_frame.h:134: error:
-                # ‘for’ loop initial declaration used outside C99 mode
+                # 'for' loop initial declaration used outside C99 mode
                 if {[string match *gcc-4.* ${configure.compiler}]} {
                     lappend pycflags    -std=c99
                 }

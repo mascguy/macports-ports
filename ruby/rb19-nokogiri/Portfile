@@ -5,9 +5,9 @@ ruby.setup          nokogiri 1.6.0 gem {} rubygems ruby19
 revision			1
 description		    HTML, XML, SAX, & Reader parser with XPath/CSS3 selector searching
 long_description	\
-    Nokogiri (鋸) is an HTML, XML, SAX, and Reader parser. Among Nokogiri's \
+    Nokogiri is an HTML, XML, SAX, and Reader parser. Among Nokogiri's \
     many features is the ability to search documents via XPath or CSS3 \
-    selectors. XML is like violence - if it doesn’t solve your problems, \
+    selectors. XML is like violence - if it doesn't solve your problems, \
     you are not using enough of it.
 license             MIT
 maintainers		    nomaintainer

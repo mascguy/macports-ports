@@ -7,7 +7,7 @@ R.setup             cran rstudio tufte 0.13
 revision            1
 maintainers         nomaintainer
 license             GPL-3
-description         Tufteʼs styles for Rmarkdown documents
+description         Tufte's styles for Rmarkdown documents
 long_description    {*}${description}
 checksums           rmd160  3f38bd3e12ee1542a580d30520fd511a7bece837 \
                     sha256  f1e3578afe85a006a11709471c84f9af71b439488d74f5398336de447e130f8c \

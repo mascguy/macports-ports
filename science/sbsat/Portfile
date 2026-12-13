@@ -12,7 +12,7 @@ license             Permissive
 description         A state-based Satisfiability solver.
 long_description    SBSAT is a software package used primarily for solving \
                     instances of a generalization of the well-known \
-                    Satisﬁability problem.
+                    Satisfiability problem.
 
 homepage            http://gauss.ececs.uc.edu/franco_files/sbsat.html
 platforms           freebsd darwin

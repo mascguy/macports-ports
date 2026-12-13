@@ -14,10 +14,10 @@ license             MIT
 
 description         Python charting for 80% of humans
 long_description    \
-    Leather is the Python charting library for those who need charts now and don’t care if they’re perfect. \
+    Leather is the Python charting library for those who need charts now and don't care if they're perfect. \
     \
-    Leather isn’t picky. It’s rough. It gets dirty. It looks sexy just hanging on the back of a chair. \
-    Leather doesn’t need your accessories. Leather is how Snake Plissken would make charts.
+    Leather isn't picky. It's rough. It gets dirty. It looks sexy just hanging on the back of a chair. \
+    Leather doesn't need your accessories. Leather is how Snake Plissken would make charts.
 
 homepage            https://leather.readthedocs.io/
 

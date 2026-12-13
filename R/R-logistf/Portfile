@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL
-description         Firth’s bias-reduced logistic regression
+description         Firth's bias-reduced logistic regression
 long_description    {*}${description}
 checksums           rmd160  329d558ff51956781500dd04fd5815c73eb4c9a8 \
                     sha256  f916e568c8c64fc48695c72214439267c02310c6c68d3ffea5708ec00e80190b \

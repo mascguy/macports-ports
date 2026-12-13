@@ -32,10 +32,10 @@ depends_run         port:gstreamer1-gst-plugins-base \
 
 # uses C99 `for` loop initializer
 # breaks build on 10.6 and earlier
-# dmapd.c:435: error: ‘for’ loop initial declaration used outside C99 mode
+# dmapd.c:435: error: 'for' loop initial declaration used outside C99 mode
 compiler.c_standard 1999
 configure.cflags-append -std=c99
-# soup-message.h:18: error: redefinition of typedef ‘SoupMessage’
+# soup-message.h:18: error: redefinition of typedef 'SoupMessage'
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2
 

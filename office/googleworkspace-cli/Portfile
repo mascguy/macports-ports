@@ -14,7 +14,7 @@ homepage            https://developers.google.com/workspace
 description         Google Workspace CLI
 
 long_description    \
-    {*}${description} — one command-line tool for Drive, Gmail, Calendar, \
+    {*}${description} - one command-line tool for Drive, Gmail, Calendar, \
     Sheets, Docs, Chat, Admin, and more. Dynamically built from Google \
     Discovery Service. Includes AI agent skills.
 

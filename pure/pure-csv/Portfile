@@ -14,7 +14,7 @@ description                     an interface to read and write comma \
 
 long_description                ${name} provides ${description}. The reading \
                                 and writing functions are loosely based on \
-                                Python’s CSV module
+                                Python's CSV module
 
 checksums                       rmd160  91db93bdee379b5290698faab12b7a7004bfcd97 \
                                 sha256  fe7c4edebe8208c54d5792a9eefaeb28c4a58b9094d161a6dda8126f0823ab3c

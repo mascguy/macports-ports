@@ -14,7 +14,7 @@ description         converts raw filesystems to VMDK files and vice versa
 long_description    ${name} ${description}. \
                     VMDK files can be imported directly into most Virtual Machine servers \
                     as guest filesystems. Automatic machine deployments into products \
-                    such as VMware’s ESXi and VirtualBox requires the ability to construct \
+                    such as VMware's ESXi and VirtualBox requires the ability to construct \
                     VMDK files as the initial filesystem images for the created guests.
 
 homepage            https://manned.org/vmdktool

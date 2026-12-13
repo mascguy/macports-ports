@@ -390,7 +390,7 @@ pre-configure {
 
                 # No fortran compiler found, bail out
                 return -code error "Atlas could not detect any fortran compiler.\
-                                    If you really don’t need the fortran interface\
+                                    If you really don't need the fortran interface\
                                     to be built, please use the +nofortran option,\
                                     else install a fortran compiler (e.g. gcc4X)\
                                     before building Atlas."
@@ -424,7 +424,7 @@ pre-configure {
     }
     
     # Now set the flags according to the compiler family chosen
-    # Also set “width” of the processor (32 or 64-bit)
+    # Also set "width" of the processor (32 or 64-bit)
 
     if {${gcc_version} != 0} {
         set libgccpath                  ${prefix}/lib/gcc${gcc_version}
@@ -517,7 +517,7 @@ pre-configure {
                 configure.args-append   -b 64
             } else {
 
-                # Clang has no ppc64 target so ppc64 ➸ regular ppc (32 bit)
+                # Clang has no ppc64 target so ppc64 -> regular ppc (32 bit)
                 configure.args-append   -b 32
             }
         }
@@ -529,7 +529,7 @@ pre-configure {
         # Universal builds
         foreach arch ${universal_archs_to_use} {
             
-            # Init ‘universal’ flags 
+            # Init universal flags
             set gcc_univ_flags          ${gcc_flags}
             set gvct_univ_flag          ${gvct_flag}
             set clang_univ_flags        ${clang_flags}
@@ -540,7 +540,7 @@ pre-configure {
             # We build for the native architecture
             if {${arch} eq ${native_arch} && ${build_arch} ne "ppc"} {
                 
-                # Don’t add -march=native to a GCC build on an AVX
+                # Don't add -march=native to a GCC build on an AVX
                 # machine because this flag overrides -msse4.2
                 if {${has_avx} == "no"} {
                 
@@ -715,7 +715,7 @@ post-configure {
         ui_debug    "Patch to recursively remove directories on clean."
         reinplace   "s|rm -f|rm -rf|g" ${path}/build/Makefile
 
-        # Threading — ensure libgomp is correctly pulled in during link
+        # Threading - ensure libgomp is correctly pulled in during link
         #if {${gcc_version} != 0 && ${no_threads} == 0} {
 
         #   set gmpfx    ${prefix}/lib/gcc${gcc_version}

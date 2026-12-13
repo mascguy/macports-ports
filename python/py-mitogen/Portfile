@@ -22,7 +22,7 @@ description         \
     module runtime for Ansible.
 long_description    \
     ${description} \
-    Requiring minimal configuration changes, it updates Ansible’s slow and \
+    Requiring minimal configuration changes, it updates Ansible's slow and \
     wasteful shell-centric implementation with pure-Python equivalents, invoked \
     via highly efficient remote procedure calls to persistent interpreters \
     tunnelled over SSH. No changes are required to target hosts.

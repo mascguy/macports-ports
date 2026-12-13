@@ -16,7 +16,7 @@ license             MIT
 description         eigensolvers based on unitary core transformations
 long_description    This package is a collection of Fortran 90 subroutines \
                     for accurately and efficiently solving matrix eigenvalue problems \
-                    using essentially 2×2 unitary matrices.
+                    using essentially 2x2 unitary matrices.
 checksums           rmd160  37c7f7e2eb22ce63bf49c46971be4e86b2f55ded \
                     sha256  42707068984ef9bbec3c8ab85bc0500e1ed8f4fb4437e63a9ec36286aa83f900 \
                     size    92239

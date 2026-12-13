@@ -54,7 +54,7 @@ if {${name} ne ${subport}} {
     }
 
     if {[string match *gcc-4.* ${configure.compiler}]} {
-        # pycore_frame.h:134: error: ‘for’ loop initial declaration used outside C99 mode
+        # pycore_frame.h:134: error: 'for' loop initial declaration used outside C99 mode
         build.cmd-prepend       CFLAGS="-std=c99"
     }
 

@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3
-description         R interface to the Levenberg–Marquardt non-linear least-squares algorithm found in MINPACK
+description         R interface to the Levenberg-Marquardt non-linear least-squares algorithm found in MINPACK
 long_description    {*}${description}
 checksums           rmd160  ae53182291a53c824584874e68bb349692bf5487 \
                     sha256  e30fa4fe353cf00d266839d3c5db83ec9548a660f31d447ad9a69f556d56e731 \

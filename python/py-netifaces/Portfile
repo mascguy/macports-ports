@@ -10,7 +10,7 @@ revision            0
 maintainers         {ryandesign @ryandesign} openmaintainer
 license             MIT
 
-description         an easy way to get the address(es) of the machine’s network interfaces from Python
+description         an easy way to get the address(es) of the machine's network interfaces from Python
 
 long_description    {*}${description}
 

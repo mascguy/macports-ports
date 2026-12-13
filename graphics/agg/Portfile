@@ -13,7 +13,7 @@ description         asciinema gif generator
 long_description    \
     ${name} is a command-line tool for generating animated GIF files from \
     asciicast v2 files produced by asciinema terminal recorder.  It uses \
-    Kornel Lesiński's excellent gifski library to produce optimized, high \
+    Kornel Lesi'nski's excellent gifski library to produce optimized, high \
     quality GIF output with accurate frame timing. ${name} is a successor to \
     asciicast2gif.
 

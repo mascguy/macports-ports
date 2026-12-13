@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             MIT
-description         Yang–Prentice model with baseline distribution modeled by Bernstein polynomials
+description         Yang-Prentice model with baseline distribution modeled by Bernstein polynomials
 long_description    {*}${description}
 checksums           rmd160  31de474f294ce218037700cfe498628d589f5116 \
                     sha256  c8a6656130755950f5d2760c29af45296ab39ecd57ebf98baf604192e93b8cea \

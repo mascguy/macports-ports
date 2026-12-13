@@ -7,7 +7,7 @@ R.setup             github r-lib clock 0.7.1 v
 revision            0
 maintainers         nomaintainer
 license             MIT
-description         Date–Time types and tools
+description         Date-Time types and tools
 long_description    {*}${description}
 homepage            https://clock.r-lib.org
 checksums           rmd160  18b1df25f5f48d86cadb839dce833dddbfb27335 \

@@ -43,7 +43,7 @@ if {${perl5.major} != ""} {
                     port:xorg-libice \
                     port:xorg-libX11
 
-    # glext_procs.h:582: error: redefinition of typedef ‘GLsizeiptr’
+    # glext_procs.h:582: error: redefinition of typedef 'GLsizeiptr'
     compiler.c_standard 2011
 
     patchfiles      patch-Makefile.PL.diff \

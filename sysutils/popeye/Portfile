@@ -13,7 +13,7 @@ description         A Kubernetes Cluster Sanitizer
 long_description    \
     Popeye is a utility that scans live Kubernetes clusters and reports \
     potential issues with deployed resources and configurations. It sanitizes \
-    your cluster based on what’s deployed and not what’s sitting on disk. By \
+    your cluster based on what's deployed and not what's sitting on disk. By \
     scanning your cluster, it detects misconfigurations and helps you to \
     ensure that best practices are in place, thus preventing future \
     headaches. It aims at reducing the cognitive overload one faces when \

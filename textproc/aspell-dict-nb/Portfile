@@ -16,5 +16,5 @@ patchfiles          patch-Makefile.pre.diff
 
 extract.post_args   "| tar xf - -T ${filespath}/archive_content"
 post-extract {
-    file copy "${worksrcpath}/bokmal.alias" "${worksrcpath}/bokmål.alias"
+    file copy "${worksrcpath}/bokmal.alias" "${worksrcpath}/bokmal.alias"
 }

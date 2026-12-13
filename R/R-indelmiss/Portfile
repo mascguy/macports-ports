@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2+
-description         Insertion–deletion analysis while accounting for possible missing data
+description         Insertion-deletion analysis while accounting for possible missing data
 long_description    {*}${description}
 checksums           rmd160  c0cdae40591e9eed89efb6b7ba64ea88d813cd48 \
                     sha256  656ff5e59fd2bf70cc718897523b89a26d8dcb936e25d63ff180d44f9f990db7 \

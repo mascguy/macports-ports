@@ -104,7 +104,7 @@ build.env-append    PYTHON=${configure.python} \
 
 destroot.env-append {*}${build.env}
 
-# error: redefinition of typedef ‘SMB_STRUCT_STAT’
+# error: redefinition of typedef 'SMB_STRUCT_STAT'
 compiler.blacklist-append *gcc-4.* {clang < 400}
 
 livecheck.type      regex

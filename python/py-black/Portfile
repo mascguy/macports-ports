@@ -23,7 +23,7 @@ long_description \
     \
     Black makes code review faster by producing the smallest diffs \
     possible. Blackened code looks the same regardless of the project \
-    you’re reading. Formatting becomes transparent after a while and \
+    you're reading. Formatting becomes transparent after a while and \
     you can focus on the content instead.
 
 homepage            https://${python.rootname}.readthedocs.io/

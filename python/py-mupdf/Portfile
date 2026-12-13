@@ -48,8 +48,8 @@ if {${name} ne ${subport}} {
 
     patchfiles      patch-build.diff
 
-    # link.h: error: redefinition of typedef ‘fz_link’
-    # document.h: error: redefinition of typedef ‘pdf_document’
+    # link.h: error: redefinition of typedef 'fz_link'
+    # document.h: error: redefinition of typedef 'pdf_document'
     compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2
 

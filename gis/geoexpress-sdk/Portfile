@@ -39,7 +39,7 @@ fetch {
     file mkdir ${distpath}
     if {![file exists ${distpath}/${distfiles}]} {
         ui_error "NOTE: Due to licensing restrictions, '${distfiles}' must be manually downloaded from ${homepage}"
-        ui_error "and placed in ${distpath} for example using: ‘sudo cp ~/Downloads/${distfiles} ${distpath}'"
+        ui_error "and placed in ${distpath} for example using: 'sudo cp ~/Downloads/${distfiles} ${distpath}'"
     }
 }
 

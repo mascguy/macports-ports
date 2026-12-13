@@ -39,7 +39,7 @@ depends_lib-append  port:gettext-runtime \
                     port:zlib \
                     port:zstd
 
-# bfd.c: error: expected ‘=’, ‘,’, ‘;’, ‘asm’ or ‘__attribute__’ before ‘bfd_error_type’
+# bfd.c: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'bfd_error_type'
 compiler.thread_local_storage yes
 
 # --enable-shared leads to Undefined symbols, avoid it

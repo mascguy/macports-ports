@@ -9,7 +9,7 @@ categories-append   math
 maintainers         nomaintainer
 license             GPL-2
 description         Expectile regression in reproducing kernel Hilbert space
-long_description    An efficient algorithm inspired by majorization–minimization principle \
+long_description    An efficient algorithm inspired by majorization-minimization principle \
                     for solving the entire solution path of a flexible non-parametric expectile regression \
                     estimator constructed in a reproducing kernel Hilbert space.
 checksums           rmd160  ebaa8d6891bbadbc0474ddf312e7a134f670f388 \

@@ -11,11 +11,11 @@ revision            0
 
 homepage            https://kakoune.org
 
-description         Modal editor — Faster as in fewer keystrokes — \
-                    Multiple selections — Orthogonal design
+description         Modal editor - Faster as in fewer keystrokes - \
+                    Multiple selections - Orthogonal design
 
-long_description    Kakoune is a code editor that implements Vi’s \
-                    \"keystrokes as a text editing language\" model. As it’s \
+long_description    Kakoune is a code editor that implements Vi's \
+                    \"keystrokes as a text editing language\" model. As it's \
                     also a modal editor, it is somewhat similar to the Vim \
                     editor (after which Kakoune was originally inspired). \
                     Kakoune can operate in two modes, normal and insertion. \

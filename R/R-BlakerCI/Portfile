@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3
-description         Blakerʼs binomial and Poisson confidence limits
+description         Blaker's binomial and Poisson confidence limits
 long_description    {*}${description}
 checksums           rmd160  7bc99dde484ccb3f8f4b615417cd7dade6469d50 \
                     sha256  dbccd27582a39f0f365ffab159b9648548e7abc704222f95622585099cb29535 \

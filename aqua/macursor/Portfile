@@ -15,8 +15,8 @@ maintainers         {i0ntempest @i0ntempest} openmaintainer
 license             GPL-3
 
 description         Custom cursor themes for macOS
-long_description    ${github.project} lets you replace every macOS system cursor — arrow, I-beam,\
-                    crosshair, wait spinner, and more — with custom artwork of your own.
+long_description    ${github.project} lets you replace every macOS system cursor - arrow, I-beam,\
+                    crosshair, wait spinner, and more - with custom artwork of your own.
 
 checksums           rmd160  0a583e8d6d9b55fb847ded31bf3206788387188d \
                     sha256  2704caecc64209d477c887ec4c98b68109cbb631900c000f62e638ebf40fa414 \

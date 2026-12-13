@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL
-description         Cox regression with Firthʼs penalized likelihood
+description         Cox regression with Firth's penalized likelihood
 long_description    {*}${description}
 checksums           rmd160  5acf2b75dbf429e03f0926cf74e5e77f43a3e03b \
                     sha256  dceb134575a0275eea68ed191bf2635e85f86f0a45af5dfceda4fe3c1f9734d6 \

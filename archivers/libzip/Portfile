@@ -37,7 +37,7 @@ configure.args-append \
                     -DENABLE_GNUTLS:Bool=OFF \
                     -DENABLE_OPENSSL:Bool=OFF
 
-# zip.h: error: wrong number of arguments specified for ‘deprecated’ attribute
+# zip.h: error: wrong number of arguments specified for 'deprecated' attribute
 compiler.blacklist-append *gcc-4.0 *gcc-4.2 {clang < 421}
 
 variant gnutls conflicts openssl description {install gnutls crypto support} {

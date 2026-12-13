@@ -15,7 +15,7 @@ categories          multimedia
 maintainers         nomaintainer
 license             GPL-2+
 conflicts           mlt
-description         Open source multimedia framework – core libraries
+description         Open source multimedia framework - core libraries
 long_description    MLT is an open source multimedia framework, designed and developed for \
                     television broadcasting. It provides a toolkit for broadcasters, video \
                     editors, media players, transcoders, web streamers and many more types \

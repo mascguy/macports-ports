@@ -9,7 +9,7 @@ categories-append   devel
 license             MIT
 maintainers         nomaintainer
 platforms           any
-description         All help is about to get parsed… again!
+description         All help is about to get parsed... again!
 long_description    {*}${description}
 homepage            https://github.com/carlosjhr64/help_parser
 checksums           rmd160  7d12bc730cf75f2aee6bddb52cb2e6b4716658d5 \

@@ -14,7 +14,7 @@ license             BSD
 maintainers         nomaintainer
 
 description         Yet Another Plugin SYstem
-long_description    Yapsy’s main purpose is to offer a way to easily \
+long_description    Yapsy's main purpose is to offer a way to easily \
                     design a plugin system in Python, and motivated by \
                     the fact that many other Python plugin system are \
                     either too complicated for a basic use or depend \

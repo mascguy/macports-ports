@@ -82,6 +82,6 @@ if {[variant_isset universal]} {
     }
 }
 
-# The web page says “Note that PDFlib Lite is no longer maintained by PDFlib GmbH”
-# and that they “will not release new and updated versions”.
+# The web page says "Note that PDFlib Lite is no longer maintained by PDFlib GmbH"
+# and that they "will not release new and updated versions".
 livecheck.type              none

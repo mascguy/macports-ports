@@ -10,7 +10,7 @@ categories-append   math
 license             BSD
 maintainers         nomaintainer
 description         Nonlinear equation solver with modern Fortran
-long_description    Basic Newton–Raphson type nonlinear equation solver \
+long_description    Basic Newton-Raphson type nonlinear equation solver \
                     for dense systems with m functions of n input variables.
 checksums           rmd160  607dd4b9092355b1f8fa313dbb2be4613bc17d46 \
                     sha256  ef22a1351259430ea0e524812f7d0308b3fd310eeb2bed594905929ac3ce2e7b \

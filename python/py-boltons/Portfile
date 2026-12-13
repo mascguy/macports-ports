@@ -13,7 +13,7 @@ maintainers         {@harens harens} openmaintainer
 
 description         Constructs, recipes, and snippets which extend the Python standard library
 long_description    Boltons is a set of over 230 BSD-licensed, pure-Python utilities in the same \
-                    spirit as — and yet conspicuously missing from — the standard library.
+                    spirit as - and yet conspicuously missing from - the standard library.
 
 homepage            https://boltons.readthedocs.org/
 

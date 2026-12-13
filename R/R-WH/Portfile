@@ -10,7 +10,7 @@ categories-append   math
 platforms           {darwin any}
 maintainers         nomaintainer
 license             GPL-3+
-description         Enhanced implementation of Whittaker–Henderson smoothing
+description         Enhanced implementation of Whittaker-Henderson smoothing
 long_description    {*}${description}
 homepage            https://github.com/GuillaumeBiessy/WH
 checksums           rmd160  73739d38861ae3043190e2749b1e1c4d5127fdbd \

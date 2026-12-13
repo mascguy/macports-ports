@@ -39,6 +39,6 @@ if {[string match *gcc* ${configure.compiler}] && ${configure.build_arch} in [li
 }
 
 # Only some tests run, while other freeze, at least on PowerPC.
-# Script-based ones wonʼt succeed due to a broken sed syntax:
+# Script-based ones won't succeed due to a broken sed syntax:
 # https://github.com/Softmotions/iwnet/issues/7
 test.run            yes

@@ -31,7 +31,7 @@ build               {}
 # The php variants deliberately do not conflict
 #
 # min req is currently: 5.6
-#   » https://wordpress.org/news/2019/04/minimum-php-version-update/
+#   >> https://wordpress.org/news/2019/04/minimum-php-version-update/
 foreach v "56 70 71 72 73 74" {
     variant php${v} description "Use php${v}" "
         depends_run-append  port:php${v} \
@@ -79,7 +79,7 @@ Alias /${name}/ \"${prefix}/www/${name}/\"
 And then include it in httpd.conf, like:
 
     # ${name}
-    Include etc/apache2/extra/${conf_file}\n—
+    Include etc/apache2/extra/${conf_file}\n-
 "
 
 livecheck.type      regex

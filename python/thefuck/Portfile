@@ -42,5 +42,5 @@ To configure thefuck fuck alias, add this to your startup file (eg. .bash_profil
     eval \"\$(thefuck --alias)\"
 
 For other shells like Fish, tcsh, Powershell, etc. Please refer to thefuck wiki:
-    » https://github.com/nvbn/thefuck/wiki/Shell-aliases
+    >> https://github.com/nvbn/thefuck/wiki/Shell-aliases
 "

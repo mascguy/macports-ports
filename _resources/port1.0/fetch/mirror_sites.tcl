@@ -16,7 +16,7 @@ set sites(afterstep) {
 }
 
 # The link: http://www.apache.org/dyn/closer.cgi
-# Maybe that one's enough, and we'll rely on their “cdn”
+# Maybe that one's enough, and we'll rely on their "cdn"
 set sites(apache) {
     https://archive.apache.org/dist/
     http://apache.is.co.za/

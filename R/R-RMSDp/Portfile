@@ -9,7 +9,7 @@ categories-append   math
 platforms           {darwin any}
 maintainers         nomaintainer
 license             GPL-3+
-description         Refined Modified Stahel–Donoho estimators for outlier detection
+description         Refined Modified Stahel-Donoho estimators for outlier detection
 long_description    {*}${description} (parallel version).
 checksums           rmd160  82132875c5b330afb5de70bbca2216163e9f0051 \
                     sha256  635e0a37b3facea06f2bebdb91fb7ec859c6d489c9806594b9228bb09084a2e8 \

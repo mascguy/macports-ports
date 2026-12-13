@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2+
-description         Kaplan–Meier multiple imputation for the analysis of cumulative incidence functions \
+description         Kaplan-Meier multiple imputation for the analysis of cumulative incidence functions \
                     in the competing risks setting
 long_description    {*}${description}
 checksums           rmd160  b1124669f4c25d56a195ef175f84beaafef66dcd \

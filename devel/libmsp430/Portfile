@@ -15,7 +15,7 @@ maintainers         {@edilmedeiros gmail.com:jose.edil+macports} \
 description         Low-level MSP430 USB drivers
 long_description    These drivers provide an interface between the host \
                     system MSP Debug Stack library (libmsp430.dylib) and \
-                    the FET’s USB interface. This is accomplished by using \
+                    the FET's USB interface. This is accomplished by using \
                     a Communication Device Class (CDC) or Virtual COM Port \
                     (VCP) protocol.
 

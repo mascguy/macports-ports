@@ -37,7 +37,7 @@ patchfiles          patch-configure.ac.diff \
 # We are patching configure.ac.
 use_autoreconf      yes
 
-# alignof is C23. Not neccessary to build
+# alignof is C23. Not neccessary to build
 configure.checks.implicit_function_declaration.whitelist-append alignof
 configure.checks.implicit_int \
                     no

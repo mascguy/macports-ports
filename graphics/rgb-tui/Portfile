@@ -10,7 +10,7 @@ categories          graphics sysutils
 license             MIT
 maintainers         nomaintainer
 description         Color-picker with a terminal UI
-long_description    Create and get colors’ code from the terminal \
+long_description    Create and get colors' code from the terminal \
                     using a nice interface.
 checksums           rmd160  8e0a395f1efc6cb0b390120940646b7ca38c9a6a \
                     sha256  34153d71d8371d3b363e5adefffc91fe5fc3539a2d954b54e8ba6694d879a304 \

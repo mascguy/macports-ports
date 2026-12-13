@@ -71,8 +71,8 @@ configure.args-append   --disable-rpath \
                     --with-packager-version=${version} \
                     --with-packager-bug-reports=[lindex ${maintainers} 0 0]
 
-# matrix.c:465: error: redefinition of typedef ‘matrix_proto_d_dd’
-# matrix.c:714: error: unknown field ‘subs’ specified in initializer
+# matrix.c:465: error: redefinition of typedef 'matrix_proto_d_dd'
+# matrix.c:714: error: unknown field 'subs' specified in initializer
 compiler.blacklist-append \
                         *gcc-4.0 *gcc-4.2
 

@@ -13,7 +13,7 @@ license             BSD
 maintainers         {reneeotten @reneeotten} openmaintainer
 
 description         Sphinx extension to support docstrings in Numpy format
-long_description    Numpydoc inserts a hook into Sphinx’s autodoc \
+long_description    Numpydoc inserts a hook into Sphinx's autodoc \
                     that converts docstrings following the Numpy/Scipy format \
                     to a form palatable to Sphinx.
 

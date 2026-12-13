@@ -9,7 +9,7 @@ revision            2
 categories-append   math
 maintainers         nomaintainer
 license             MIT
-description         Fast Rcpp implementation of Gauss–Hermite quadrature
+description         Fast Rcpp implementation of Gauss-Hermite quadrature
 long_description    {*}${description}
 checksums           rmd160  cd15f6657519d05685b59d2e7b9fb11efb5eff46 \
                     sha256  5cdc491b59176a628d9e814bde63e65d8ef947dce9df36ea28e2916e97b647fe \

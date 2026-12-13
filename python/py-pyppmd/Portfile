@@ -29,7 +29,7 @@ if {${name} ne ${subport}} {
                     port:py${python.version}-setuptools \
                     port:py${python.version}-setuptools_scm
 
-    # error: ‘for’ loop initial declaration used outside C99 mode
+    # error: 'for' loop initial declaration used outside C99 mode
     compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2
 

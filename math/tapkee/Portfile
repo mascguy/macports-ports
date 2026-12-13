@@ -12,7 +12,7 @@ license             {BSD LGPL-3}
 platforms           any
 supported_archs     noarch
 maintainers         nomaintainer
-description         Flexible and efficient С++ template library for dimension reduction
+description         Flexible and efficient C++ template library for dimension reduction
 long_description    {*}${description}
 homepage            https://tapkee.lisitsyn.me
 checksums           rmd160  854b46f0cd1ee5f9978d40bc781a5e07c5979f5e \

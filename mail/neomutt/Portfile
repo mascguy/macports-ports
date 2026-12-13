@@ -61,7 +61,7 @@ configure.args      --disable-doc \
                     --with-zlib=${prefix} \
                     --zstd
 
-# enriched.c: error: ‘for’ loop initial declaration used outside C99 mode
+# enriched.c: error: 'for' loop initial declaration used outside C99 mode
 # Passing -std=c99 is not enough though:
 # index/index.c: error: initializer element is not constant
 compiler.blacklist-append \

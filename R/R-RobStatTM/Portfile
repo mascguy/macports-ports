@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3+
-description         Robust Statistics – Theory and Methods (2nd ed.)
+description         Robust Statistics - Theory and Methods (2nd ed.)
 long_description    {*}${description}
 checksums           rmd160  2d5e7af408ef2908e225e0ceca501220dcc651a8 \
                     sha256  d602ca9bab14e78215972f07fac66ca04ec13d13ebc0a0e68ea0a835fd806be1 \

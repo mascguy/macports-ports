@@ -9,7 +9,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2+
-description         Chandler–Bate sandwich log-likelihood adjustment
+description         Chandler-Bate sandwich log-likelihood adjustment
 long_description    {*}${description}
 homepage            https://paulnorthrop.github.io/chandwich
 checksums           rmd160  997133737ba4feb9a56b5804bf8b6ba29eb5fbdb \

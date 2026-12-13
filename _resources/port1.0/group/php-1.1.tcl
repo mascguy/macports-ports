@@ -50,7 +50,7 @@ proc php._set_branches {option action args} {
 
                 depends_run         port:php[php.suffix_from_branch ${php.default_branch}]-${php.rootname}
 
-                # Ensure the stub port does not do anything with distfiles—not
+                # Ensure the stub port does not do anything with distfiles-not
                 # if the port overrides distfiles, not if there's a post-extract
                 # block (e.g. the github portgroup).
                 distfiles

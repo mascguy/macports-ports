@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3
-description         Time feature extrapolation using spectral analysis and Jack–Knife resampling
+description         Time feature extrapolation using spectral analysis and Jack-Knife resampling
 long_description    {*}${description}
 checksums           rmd160  c27849de3fa3af3b2af42033550aa6f8545298b6 \
                     sha256  b6079b4bda740a159929d5e8dcef50fbdeb61f75bb67abfab1825fbd5ba814a3 \

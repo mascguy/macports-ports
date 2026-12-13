@@ -21,7 +21,7 @@ description         ${name} adds an OCR text layer to scanned PDF files, \
 long_description    {*}${description}. ${name} also supports plugins \
                     that enable customization of its processing steps, \
                     and it is highly tolerant of PDFs containing scanned \
-                    images and “born digital” content that doesn’t require text recognition.
+                    images and "born digital" content that doesn't require text recognition.
 
 supported_archs     noarch
 platforms           {darwin any}

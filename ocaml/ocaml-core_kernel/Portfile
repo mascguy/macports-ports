@@ -10,7 +10,7 @@ revision            2
 categories          ocaml devel
 maintainers         nomaintainer
 license             MIT
-description         Jane Streetʼs standard library overlay
+description         Jane Street's standard library overlay
 long_description    ${description}
 
 checksums           rmd160  0397ec2687d982ffddca88364a2660500abc27d2 \

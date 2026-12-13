@@ -69,7 +69,7 @@ post-patch {
                     ${worksrcpath}/src/src.pro
 }
 
-# zip.h: error: wrong number of arguments specified for ‘deprecated’ attribute
+# zip.h: error: wrong number of arguments specified for 'deprecated' attribute
 compiler.blacklist-append   *gcc-4.0 *gcc-4.2
 
 configure.cppflags-append   -I${prefix}/lib/libzip/include

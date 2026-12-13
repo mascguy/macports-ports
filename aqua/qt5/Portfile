@@ -1765,7 +1765,7 @@ foreach {module module_info} [array get modules] {
                 # do not opportunistically find MacPorts libraries (e.g. X11 libraries)
                 patchfiles-append patch-qtwebengine_tests.diff
 
-                # Fix build with gperf ≥ 3.2
+                # Fix build with gperf >= 3.2
                 # See also https://trac.macports.org/ticket/72447
                 patchfiles-append gperf.patch
 

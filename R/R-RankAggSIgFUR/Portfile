@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3+
-description         Polynomially bounded rank aggregation under Kemeny’s axiomatic approach
+description         Polynomially bounded rank aggregation under Kemeny's axiomatic approach
 long_description    {*}${description}
 checksums           rmd160  69a04d47fff989a5b1855537da50b7886e259478 \
                     sha256  175db5140b243954c710a4e68798bc6bd0e5429a01ad8141315aba366e6a5573 \

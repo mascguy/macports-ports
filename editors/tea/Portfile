@@ -42,7 +42,7 @@ if {[string match *gcc* ${configure.compiler}]} {
                         -fpermissive
 }
 
-# atypes.hxx: error: ‘nullptr’ was not declared in this scope
+# atypes.hxx: error: 'nullptr' was not declared in this scope
 compiler.cxx_standard   2011
 
 destroot {

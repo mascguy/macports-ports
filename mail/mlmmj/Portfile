@@ -35,6 +35,6 @@ configure.libs      -liconv
 depends_lib         port:libiconv
 
 # Exclusion due to the following errors:
-#   prepstdreply.c:113: error: redefinition of ‘struct __tllist___COUNTER__’
-#   prepstdreply.c:115: error: redefinition of ‘struct __tllist___COUNTER__’
+#   prepstdreply.c:113: error: redefinition of 'struct __tllist___COUNTER__'
+#   prepstdreply.c:115: error: redefinition of 'struct __tllist___COUNTER__'
 compiler.blacklist-append *gcc-4.0 *gcc-4.2

@@ -26,7 +26,7 @@ long_description    \
     to refer to the secret value. Finally, the secret can hold additional \
     metadata (ownership, rotation period, leak severity, etc.) which can be \
     consumed during the pipeline executions. These key/value associations \
-    (path ⇒ value) form a Bundle stored in an immutable file named a \
+    (path => value) form a Bundle stored in an immutable file named a \
     Container. This Container acts as a pivot format to allow Harp commands \
     to communicate and create data management pipelines. In addition to that, \
     it provides a template engine used to generate various confidence values \

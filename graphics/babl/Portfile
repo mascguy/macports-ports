@@ -50,7 +50,7 @@ patchfiles-append   0001-tools-Add-support-to-macOS-11-and-earlier-SDKs-on-de.pa
 compiler.c_standard 2011
 
 # In 0.1.12, i386 fails to compile with SL's gcc-4.2:
-#    babl-cpuaccel.c:169: error: ‘asm’ operand has impossible constraints
+#    babl-cpuaccel.c:169: error: 'asm' operand has impossible constraints
 compiler.blacklist-append *gcc-3.* *gcc-4.*
 
 # babl-0.1.72 default compiler on macOS 10.10 (clang-700.1.81) has trouble with extension sse-half

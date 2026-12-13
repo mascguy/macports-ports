@@ -49,7 +49,7 @@ compiler.blacklist-append *gcc-4*
 platform darwin {
     if { ${os.major} == 10 && ${configure.build_arch} eq "ppc" } {
         # Without this Rosetta uses clang, and the build fails.
-        # This is only needed for Rosetta, not 10.6 PPC, but it won’t hurt.
+        # This is only needed for Rosetta, not 10.6 PPC, but it won't hurt.
         compiler.blacklist-append *clang*
         configure.pre_args  --build=powerpc-apple-darwin10
     }

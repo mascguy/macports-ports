@@ -34,10 +34,10 @@ depends_lib     port:gdbm \
                 port:libgsasl \
                 port:libiconv
 
-# anustart.c:282: warning: implicit declaration of function ‘sigemptyset’
+# anustart.c:282: warning: implicit declaration of function 'sigemptyset'
 patchfiles-append \
                 patch-anustart.c.diff
-# mta.c:516: error: ‘u_char’ undeclared (first use in this function)
+# mta.c:516: error: 'u_char' undeclared (first use in this function)
 patchfiles-append \
                 patch-mta.c.diff
 

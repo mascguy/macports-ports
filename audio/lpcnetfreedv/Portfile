@@ -24,7 +24,7 @@ checksums           rmd160  f7cba418c62f1542ec303c5af501efda46688b09 \
 revision            0
 epoch               2
 
-# lpcnet_freedv_internal.h:3: error: redefinition of typedef ‘LPCNetState’
+# lpcnet_freedv_internal.h:3: error: redefinition of typedef 'LPCNetState'
 compiler.blacklist-append \
                     *gcc-4.*
 

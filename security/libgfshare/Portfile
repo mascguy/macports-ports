@@ -10,7 +10,7 @@ license             MIT
 
 description         utilities for multi-way secret sharing
 
-long_description    libgfshare is an implementation of the Shamir′s \
+long_description    libgfshare is an implementation of the Shamir's \
                     secret sharing algorithm. It allows to break \
                     a password or a secret key into several components, \
                     a predefined number of which is necessary \

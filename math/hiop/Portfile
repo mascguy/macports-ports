@@ -15,7 +15,7 @@ maintainers         nomaintainer
 description         HPC solver for non-linear optimization problems
 long_description    HiOp is an optimization solver for solving certain mathematical optimization problems \
                     expressed as non-linear programming problems. HiOp is a lightweight HPC solver \
-                    that leverages application’s existing data parallelism to parallelize \
+                    that leverages application's existing data parallelism to parallelize \
                     the optimization iterations by using specialized parallel linear algebra kernels.
 checksums           rmd160  c7fe5727192429c78b96a9663f44c445bdb803a2 \
                     sha256  e1fe89605e528cdc7946f71355c22be4e9b807e75f9b3c91e8fac83451a396a5 \

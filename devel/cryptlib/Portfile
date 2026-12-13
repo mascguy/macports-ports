@@ -60,7 +60,7 @@ use_configure       no
 
 configure.ldflags-append -lz
 
-# crypt/chacha20.c:21: error: redefinition of typedef ‘chacha_ctx’
+# crypt/chacha20.c:21: error: redefinition of typedef 'chacha_ctx'
 compiler.c_standard 2011
 
 build.target        default shared

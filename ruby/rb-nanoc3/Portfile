@@ -8,7 +8,7 @@ description         A Ruby site compiler that produces static HTML
 long_description    \
     nanoc is a tool for building static web sites. It can transform content \
     from one format (e.g. Haml or Markdown) into another (usually HTML) and \
-    lay out pages so that the site’s look and feel is consistent across all pages.
+    lay out pages so that the site's look and feel is consistent across all pages.
 categories-append   www
 license             MIT
 platforms           any

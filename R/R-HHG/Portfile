@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3
-description         Heller–Heller–Gorfine tests of independence and equality of distributions
+description         Heller-Heller-Gorfine tests of independence and equality of distributions
 long_description    {*}${description}
 homepage            https://github.com/barakbri/HHG
 checksums           rmd160  9f4cfcd44d1dd86a23172f8369272431c7e4291e \

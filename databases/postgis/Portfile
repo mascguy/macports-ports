@@ -193,7 +193,7 @@ Please migrate to PostgreSQL 14 or newer, this port will likely be removed in th
         if {${v} eq 14} {
             notes-append "\n\
                   ! This version comes with the following warning if you use postgresql14:\n\
-                  ‘Due to some query performance degradation with the new fast index build\n\
+                  'Due to some query performance degradation with the new fast index build\n\
                   that requires PG14, we have decided to disable the feature by default\n\
                   until we get more user testing as to the true impact of real-world queries.\n\
                   If you are running PG14+, you can reenable it by doing:\n\
@@ -208,7 +208,7 @@ Please migrate to PostgreSQL 14 or newer, this port will likely be removed in th
                       ALTER OPERATOR FAMILY gist_geometry_ops_2d using gist\n\
                           DROP FUNCTION 11 (geometry);\n\
                   \n\
-                  and then reindex your gist indexes.’"
+                  and then reindex your gist indexes.'"
         }
     }
 

@@ -9,7 +9,7 @@ revision            0
 
 license             MIT
 maintainers         {mps @Schamschula} openmaintainer
-description         This is a Python version of Ruby’s VCR library.
+description         This is a Python version of Ruby's VCR library.
 long_description    {*}${description} VCR.py simplifies and speeds up tests that make \
                     HTTP requests.
 homepage            https://github.com/kevin1024/vcrpy

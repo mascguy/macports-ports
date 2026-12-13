@@ -8,7 +8,7 @@ revision            0
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2+
-description         Breiman and Cutler’s Random Forests \
+description         Breiman and Cutler's Random Forests \
                     for classification and regression
 long_description    {*}${description}
 homepage            https://www.stat.berkeley.edu/~breiman/RandomForests

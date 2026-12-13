@@ -11,7 +11,7 @@ revision            0
 description         Peek inside Parquet files right from your terminal
 
 long_description    ${name} lets you peek inside your Parquet files. \
-                    Instantly inspect their contents, schema, and metadata — \
+                    Instantly inspect their contents, schema, and metadata - \
                     right from your terminal.
 
 categories          devel

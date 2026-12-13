@@ -31,7 +31,7 @@ patchfiles-append   dynamic_lookup-11.patch
 patchfiles-append   implicit.patch
 
 post-patch {
-    # error: ISO C++ does not support ‘long long’
+    # error: ISO C++ does not support 'long long'
     reinplace "s|-pedantic||g" ${worksrcpath}/configure
 }
 

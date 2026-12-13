@@ -25,7 +25,7 @@ long_description    \
     is way faster than evaluating typical dynamically-typed languages such as \
     Python, Lua, JavaScript etc. Note that this tool is originally a fork of \
     BurntSushi\'s xsv, but has been nearly entirely rewritten at that point, \
-    to fit SciencesPo\'s médialab use-cases, rooted in web data collection \
+    to fit SciencesPo\'s m'edialab use-cases, rooted in web data collection \
     and analysis geared towards social sciences \(you might think CSV is \
     outdated by now, but read our love letter to the format before judging \
     too quickly\). ${name} therefore goes beyond typical data manipulation \

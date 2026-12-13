@@ -28,7 +28,7 @@ depends_lib         port:libzip \
 
 depends_run         port:convertlit
 
-# error: wrong number of arguments specified for ‘deprecated’ attribute
+# error: wrong number of arguments specified for 'deprecated' attribute
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2
 

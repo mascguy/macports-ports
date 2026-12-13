@@ -9,7 +9,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3
-description         Plackett–Luce models for rankings
+description         Plackett-Luce models for rankings
 long_description    {*}${description}
 homepage            https://hturner.github.io/PlackettLuce
 checksums           rmd160  81c9b339b64b48165d140f50ff4ca32d33471891 \

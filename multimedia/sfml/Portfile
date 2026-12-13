@@ -48,7 +48,7 @@ configure.args-append \
 # SFML bundles its own mbedtls (with MBEDTLS_THREADING_ALT and a custom
 # threading implementation) and libssh2, statically linking them into
 # sfml-network. Their headers, libs, and configs get installed into the
-# prefix — remove them to avoid collisions with the standalone ports.
+# prefix - remove them to avoid collisions with the standalone ports.
 post-destroot {
     foreach d {MbedTLS libssh2} {
         file delete -force ${destroot}${prefix}/lib/cmake/${d}

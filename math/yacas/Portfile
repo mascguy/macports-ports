@@ -16,7 +16,7 @@ long_description    YACAS is an easy to use, general purpose Computer Algebra \
                     expressions. It uses its own programming language designed \
                     for symbolic as well as arbitrary-precision numerical computations. \
                     The system has a library of scripts that implement many of the symbolic \
-                    algebra operations – new algorithms can be easily added to the library.
+                    algebra operations - new algorithms can be easily added to the library.
 
 github.tarball_from archive
 checksums           rmd160  a644ad63f6f25743c12c4dbdbe3f141b47361257 \

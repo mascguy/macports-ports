@@ -9,7 +9,7 @@ categories-append   math
 license             BSD
 maintainers         nomaintainer
 description         Multidimensional linear interpolation with modern Fortran
-long_description    Can be used to perform multidimensional (1D–6D) linear interpolation of data on a regular grid. \
+long_description    Can be used to perform multidimensional (1D-6D) linear interpolation of data on a regular grid. \
                     The code is written in modern Fortran (2003/2008) and is object-oriented and thread-safe.
 checksums           rmd160  2a446271b7792a9ca86da01f3c72d9a4675bd816 \
                     sha256  74a970ac69d41ee27d336747c1d6f3bd2d8034eef75d98565fa5399633fa2ee9 \

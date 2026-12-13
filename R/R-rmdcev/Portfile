@@ -8,7 +8,7 @@ revision            2
 categories-append   math
 maintainers         nomaintainer
 license             MIT
-description         Kuhn–Tucker and multiple discrete-continuous extreme value models
+description         Kuhn-Tucker and multiple discrete-continuous extreme value models
 long_description    {*}${description}
 checksums           rmd160  ed579c78e701df9ed34408be614b5d7003f2f1be \
                     sha256  cabb16fdfb1660c01d84df77fd07310a1f9481317efbe44fd53f210d43190081 \

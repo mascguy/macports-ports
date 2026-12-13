@@ -38,7 +38,7 @@ if {${name} ne ${subport}} {
         github.setup        spulec freezegun 0.3.15
         revision            0
 
-        # This used to come from github.tarball_from release, but it’s no longer
+        # This used to come from github.tarball_from release, but it's no longer
         # available from there. github.tarball_from archive expands to identical
         # content, but the tarball has a different hash.
         dist_subdir         ${name}/${version}_github_archive

@@ -18,7 +18,7 @@ maintainers         nomaintainer
 
 description         a FUSE file system that fully integrates with git
 long_description    ${python.rootname} is {*}${description}. You can mount a \
-                    remote repository’s branch locally, and any subsequent \
+                    remote repository's branch locally, and any subsequent \
                     changes made to the files will be automatically committed \
                     to the remote.
 
@@ -59,7 +59,7 @@ if {${name} ne ${subport}} {
     }
 
     notes "
-A simple example of mounting a local “bare” repo:
+A simple example of mounting a local "bare" repo:
 
     \$ cd .test.d/
     \$ mkdir mnt
@@ -81,7 +81,7 @@ In Finder you'll find the mount, and can unmount it from there as well.
 If you find the documentation to be a bit confusing, there are 2 great videos\
 (talks) about ${python.rootname} you can watch:
 
-  » https://www.youtube.com/watch?v=elA96lMW-gA (~32min)
-  » https://www.youtube.com/watch?v=mdhZpFp5n80 (~27min)
+  >> https://www.youtube.com/watch?v=elA96lMW-gA (~32min)
+  >> https://www.youtube.com/watch?v=mdhZpFp5n80 (~27min)
     "
 }

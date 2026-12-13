@@ -8,7 +8,7 @@ revision            0
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2
-description         Mixtures of von Mises–Fisher distributions
+description         Mixtures of von Mises-Fisher distributions
 long_description    {*}${description}
 checksums           rmd160  3c8302049a780c381c0ef455de3bdb0398e9e429 \
                     sha256  7d8a3ce2acea0db6a01a6b98a11ad80f6b95f5efa82632422ae8d8f9cf87651a \

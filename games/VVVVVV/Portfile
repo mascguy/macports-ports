@@ -12,7 +12,7 @@ maintainers             {i0ntempest @i0ntempest} openmaintainer
 license                 Restrictive/Distributable
 
 description             The indie platformer game where you reversed gravity instead of jumping
-long_description        {*}${description}. Developed by Terry Cavanagh, with music by Magnus Pålsson.
+long_description        {*}${description}. Developed by Terry Cavanagh, with music by Magnus Palsson.
 homepage                https://thelettervsixtim.es
 
 github.tarball_from     releases

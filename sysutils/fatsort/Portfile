@@ -29,7 +29,7 @@ checksums           rmd160  8c472c4819350e3b8457b0a1ec8c617d479ac0a3 \
                     sha256  1012f551382639d69e194eabfbe99342ede7c856b1cd6788287f9dfd4bd8d122 \
                     size    139700
 
-# endianness.c:30: error: expected ‘=’, ‘,’, ‘;’, ‘asm’ or ‘__attribute__’ before ‘value’
+# endianness.c:30: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'value'
 # Old Xcode gcc does not understand these endianness macros.
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2

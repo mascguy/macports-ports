@@ -12,7 +12,7 @@ maintainers         nomaintainer
 license             Apache-2
 description         UTF-8 text processing
 long_description    R package for manipulating and printing UTF-8 text \
-                    that fixes multiple bugs in R’s UTF-8 handling.
+                    that fixes multiple bugs in R's UTF-8 handling.
 homepage            https://ptrckprry.com/r-utf8
 checksums           rmd160  0d98357ac79bf10a4c15edd90cb6172086cab292 \
                     sha256  0ce11824f1fa252b4ab46cf45354975b41499149614eb0243f0a555830d412e9 \

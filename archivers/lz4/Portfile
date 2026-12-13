@@ -32,7 +32,7 @@ use_configure       no
 
 compiler.c_standard 1999
 
-# bench_functions.c: error: ‘for’ loop initial declaration used outside C99 mode
+# bench_functions.c: error: 'for' loop initial declaration used outside C99 mode
 configure.cflags-append     -std=c99
 
 build.args-append           CC=${configure.cc} \

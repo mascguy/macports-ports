@@ -24,7 +24,7 @@ github.tarball_from archive
 # https://github.com/accellera-official/systemc/pull/53
 patchfiles-append   0001-Fix-macOS-PowerPC.patch
 
-# error: expected ‘=’, ‘,’, ‘;’, ‘asm’ or ‘__attribute__’ before ‘*’ token
+# error: expected '=', ',', ';', 'asm' or '__attribute__' before '*' token
 compiler.blacklist-append \
                     {*gcc-[34].*} {clang < 400}
 

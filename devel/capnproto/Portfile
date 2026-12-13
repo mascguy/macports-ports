@@ -15,7 +15,7 @@ categories              devel
 
 homepage                https://capnproto.org/
 description             \
-    Cap’n Proto is an insanely fast data interchange format and \
+    Cap'n Proto is an insanely fast data interchange format and \
     capability-based RPC system. Think JSON, except binary. Or think Protocol \
     Buffers, except faster.
 long_description        {*}${description}

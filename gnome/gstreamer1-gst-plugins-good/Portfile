@@ -101,7 +101,7 @@ compiler.blacklist-append \
 # SSE register return with SSE disabled
 # <rdar://problem/9694837> - Fixed in Xcode 4.2 (clang 211.10.1)
 # blacklist compilers that don't support C11 typedef redefinition
-# gstflvmux.h:73: error: redefinition of typedef ‘GstFlvMuxPadClass’
+# gstflvmux.h:73: error: redefinition of typedef 'GstFlvMuxPadClass'
 compiler.c_standard 2011
 
 platform darwin {

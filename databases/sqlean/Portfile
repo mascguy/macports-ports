@@ -30,9 +30,9 @@ fetch.type          git
 
 patchfiles          patch-Makefile.diff
 
-# base32.c: error: ‘for’ loop initial declaration used outside C99 mode
+# base32.c: error: 'for' loop initial declaration used outside C99 mode
 # However just passing -std= flag does not fix the build:
-# extension.c: error: ‘struct ipaddress’ has no member named ‘ipv4’
+# extension.c: error: 'struct ipaddress' has no member named 'ipv4'
 # So still need to blacklist old Xcode gcc.
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2

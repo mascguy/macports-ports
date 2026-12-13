@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2+
-description         Implementation of the Polya–Aeppli distribution
+description         Implementation of the Polya-Aeppli distribution
 long_description    {*}${description}
 checksums           rmd160  49ac775f361e71adad9a5584b1dd5a7ffba4d4a0 \
                     sha256  bc5f3704cffb9815106dcfa623bbc737980fc2acf4113e0b8a4fffde7d5ec1e6 \

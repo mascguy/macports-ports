@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2
-description         Out-of-sample R² with standard error estimation
+description         Out-of-sample R^2 with standard error estimation
 long_description    {*}${description}
 checksums           rmd160  6afb5b0fc9d06b4f75a7ebe9a809afedb1a0064b \
                     sha256  7d394f24684aa4d16f87ed53d963404bd7e61ad5d7688b617a789b5a6411dd22 \

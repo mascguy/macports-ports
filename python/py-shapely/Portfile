@@ -49,7 +49,7 @@ if {${name} ne ${subport}} {
 
     build.env-append        CYTHON=${prefix}/bin/cython-${python.branch}
 
-    # pycore_frame.h:134: error: ‘for’ loop initial declaration used outside C99 mode
+    # pycore_frame.h:134: error: 'for' loop initial declaration used outside C99 mode
     # Since it depends on py-numpy, which requires modern gcc, avoid Xcode one here.
     compiler.blacklist-append \
                             *gcc-4.0 *gcc-4.2

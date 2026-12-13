@@ -32,7 +32,7 @@ configure.args          -DBUILD_UTILS=OFF \
 
 # https://github.com/FNA-XNA/FAudio/issues/321
 # Xcode clang on 10.6 also fails to build it.
-# FAudio.h: error: wrong number of arguments specified for ‘deprecated’ attribute
+# FAudio.h: error: wrong number of arguments specified for 'deprecated' attribute
 compiler.blacklist-append \
                         *gcc-4.* {clang < 421}
 

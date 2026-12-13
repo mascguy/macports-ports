@@ -9,7 +9,7 @@ categories-append   math
 platforms           {darwin any}
 maintainers         nomaintainer
 license             MIT
-description         Cluster Gauss–Newton Method
+description         Cluster Gauss-Newton Method
 long_description    {*}${description}
 checksums           rmd160  3db18de1bc002925b2d2ae6007377ae9de73d1d9 \
                     sha256  872b855b78fa5c89b2ff5cbc7953453c646295c4f5969680cb910a8c16c74cd4 \

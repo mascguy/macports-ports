@@ -653,7 +653,7 @@ To learn how to update your code, please read the following guide:
     }
 
     if {[vercmp ${branch} > ${php.latest_stable_branch}]} {
-        notes-append "${php} @${version} is a development preview—do not use it in production!\n\n\n"
+        notes-append "${php} @${version} is a development preview-do not use it in production!\n\n\n"
     }
 
     if {![file exists ${phpinidir}/php.ini]} {

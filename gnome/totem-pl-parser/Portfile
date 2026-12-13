@@ -40,7 +40,7 @@ configure.args      -Denable-libarchive=yes \
                     -Denable-uchardet=yes \
                     -Denable-gtk-doc=true
 
-# /usr/include/unistd.h: error: redundant redeclaration of ‘_Exit’ etc.
+# /usr/include/unistd.h: error: redundant redeclaration of '_Exit' etc.
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2
 

@@ -73,7 +73,7 @@ configure.args-append \
                     -DPROXYGEN_PYTHON=${prefix}/bin/python${py_ver}
 
 if {[string match *clang* ${configure.compiler}]} {
-    # Don’t use libcxx with gcc.
+    # Don't use libcxx with gcc.
     legacysupport.use_mp_libcxx yes
 }
 

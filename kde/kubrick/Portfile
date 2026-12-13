@@ -9,7 +9,7 @@ revision            3
 categories          kde kde4 games
 license             GPL-2+
 maintainers         nomaintainer
-description         Kubrick is a game based on the Rubik's Cube™ puzzle. 
+description         Kubrick is a game based on the Rubik's CubeTM puzzle. 
 long_description    ${description} The cube sizes range from 2x2x2 up to 6x6x6, \
                     or you can play with irregular "bricks" such as 5x3x2 or "mats" \
                     such as 6x4x1 or 2x2x1. 

@@ -17,7 +17,7 @@ maintainers         {gmail.com:giovanni.bussi @GiovanniBussi} openmaintainer
 
 description         Panedr reads a Gromacs EDR file and returns its content as a pandas dataframe.
 long_description    {*}${description} \
-                    The library exposes one function—the edr_to_df function—that gets the path \
+                    The library exposes one function-the edr_to_df function-that gets the path \
                     to an EDR file and returns a pandas dataframe.
 
 homepage            https://github.com/jbarnoud/panedr

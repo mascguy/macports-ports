@@ -49,7 +49,7 @@ configure.args-append \
                     -Dsysprof=disabled \
                     -Dvapi=true
 
-# gskpathpoint.h: error: redefinition of typedef ‘GskPathPoint’
-# gtkbuilderscope.h: error: redefinition of typedef ‘GtkBuilderScope’
+# gskpathpoint.h: error: redefinition of typedef 'GskPathPoint'
+# gtkbuilderscope.h: error: redefinition of typedef 'GtkBuilderScope'
 compiler.blacklist-append \
                     {*gcc-[34].*} {clang < 421}

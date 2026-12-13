@@ -15,7 +15,7 @@ supported_archs     noarch
 
 maintainers         nomaintainer
 
-description         A Sphinx plugin to add a little “copy” button to your code.
+description         A Sphinx plugin to add a little "copy" button to your code.
 long_description    {*}$description
 
 homepage            https://sphinx-copybutton.readthedocs.io/en/latest/

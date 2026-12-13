@@ -56,7 +56,7 @@ post-patch {
                     ${worksrcpath}/po/make-potfiles-in.py
 }
 
-# hdy-swipe-tracker.h: error: redefinition of typedef ‘HdySwipeTracker’
+# hdy-swipe-tracker.h: error: redefinition of typedef 'HdySwipeTracker'
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2
 

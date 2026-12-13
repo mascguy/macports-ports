@@ -60,7 +60,7 @@ destroot {
     xinstall -m 0644 ${worksrcpath}/LICENSE ${libexecdir}/LICENSE
 
     # out/index.js is a plain webpack bundle with no shebang, so it
-    # can't just be chmod +x'd — wrap it instead.
+    # can't just be chmod +x'd - wrap it instead.
     xinstall -m 0755 -d ${destroot}${prefix}/bin
     set launcher [open ${destroot}${prefix}/bin/matlab-language-server w]
     puts ${launcher} "#!/bin/sh"

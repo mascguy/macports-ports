@@ -8,7 +8,7 @@ PortGroup               legacysupport 1.1
 # arc4random_buf
 legacysupport.newest_darwin_requires_legacy 10
 
-# V8 8.3–8.4 corresponds to nodejs-14.
+# V8 8.3-8.4 corresponds to nodejs-14.
 name                    v8-8.3
 # No support for ppc32 in master presently; no support for ppc64 on macOS.
 # See: https://github.com/nodejs/node/issues/30323
@@ -20,7 +20,7 @@ categories              lang devel
 license                 BSD
 maintainers             nomaintainer
 
-description             Google’s open-source JavaScript engine
+description             Google's open-source JavaScript engine
 long_description        {*}${description}. CMake build system.
 homepage                https://v8.dev
 

@@ -11,7 +11,7 @@ license             GPL-2+
 description         Comprehensive test suite for testing Markov chain nonconvergence
 long_description    The package provides a comprehensive test suite for testing Markov chain nonconvergence. \
                     It integrates five standard empirical MCMC convergence diagnostics \
-                    (Gelman–Rubin, Geweke, Heidelberger–Welch, Raftery–Lewis and Hellinger distance) \
+                    (Gelman-Rubin, Geweke, Heidelberger-Welch, Raftery-Lewis and Hellinger distance) \
                     and plotting functions for trace plots and density histograms.
 checksums           rmd160  ecfd8510ce3c88302541f308f7b64e4799ce0fbf \
                     sha256  157004edf824b0854d6e40558fac2057e5a16735e682adcc11f02963a34ade7d \

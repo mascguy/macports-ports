@@ -16,7 +16,7 @@ supported_archs     noarch
 description         High-performance OpenAI-compatible embedding server on Apple Silicon
 
 long_description    {*}${description}. Runs Qwen3 embedding models locally via MLX with \
-                    optimized batched GPU inference — no API keys needed. Up to 5x faster \
+                    optimized batched GPU inference - no API keys needed. Up to 5x faster \
                     than Ollama for the same models.
 
 homepage            https://github.com/dmarkey/roocode-code-indexer-macos

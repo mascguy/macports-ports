@@ -12,10 +12,10 @@ maintainers         {ryandesign @ryandesign} openmaintainer
 supported_archs     noarch
 platforms           any
 
-description         common files for selecting default LÖVE version
+description         common files for selecting default L"OVE version
 
 long_description    This port installs files that allow 'port select' to be \
-                    used to create links to the preferred default version of LÖVE.
+                    used to create links to the preferred default version of L"OVE.
 
 post-destroot {
     select::install love ${filespath}/base

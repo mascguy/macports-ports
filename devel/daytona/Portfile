@@ -18,7 +18,7 @@ long_description    \
     Features:\n\
     - Single Command: Activate a fully configured development environment \
         with a single command. \n\
-    - Runs everywhere: spin up your development environment on any machine — \
+    - Runs everywhere: spin up your development environment on any machine - \
         whether it's local, remote, cloud-based, physical server, or a VM & \
         any architecture x86 or ARM.\n\
     - Configuration File Support: Initially support for dev container, \

@@ -69,7 +69,7 @@ if {![variant_isset framework]} {
     }
 
     post-destroot {
-        # Delete dylibs; they arenʼt used by the bootstrap ghc and are incorrectly linked against /usr/local, causing rev-upgrade to complain.
+        # Delete dylibs; they aren't used by the bootstrap ghc and are incorrectly linked against /usr/local, causing rev-upgrade to complain.
         fs-traverse f ${destroot}${path}/${name}/lib {
             if {[file isfile ${f}]} {
                 if {[file extension ${f}] == ".dylib"} {

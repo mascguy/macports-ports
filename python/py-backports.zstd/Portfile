@@ -10,7 +10,7 @@ revision            0
 
 license             PSF
 maintainers         {mps @Schamschula} openmaintainer
-description         Backport of PEP-784 \“adding Zstandard to the standard library\”
+description         Backport of PEP-784 \"adding Zstandard to the standard library\"
 long_description    {*}${description}
 homepage            https://github.com/rogdham/backports.zstd?tab=readme-ov-file
 

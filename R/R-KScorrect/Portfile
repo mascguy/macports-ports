@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             public-domain
-description         Lilliefors-corrected Kolmogorov–Smirnov goodness-of-fit tests
+description         Lilliefors-corrected Kolmogorov-Smirnov goodness-of-fit tests
 long_description    {*}${description}
 checksums           rmd160  9e83688c283120e98a4786269ce4005eb1e081f5 \
                     sha256  caed5287ed1869a898dbbc4ac9a23e2fbdfe2f7e8c03eb4873e37a100ce31bce \

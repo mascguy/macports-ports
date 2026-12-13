@@ -13,7 +13,7 @@ categories              graphics
 license                 MIT
 maintainers             nomaintainer
 
-description             The “Quite OK Image Format” for fast, lossless image \
+description             The "Quite OK Image Format" for fast, lossless image \
                         compression.
 long_description        {*}${description} It losslessly compresses images to a similar \
                         size of PNG, while offering 20x-50x faster encoding and \

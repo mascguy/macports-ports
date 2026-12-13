@@ -8,7 +8,7 @@ revision            1
 categories-append   math economics
 maintainers         nomaintainer
 license             GPL-3+
-description         Goodness-of-fit tests for copulæ
+description         Goodness-of-fit tests for copulae
 long_description    {*}${description}
 checksums           rmd160  b1d3ad4593f29c5e741fd0319cfbaec77923c15b \
                     sha256  6fa960f10204fd156c8c3239c11e0a11a5b3e78b8d17a518315f62dd91cd6d9d \

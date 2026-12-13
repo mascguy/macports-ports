@@ -9,7 +9,7 @@ categories-append   math
 maintainers         nomaintainer
 license             LGPL-2+
 description         Graph Signal Processing
-long_description    Provides the standard operations for signal processing on graphs – \
+long_description    Provides the standard operations for signal processing on graphs - \
                     graph Fourier transform, spectral graph wavelet transform, visualization tools. \
                     It also implements a data-driven method for graph signal denoising/regression.
 checksums           rmd160  8823c66550a8bc4263be58a2c27cb095f0bd7737 \

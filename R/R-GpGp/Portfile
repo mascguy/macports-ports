@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             MIT
-description         Fast Gaussian process computation using Vecchiaʼs approximation
+description         Fast Gaussian process computation using Vecchia's approximation
 long_description    {*}${description}
 checksums           rmd160  059411e80df66d7a292e668d936db43e66e84e58 \
                     sha256  a3c0bf3df5fb7d766906e7f29c09aa50f77a75e5ffe9abf0e44287909816a267 \

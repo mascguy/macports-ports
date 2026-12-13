@@ -12,7 +12,7 @@ license             MIT
 supported_archs     noarch
 maintainers         nomaintainer
 
-description         Implementation of Dropbox’s realistic password \
+description         Implementation of Dropbox's realistic password \
                     strength estimator
 long_description    {*}${description}
 homepage            https://github.com/dwolfhub/zxcvbn-python

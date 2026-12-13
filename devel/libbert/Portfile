@@ -17,7 +17,7 @@ license             zlib
 description         LibBERT is a BERT (Binary ERlang Term) library for C++ and C.
 
 long_description    BERT is a format for encoding binary data. You can think of it as JSON \
-                    for binary formats. BERT is based on Erlang’s External Format. \
+                    for binary formats. BERT is based on Erlang's External Format. \
                     bert.h is the C API (you need to link -lbert_capi!). \
                     bert.hpp is the C++ API (header only).
 

@@ -3,7 +3,7 @@
 PortSystem          1.0
 PortGroup           R 1.0
 
-# GitHub version is præhistoric.
+# GitHub version is praehistoric.
 R.setup             cran talgalili heatmaply 1.5.0
 revision            1
 categories-append   graphics

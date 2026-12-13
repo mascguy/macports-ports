@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3
-description         Clopper–Pearson confidence interval \
+description         Clopper-Pearson confidence interval \
                     and generalized Binomial distribution
 long_description    {*}${description}
 checksums           rmd160  c58700047ef14b619e887fad8a288b73fdf3eb88 \

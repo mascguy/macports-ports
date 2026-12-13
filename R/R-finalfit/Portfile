@@ -48,6 +48,6 @@ depends_test-append port:R-cmprsk \
                     port:R-testthat \
                     port:R-tibble
 
-# Namespace in Imports field not imported from: ‘tidyselect’
+# Namespace in Imports field not imported from: 'tidyselect'
 # https://github.com/ewenharrison/finalfit/issues/93
 test.run            yes

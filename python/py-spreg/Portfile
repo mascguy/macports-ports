@@ -11,7 +11,7 @@ categories-append   gis
 license             BSD
 maintainers         nomaintainer
 description         PySAL Spatial Econometrics Package (spreg)
-long_description    {*}${description}, short for “spatial regression”, is a \
+long_description    {*}${description}, short for "spatial regression", is a \
                     Python package to estimate simultaneous autoregressive \
                     spatial regression models. These models are useful when \
                     modeling processes where observations interact with one \

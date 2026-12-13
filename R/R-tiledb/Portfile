@@ -30,7 +30,7 @@ compiler.cxx_standard 2017
 # configure does silly stuff, which unsurprisingly breaks the build:
 # Library not loaded: @rpath/libtiledb.dylib
 # It also hardcodes macOS minimum version, uses incorrect checks for libatomic etc.
-# Donʼt bother fixing it; instead, fix Makevars.in.
+# Don't bother fixing it; instead, fix Makevars.in.
 patchfiles-append   patch-unbreak-build.diff
 
 post-patch {

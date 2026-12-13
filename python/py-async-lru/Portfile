@@ -10,7 +10,7 @@ revision            0
 categories-append   devel
 license             BSD
 maintainers         nomaintainer
-description         A port of Python’s built-in functools.lru_cache function for asyncio
+description         A port of Python's built-in functools.lru_cache function for asyncio
 long_description    {*}${description}
 homepage            https://github.com/aio-libs/async-lru
 

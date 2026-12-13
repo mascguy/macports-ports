@@ -10,7 +10,7 @@ license             MIT
 maintainers         nomaintainer
 description         Light-weight and open-source Dropbox client for macOS and Linux
 long_description    Maestral is an open-source Dropbox client written in Python. \
-                    The project’s main goal is to provide a client for platforms \
+                    The project's main goal is to provide a client for platforms \
                     and file systems that are no longer directly supported by Dropbox.
 supported_archs     noarch
 platforms           {darwin any}

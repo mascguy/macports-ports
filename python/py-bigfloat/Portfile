@@ -36,7 +36,7 @@ if {${name} ne ${subport}} {
                     port:gmp \
                     port:mpfr
 
-    # pycore_frame.h: error: ‘for’ loop initial declaration used outside C99 mode
+    # pycore_frame.h: error: 'for' loop initial declaration used outside C99 mode
     if {${python.version} == 312} {
         build.cmd-prepend   CFLAGS=-std=c99
     }

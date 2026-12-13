@@ -37,7 +37,7 @@ patchfiles              patch-no_zlib.diff \
                         patch-fix_flags.diff \
                         patch-fix_pangoft2.diff
 
-# jmorecfg.h: error: redefinition of typedef ‘UINT16’
+# jmorecfg.h: error: redefinition of typedef 'UINT16'
 compiler.c_standard     2011
 
 configure.args-append   --without-x11 \

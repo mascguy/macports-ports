@@ -16,7 +16,7 @@ description         NextDNS CLI client
 
 long_description    NextDNS protects you from all kinds of security threats, \
                     blocks ads and trackers on websites and in apps and provides \
-                    a safe and supervised Internet for kids — on all devices and on \
+                    a safe and supervised Internet for kids - on all devices and on \
                     all networks.
 
 checksums           ${distname}${extract.suffix} \

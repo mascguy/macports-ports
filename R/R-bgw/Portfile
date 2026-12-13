@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3
-description         Bunch–Gay–Welsch statistical estimation
+description         Bunch-Gay-Welsch statistical estimation
 long_description    {*}${description}
 checksums           rmd160  1d7949e93a2817ed6d5633245b05a08a84a2f228 \
                     sha256  a7ae68a94da79cdd6f13c0fdb728231f2221e8249eec2f3595a572e522368347 \

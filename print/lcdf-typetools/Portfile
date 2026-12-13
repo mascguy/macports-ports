@@ -25,7 +25,7 @@ checksums           rmd160  deb15840a105666210c1a6ab8e7cd76e7c9acbde \
 
 patch.pre_args-replace  -p0 -p1
 
-# otffvar.cc: error: ‘nullptr’ was not declared in this scope
+# otffvar.cc: error: 'nullptr' was not declared in this scope
 compiler.cxx_standard 2011
 
 configure.cxxflags-append \

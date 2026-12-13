@@ -14,7 +14,7 @@ revision            0
 homepage            https://get-kapp.io
 
 description         kapp is a simple deployment tool focused on the concept \
-                    of "Kubernetes application" — a set of resources with the \
+                    of "Kubernetes application" - a set of resources with the \
                     same label
 
 long_description    kapp (pronounced: kap) CLI encourages Kubernetes users to \

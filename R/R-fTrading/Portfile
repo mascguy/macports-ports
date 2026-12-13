@@ -8,7 +8,7 @@ revision            2
 categories-append   finance
 maintainers         nomaintainer
 license             {GPL-2 GPL-3}
-description         Rmetrics – Trading and Rebalancing Financial Instruments
+description         Rmetrics - Trading and Rebalancing Financial Instruments
 long_description    A collection of functions for trading and rebalancing financial instruments. \
                     It implements various technical indicators to analyse time series \
                     such as moving averages or stochastic oscillators.

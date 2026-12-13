@@ -33,7 +33,7 @@ long_description    ${name} encodes any file into five-letter code \
                     transforming it into easily transmitted text. Text \
                     created by ${name} uses only upper case ASCII \
                     letters and spaces. Unlike files encoded with \
-                    uuencode or pgp's “ASCII armour” facility, the \
+                    uuencode or pgp's "ASCII armour" facility, the \
                     output of ${name} can be easily (albeit tediously) \
                     read over the telephone, broadcast by shortwave \
                     radio to agents in the field, or sent by telegram, \
@@ -41,8 +41,8 @@ long_description    ${name} encodes any file into five-letter code \
                     \n \
                     \nOnly ${name} conforms to the telegraphic \
                     convention of all upper case letters, and passes \
-                    the “telephone test” of being readable without any \
-                    modifiers such as “capital” and “lower-case”. \
+                    the "telephone test" of being readable without any \
+                    modifiers such as "capital" and "lower-case". \
                     Avoiding punctuation marks and lower case letters \
                     makes the output of ${name} much easier to \
                     transmit over a voice or traditional telegraphic \

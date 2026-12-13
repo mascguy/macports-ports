@@ -12,7 +12,7 @@ license             GPL-2+
 description         Easier XML data collection
 long_description    ${name} is a framework that reduces the effort \
                     required to transform XML content into number \
-                    of tables while preserving parent–child relationships.
+                    of tables while preserving parent-child relationships.
 checksums           rmd160  184d2e159e664f9745f64d8873217ab6f5a808d7 \
                     sha256  bff23b583d00a04c1dd7a58830b43c9a8468a754cc23b5e68cd410bb8aef5aef \
                     size    12686

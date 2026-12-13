@@ -9,7 +9,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3
-description         Delaunay and Voronoï tessellations
+description         Delaunay and Vorono"i tessellations
 long_description    {*}${description}
 homepage            https://stla.github.io/tessellation
 checksums           rmd160  49d2f33d5236e9dad45591c74618b06f3efdd3dc \

@@ -15,9 +15,9 @@ maintainers             nomaintainer
 license                 BSD
 description             Modern open-source interactive Fortran compiler
 long_description        LFortran is a modern open-source interactive Fortran compiler built on top of LLVM. \
-                        It can execute user’s code interactively to allow exploratory work \
+                        It can execute user's code interactively to allow exploratory work \
                         (much like Python, MATLAB or Julia) as well as compile to binaries \
-                        with the goal to run user’s code on modern architectures such as multi-core CPUs and GPUs.
+                        with the goal to run user's code on modern architectures such as multi-core CPUs and GPUs.
 homepage                https://lfortran.org
 
 checksums               rmd160  c7a21ce5cb83adc9979278731b3ab0282c359de0 \

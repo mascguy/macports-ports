@@ -9,7 +9,7 @@ categories-append   graphics sysutils
 platforms           {darwin any}
 maintainers         nomaintainer
 license             GPL-2+
-description         Utilities from Seminar für Statistik, ETH Zürich
+description         Utilities from Seminar f"ur Statistik, ETH Z"urich
 long_description    {*}${description}
 homepage            https://github.com/mmaechler/sfsmisc
 checksums           rmd160  efb9ef72fb51110a6359760cb214084f12208127 \

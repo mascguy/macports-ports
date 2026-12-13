@@ -18,7 +18,7 @@ license             LGPL-2.1 LGPL-2.1 BSD
 description         A/52 audio encoder
 long_description    \
     Aften is an audio encoder which generates compressed audio streams based on \
-    ATSC A/52 specification. This type of audio is also known as AC-3 or Dolby® \
+    ATSC A/52 specification. This type of audio is also known as AC-3 or Dolby(R) \
     Digital and is one of the audio codecs used in DVD-Video content.
 
 master_sites        sourceforge:project/aften/aften/${version}

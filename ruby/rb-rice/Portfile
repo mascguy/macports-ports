@@ -9,7 +9,7 @@ categories-append   devel
 license             MIT
 maintainers         nomaintainer
 description         Ruby interface for C++ extensions
-long_description    Rice is a C++ interface to Ruby’s C API.
+long_description    Rice is a C++ interface to Ruby's C API.
 homepage            https://github.com/jasonroelofs/rice
 checksums           rmd160  847566552315accffa7f1e9e6afea7c96d79191a \
                     sha256  a76afd86885b6fe013fd119cbd86e3952f83359d89e317c257d95abd6705af0f \

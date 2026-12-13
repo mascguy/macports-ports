@@ -28,8 +28,8 @@ github.tarball_from     releases
 
 depends_lib             port:ncurses
 
-# curses.h: error: redefinition of typedef ‘SCREEN’
-# curses.h: error: redefinition of typedef ‘NCURSES_OUTC_sp’
+# curses.h: error: redefinition of typedef 'SCREEN'
+# curses.h: error: redefinition of typedef 'NCURSES_OUTC_sp'
 compiler.blacklist-append \
                         *gcc-4.0 *gcc-4.2
 

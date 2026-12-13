@@ -37,8 +37,8 @@ set torUser         _tor
 set torGroup        _tor
 add_users           ${torUser} group=${torGroup} home=${prefix}/var/lib/${real_name}
 
-# src/core/or/conflux_pool.h:39: error: redefinition of typedef ‘conflux_t’
-# src/core/or/conflux.h:15: error: previous declaration of ‘conflux_t’ was here
+# src/core/or/conflux_pool.h:39: error: redefinition of typedef 'conflux_t'
+# src/core/or/conflux.h:15: error: previous declaration of 'conflux_t' was here
 compiler.blacklist-append \
                     {*gcc-[34].*} {clang < 400}
 

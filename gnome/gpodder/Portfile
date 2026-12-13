@@ -101,7 +101,7 @@ post-destroot {
     copy ${worksrcpath}/tools/mac-osx/icon.icns ${contents}/Resources/gPodder.icns
     copy ${worksrcpath}/tools/mac-osx/Info.plist ${contents}
     reinplace "s|__VERSION__|${version}|g" ${contents}/Info.plist
-    reinplace "s|__COPYRIGHT__|© 2005-2022 The gPodder Team|g" ${contents}/Info.plist
+    reinplace "s|__COPYRIGHT__|(c) 2005-2022 The gPodder Team|g" ${contents}/Info.plist
     ln -s ${install_path}/bin/gpodder ${contents}/MacOS/gpodder
 
     # ticket #39613 gPodder +x11 keeps bouncing otherwise

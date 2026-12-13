@@ -16,7 +16,7 @@ license             Apache-2
 maintainers         nomaintainer
 description         Open Fortran Compiler
 long_description    Currently OFC is a Fortran front-end capable of parsing and performing semantic analysis \
-                    on Fortran. We’re targeting legacy Fortran first, and can currently parse and semantically analyse \
+                    on Fortran. We're targeting legacy Fortran first, and can currently parse and semantically analyse \
                     most F77 and earlier, providing syntax and semantic warnings and errors.
 checksums           rmd160  7e312e124366eea3cc75d48545d01941b6d88d55 \
                     sha256  ad1fc4ccfb749cb3e4be4e369de60b8630dc54bbe96792ce7f07e87d08660d22 \

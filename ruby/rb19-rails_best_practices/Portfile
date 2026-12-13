@@ -6,7 +6,7 @@ description         check rails files according to ihower's presentation \
                     'rails best practices'
 long_description    \
     rails_best_practices is a gem to check quality of rails app files \
-    according to ihower’s presentation Rails Best Practices from Kungfu \
+    according to ihower's presentation Rails Best Practices from Kungfu \
     RailsConf in Shanghai China. rails_best_practices is a code static \
     parser tool.
 maintainers         nomaintainer

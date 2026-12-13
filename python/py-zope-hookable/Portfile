@@ -13,7 +13,7 @@ maintainers         nomaintainer
 
 description         Zope hookable.
 long_description    This package supports the efficient creation of \
-                    \“hookable\” objects, which are callable objects \
+                    \"hookable\" objects, which are callable objects \
                     that are meant to be optionally replaced.
 
 homepage            https://github.com/zopefoundation/zope.hookable

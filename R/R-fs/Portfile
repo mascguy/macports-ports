@@ -20,7 +20,7 @@ description         Cross-platform uniform interface to file system operations
 long_description    fs provides a cross-platform, uniform interface to file system operations. \
                     It shares the same back-end component as nodejs, the libuv C library, \
                     which brings the benefit of extensive real-world use and rigorous cross-platform testing. \
-                    The name, and some of the interface, is partially inspired by Rust’s fs module.
+                    The name, and some of the interface, is partially inspired by Rust's fs module.
 homepage            https://fs.r-lib.org
 checksums           rmd160  3939e37843360e980cbccefe7b81f50ba1a4ae06 \
                     sha256  0e3b4d40215bee77b52d158a2e4967f4408721576aaf39bc6a77024522c70b34 \

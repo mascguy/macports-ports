@@ -9,7 +9,7 @@ github.tarball_from archive
 revision            0
 
 description         \
-    rpg — modern Postgres terminal written in Rust. psql-compatible, \
+    rpg - modern Postgres terminal written in Rust. psql-compatible, \
     with built-in DBA diagnostics and AI assistant
 
 long_description    {*}${description}

@@ -9,7 +9,7 @@ categories-append   math
 platforms           {darwin any}
 maintainers         nomaintainer
 license             {GPL-2 GPL-3}
-description         Parametric Bootstrap, Kenward–Roger and Satterthwaite \
+description         Parametric Bootstrap, Kenward-Roger and Satterthwaite \
                     based methods for test in mixed models
 long_description    {*}${description}
 homepage            https://people.math.aau.dk/~sorenh/software/pbkrtest

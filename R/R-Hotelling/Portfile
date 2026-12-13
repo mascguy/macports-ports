@@ -7,7 +7,7 @@ R.setup             cran jmcurran Hotelling 1.0-8
 revision            1
 maintainers         nomaintainer
 license             GPL-2+
-description         Hotelling’s T^2 test and variants
+description         Hotelling's T^2 test and variants
 long_description    {*}${description}
 homepage            https://github.com/jmcurran/Hotelling
 checksums           rmd160  6268ddab79065cb876facc94a0093ba328ac5eb4 \

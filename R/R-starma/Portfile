@@ -8,8 +8,8 @@ revision            0
 categories-append   math
 maintainers         nomaintainer
 license             GPL-2
-description         Space–Time Auto-Regressive Moving Average processes
-long_description    Modelling Space–Time Auto-Regressive Moving Average \
+description         Space-Time Auto-Regressive Moving Average processes
+long_description    Modelling Space-Time Auto-Regressive Moving Average \
                     (STARMA) Processes.
 checksums           rmd160  37266198c0b229bf544eeb4ca83aba77a12e5414 \
                     sha256  9db3aaf2ae3859cb3e64e915b258524976d621063c3397c616753db8949f201f \

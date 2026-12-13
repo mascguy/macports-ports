@@ -45,8 +45,8 @@ configure.args-append \
                     -DICONV_LIBRARY=${prefix}/lib/libiconv.dylib \
                     -DCHOLMOD_LIBRARY=${prefix}/lib/libcholmod.dylib
 
-# sopen_cfs_read.c: error: ‘for’ loop initial declaration used outside C99 mode
-# sopen_alpha_read.c: error: ‘HDRTYPE’ has no member named ‘VERSION’
+# sopen_cfs_read.c: error: 'for' loop initial declaration used outside C99 mode
+# sopen_alpha_read.c: error: 'HDRTYPE' has no member named 'VERSION'
 compiler.blacklist-append \
                     *gcc-4.0 *gcc-4.2
 

@@ -8,7 +8,7 @@ revision            0
 categories-append   math
 maintainers         nomaintainer
 license             GPL-3+
-description         Hilbert–Huang Transform: tools and methods
+description         Hilbert-Huang Transform: tools and methods
 long_description    {*}${description}
 checksums           rmd160  7d677ac12319264e201e657b3235d1132fcc0b49 \
                     sha256  9115bff68e8f8d572adc984864af11255029a1c07de62c8cf78ba0e56203038f \

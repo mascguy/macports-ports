@@ -65,8 +65,8 @@ pre-build {
         set endian_flag __ppc__
     }
 
-    # When upgrading, verify COPTIONS still approximately reflects what’s in the Makefile.
-    # Using ${configure.cc_archflags} in LD because ${configure.ld_archflags} doesn’t use -m32 / -m64 flags when they’re needed.
+    # When upgrading, verify COPTIONS still approximately reflects what's in the Makefile.
+    # Using ${configure.cc_archflags} in LD because ${configure.ld_archflags} doesn't use -m32 / -m64 flags when they're needed.
     build.args-append   COPTIONS_${cdf_os}_${cdf_env}="-D${endian_flag} -D__APPLE__ -D__MACH__ -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE \$CFLAGS" \
                         LD_${cdf_os}_${cdf_env}="\$CC"
 

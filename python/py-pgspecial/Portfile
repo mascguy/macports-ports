@@ -13,7 +13,7 @@ supported_archs     noarch
 maintainers         nomaintainer
 description         Meta-commands handler for Postgres Database
 long_description    This package provides an API to execute meta-commands \
-                    (AKA “special”, or “backslash commands”) on PostgreSQL.
+                    (AKA "special", or "backslash commands") on PostgreSQL.
 
 python.versions     311 312 313
 

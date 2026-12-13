@@ -8,7 +8,7 @@ revision            1
 categories-append   math
 maintainers         nomaintainer
 license             MIT
-description         Robust Gauss–Newton (RGN) optimization of sum-of-squares objective function
+description         Robust Gauss-Newton (RGN) optimization of sum-of-squares objective function
 long_description    {*}${description}
 checksums           rmd160  6a5d9b2ed531ba21193c82448e4eb7042a101fa2 \
                     sha256  73eb32258afd644f902584588851e06cf31ea4fece6e6408d76a43281895b704 \

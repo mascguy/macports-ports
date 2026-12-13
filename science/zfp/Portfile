@@ -21,7 +21,7 @@ checksums           rmd160  f8ac39ee88eb3a40fff00614e7f6e96f46a3b7f1 \
                     sha256  2c2d2ab18d78f8152159171f272177629ddff9b41e748ad88bee2d298d7292a5 \
                     size    508095
 
-# index.hpp: error: integer constant is too large for ‘unsigned long’ type
+# index.hpp: error: integer constant is too large for 'unsigned long' type
 compiler.blacklist-append \
                     {clang < 400} *gcc-4.*
 compiler.c_standard 1999
